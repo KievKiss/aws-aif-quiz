@@ -1,0 +1,450 @@
+[
+  {
+    "service": "AI Service Cards (AWS)",
+    "description": "Documentação oficial de uso responsável, limitações e casos de uso de cada serviço de IA da AWS.",
+    "cue": "Documentação oficial de uso responsável, limitações e casos de uso de cada serviço de IA da AWS.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "AWS Artifact",
+    "description": "Portal para baixar relatorios e documentos de conformidade da AWS.",
+    "cue": "obter evidencias oficiais como SOC, ISO e PCI DSS da propria AWS",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Athena",
+    "description": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+    "cue": "fazer analise ad hoc em dados no S3 sem montar um banco antes",
+    "category": "Dados e analytics",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Audit Manager",
+    "description": "Coleta automatica de evidencias do seu ambiente para auditorias e frameworks de compliance.",
+    "cue": "organizar evidencias do ambiente do cliente para auditoria continua",
+    "category": "Seguranca e governanca",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Augmented AI (A2I)",
+    "description": "Insere revisão humana em previsões de ML com baixa confiança ou em amostras aleatórias.",
+    "cue": "Insere revisão humana em previsões de ML com baixa confiança ou em amostras aleatórias.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Aurora PostgreSQL / RDS (pgvector)",
+    "description": "Banco relacional gerenciado que, com a extensão pgvector, armazena embeddings para RAG.",
+    "cue": "Banco relacional gerenciado que, com a extensão pgvector, armazena embeddings para RAG.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Bedrock",
+    "description": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "cue": "consumir foundation models prontos por API sem cuidar de servidores",
+    "category": "IA generativa",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Bedrock Agents",
+    "description": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "cue": "fazer o modelo agir, chamar APIs e executar etapas em sequencia",
+    "category": "IA generativa",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Bedrock Guardrails",
+    "description": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+    "cue": "aplicar limites de seguranca e politicas em uma aplicacao de IA generativa",
+    "category": "IA generativa",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Bedrock Knowledge Bases",
+    "description": "RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "cue": "usar dados proprios em IA generativa sem fazer fine-tuning do modelo",
+    "category": "IA generativa",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Bedrock Model Evaluation",
+    "description": "Compara foundation models usando métricas automáticas ou avaliação por humanos.",
+    "cue": "Compara foundation models usando métricas automáticas ou avaliação por humanos.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Bedrock Prompt Management e Flows",
+    "description": "Cria, versiona e testa prompts (Management) e monta fluxos visuais de GenAI (Flows).",
+    "cue": "Cria, versiona e testa prompts (Management) e monta fluxos visuais de GenAI (Flows).",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "AWS CloudTrail",
+    "description": "Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "cue": "investigar quais APIs foram chamadas e por quem",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon CloudWatch",
+    "description": "Metricas, logs e alarmes para monitorar recursos e aplicacoes.",
+    "cue": "acompanhar latencia, erros e metricas operacionais",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Comprehend",
+    "description": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+    "cue": "analisar texto para entender sentimento, entidades ou idioma",
+    "category": "Texto e audio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Comprehend Medical",
+    "description": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+    "cue": "entender texto clinico e identificar termos medicos estruturados",
+    "category": "Texto e audio",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "AWS Config",
+    "description": "Avalia e registra continuamente a conformidade da configuração dos recursos.",
+    "cue": "Avalia e registra continuamente a conformidade da configuração dos recursos.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "AWS Data Exchange",
+    "description": "Marketplace para assinar e consumir datasets de terceiros.",
+    "cue": "Marketplace para assinar e consumir datasets de terceiros.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "AWS DeepRacer",
+    "description": "Carrinho autônomo em escala 1:18 usado para aprender reinforcement learning na prática.",
+    "cue": "Carrinho autônomo em escala 1:18 usado para aprender reinforcement learning na prática.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon EC2 (famílias P, G, Trn, Inf)",
+    "description": "Instâncias com aceleradores para treinar e servir modelos.",
+    "cue": "Instâncias com aceleradores para treinar e servir modelos.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon EMR",
+    "description": "Cluster gerenciado de Spark/Hadoop para processar big data em escala.",
+    "cue": "Cluster gerenciado de Spark/Hadoop para processar big data em escala.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Fraud Detector",
+    "description": "Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos.",
+    "cue": "identificar fraude digital sem montar um pipeline inteiro do zero",
+    "category": "Aplicacoes de negocio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Glue",
+    "description": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "cue": "limpar e transformar dados sem gerenciar servidores de ETL",
+    "category": "Dados e analytics",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Glue (+ DataBrew e Data Catalog)",
+    "description": "ETL serverless com catálogo de metadados; DataBrew limpa e prepara dados visualmente.",
+    "cue": "ETL serverless com catálogo de metadados; DataBrew limpa e prepara dados visualmente.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "AWS HealthScribe",
+    "description": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "cue": "transformar audio de consulta em notas medicas organizadas",
+    "category": "Texto e audio",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "AWS IAM",
+    "description": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+    "cue": "aplicar menor privilegio e gerenciar quem pode acessar o que",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Inferentia",
+    "description": "Chip da AWS para reduzir custo e latencia de inferencia.",
+    "cue": "servir modelos com inferencia mais barata e eficiente",
+    "category": "Infraestrutura de ML",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Kendra",
+    "description": "Busca inteligente e semantica em repositorios de documentos corporativos.",
+    "cue": "encontrar documentos da empresa por busca em linguagem natural",
+    "category": "Busca e assistentes",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Kinesis",
+    "description": "Ingestao e processamento de dados em streaming, em tempo real.",
+    "cue": "trabalhar com eventos chegando continuamente em tempo real",
+    "category": "Dados e analytics",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS KMS",
+    "description": "Gerenciamento de chaves para criptografar dados em repouso.",
+    "cue": "proteger dados com chaves controladas pelo cliente ou pela AWS",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Lambda",
+    "description": "Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+    "cue": "rodar codigo rapidamente sem provisionar servidores",
+    "category": "Infraestrutura de ML",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Lex",
+    "description": "Criacao de chatbots e IVR com intents, utterances e slots.",
+    "cue": "montar um bot de conversa estruturado com intents e fluxos previsiveis",
+    "category": "Busca e assistentes",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Macie",
+    "description": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+    "cue": "encontrar PII e dados sensiveis em buckets do S3",
+    "category": "Seguranca e governanca",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Neptune / Neptune Analytics",
+    "description": "Banco de grafos; o Neptune Analytics também suporta busca vetorial.",
+    "cue": "Banco de grafos; o Neptune Analytics também suporta busca vetorial.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Nova",
+    "description": "Família de foundation models próprios da AWS no Bedrock (texto, imagem e vídeo).",
+    "cue": "Família de foundation models próprios da AWS no Bedrock (texto, imagem e vídeo).",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon OpenSearch Service / Serverless",
+    "description": "Busca e analise com suporte a indice vetorial e busca semantica.",
+    "cue": "usar um vector store e busca semantica em cenarios de RAG",
+    "category": "Dados e analytics",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Personalize",
+    "description": "Recomendacoes personalizadas em tempo real com base no historico do usuario.",
+    "cue": "sugerir produtos, filmes ou conteudos adaptados ao perfil do usuario",
+    "category": "Aplicacoes de negocio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Polly",
+    "description": "Conversao de texto em fala com vozes naturais e suporte a SSML.",
+    "cue": "gerar audio a partir de texto",
+    "category": "Texto e audio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS PrivateLink / VPC endpoints",
+    "description": "Acesso privado a servicos AWS sem trafego pela internet publica.",
+    "cue": "consumir um servico gerenciado por um caminho privado dentro da rede",
+    "category": "Seguranca e governanca",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Q Business",
+    "description": "Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+    "cue": "responder perguntas sobre dados internos respeitando permissoes dos usuarios",
+    "category": "Busca e assistentes",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Q Developer",
+    "description": "Assistente de GenAI para desenvolvimento: sugere código, gera testes e faz upgrades.",
+    "cue": "Assistente de GenAI para desenvolvimento: sugere código, gera testes e faz upgrades.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon QuickSight",
+    "description": "Serviço de BI com dashboards; o Amazon Q in QuickSight gera insights em linguagem natural.",
+    "cue": "Serviço de BI com dashboards; o Amazon Q in QuickSight gera insights em linguagem natural.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Redshift",
+    "description": "Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "cue": "fazer analytics estruturado em larga escala em um data warehouse",
+    "category": "Dados e analytics",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon Rekognition",
+    "description": "Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo.",
+    "cue": "identificar elementos visuais em imagens ou videos",
+    "category": "Visao e documentos",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon S3",
+    "description": "Armazenamento de objetos usado como base de datasets, artefatos e documentos.",
+    "cue": "guardar arquivos, datasets e artefatos de IA em escala",
+    "category": "Dados e analytics",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon SageMaker AI",
+    "description": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+    "cue": "ter mais controle para criar, treinar e hospedar um modelo customizado",
+    "category": "Machine learning",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon SageMaker Autopilot",
+    "description": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "cue": "automatizar a escolha de algoritmos e hiperparametros em um fluxo tecnico de ML",
+    "category": "Machine learning",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon SageMaker Canvas",
+    "description": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+    "cue": "permitir que uma pessoa sem programacao crie previsoes de ML",
+    "category": "Machine learning",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon SageMaker Clarify",
+    "description": "Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "cue": "medir vies e explicar previsoes antes ou depois do treinamento",
+    "category": "Machine learning",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon SageMaker Data Wrangler",
+    "description": "Prepara dados e cria features com transformações visuais.",
+    "cue": "Prepara dados e cria features com transformações visuais.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon SageMaker Feature Store",
+    "description": "Repositório central para armazenar, versionar e reutilizar features entre times e modelos.",
+    "cue": "Repositório central para armazenar, versionar e reutilizar features entre times e modelos.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon SageMaker Ground Truth",
+    "description": "Rotulagem de dados de treinamento com humanos, automacao e gerenciamento de datasets anotados.",
+    "cue": "criar dados rotulados para treinar um modelo supervisionado",
+    "category": "Machine learning",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon SageMaker JumpStart",
+    "description": "Catalogo de modelos pre-treinados e solucoes prontas para comecar rapido.",
+    "cue": "partir de modelos prontos em vez de comecar tudo do zero",
+    "category": "Machine learning",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon SageMaker Model Cards",
+    "description": "Documenta propósito, riscos, métricas e decisões de cada modelo em um registro único.",
+    "cue": "Documenta propósito, riscos, métricas e decisões de cada modelo em um registro único.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon SageMaker Model Monitor",
+    "description": "Monitoramento de drift e degradacao de qualidade em modelos ja implantados em producao.",
+    "cue": "detectar data drift depois que o modelo ja esta no ar",
+    "category": "Machine learning",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "Amazon SageMaker Pipelines",
+    "description": "Orquestra workflows de MLOps de ponta a ponta (CI/CD para machine learning).",
+    "cue": "Orquestra workflows de MLOps de ponta a ponta (CI/CD para machine learning).",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon SageMaker Studio",
+    "description": "IDE web unificada que reúne todas as ferramentas do ciclo de vida de ML.",
+    "cue": "IDE web unificada que reúne todas as ferramentas do ciclo de vida de ML.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Textract",
+    "description": "Extracao de texto, formularios, tabelas e campos de documentos e PDFs.",
+    "cue": "extrair campos e tabelas de documentos digitalizados",
+    "category": "Visao e documentos",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Titan",
+    "description": "Familia de modelos da AWS no Bedrock, incluindo texto, imagem e embeddings.",
+    "cue": "usar modelos da propria AWS e embeddings para vetorizar documentos",
+    "category": "IA generativa",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Trainium",
+    "description": "Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos.",
+    "cue": "baratear treinamento de modelos em larga escala",
+    "category": "Infraestrutura de ML",
+    "difficulty": "Intermediario"
+  },
+  {
+    "service": "AWS Trainium e AWS Inferentia",
+    "description": "Chips próprios da AWS: Trainium para treinamento, Inferentia para inferência.",
+    "cue": "Chips próprios da AWS: Trainium para treinamento, Inferentia para inferência.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  },
+  {
+    "service": "Amazon Transcribe",
+    "description": "Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "cue": "transcrever chamadas, reunioes ou audio de atendimento para texto",
+    "category": "Texto e audio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "Amazon Translate",
+    "description": "Traducao automatica neural entre idiomas.",
+    "cue": "traduzir conteudo entre idiomas de forma automatica",
+    "category": "Texto e audio",
+    "difficulty": "Basico"
+  },
+  {
+    "service": "AWS Well-Architected Framework",
+    "description": "Boas práticas em pilares (segurança, custo, performance, sustentabilidade), com lente para ML.",
+    "cue": "Boas práticas em pilares (segurança, custo, performance, sustentabilidade), com lente para ML.",
+    "category": "Consulta rapida",
+    "difficulty": "Referencia"
+  }
+]

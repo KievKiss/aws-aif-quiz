@@ -1,0 +1,706 @@
+[
+  {
+    "service": "Amazon Bedrock",
+    "title": "Bedrock = base rochosa",
+    "story": "Pense em Bedrock como a rocha-base sobre a qual voce constroi experiencias de IA generativa.",
+    "bullet_points": [
+      "serve como fundacao para trabalhar com varios modelos",
+      "entrega uma base pronta sem voce montar infraestrutura",
+      "combina bem com a ideia de foundation models"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Bedrock Agents",
+    "title": "Bedrock Agents = gancho mental para lembrar a funcao",
+    "story": "Use 'Bedrock Agents' como uma associacao de memoria para lembrar esta ideia central: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+      "associe o nome 'Bedrock Agents' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Bedrock Guardrails",
+    "title": "Guardrails = trilhos de protecao",
+    "story": "Imagine um trem: os guardrails sao as protecoes que impedem a aplicacao de sair da rota segura.",
+    "bullet_points": [
+      "bloqueiam assuntos proibidos",
+      "ajudam com PII e moderacao",
+      "mantem a resposta dentro de limites definidos"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Bedrock Knowledge Bases",
+    "title": "Bedrock Knowledge Bases = gancho mental para lembrar a funcao",
+    "story": "Use 'Bedrock Knowledge Bases' como uma associacao de memoria para lembrar esta ideia central: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+      "associe o nome 'Bedrock Knowledge Bases' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Titan",
+    "title": "Titan = grande e fundacional",
+    "story": "A palavra Titan sugere algo grande e forte, o que ajuda a lembrar uma familia ampla de modelos base.",
+    "bullet_points": [
+      "remete a modelos robustos",
+      "inclui texto, imagem e embeddings",
+      "e facil associar Titan Text Embeddings a base de RAG"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker AI",
+    "title": "SageMaker AI = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker AI' como uma associacao de memoria para lembrar esta ideia central: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+      "associe o nome 'SageMaker AI' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Canvas",
+    "title": "Canvas = tela para montar visualmente",
+    "story": "Pense em um quadro em branco onde o usuario de negocio monta previsoes sem programar.",
+    "bullet_points": [
+      "o trabalho acontece de forma visual",
+      "nao exige notebooks ou codigo",
+      "combina com a ideia de desenhar uma solucao em uma tela"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Autopilot",
+    "title": "SageMaker Autopilot = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Autopilot' como uma associacao de memoria para lembrar esta ideia central: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+      "associe o nome 'SageMaker Autopilot' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Clarify",
+    "title": "Clarify = esclarecer",
+    "story": "O proprio nome sugere deixar o modelo mais claro, menos opaco e mais explicavel.",
+    "bullet_points": [
+      "ajuda a entender previsoes",
+      "traz transparencia para o comportamento do modelo",
+      "tambem conversa com o tema de fairness e vies"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Ground Truth",
+    "title": "Ground Truth = verdade conhecida",
+    "story": "Em ML, ground truth e a resposta correta conhecida. Isso combina com dados rotulados para treino.",
+    "bullet_points": [
+      "os labels representam a resposta certa esperada",
+      "serve para montar datasets de treino",
+      "ajuda a separar treino de revisao humana em producao"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Model Monitor",
+    "title": "SageMaker Model Monitor = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Model Monitor' como uma associacao de memoria para lembrar esta ideia central: Monitoramento de drift e degradacao de qualidade em modelos ja implantados em producao.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Monitoramento de drift e degradacao de qualidade em modelos ja implantados em producao.",
+      "associe o nome 'SageMaker Model Monitor' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker JumpStart",
+    "title": "JumpStart = comeco rapido",
+    "story": "O nome lembra aquele impulso inicial que faz um projeto sair do lugar mais rapido.",
+    "bullet_points": [
+      "serve para acelerar o inicio",
+      "aproveita modelos prontos e templates",
+      "combina com a ideia de pular etapas iniciais"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Comprehend",
+    "title": "Comprehend = compreender",
+    "story": "O nome ajuda porque o servico literalmente tenta compreender o texto que voce envia.",
+    "bullet_points": [
+      "entende sentimento e entidades",
+      "trabalha com texto, nao com imagem",
+      "e facil associar o verbo compreender a NLP"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Comprehend Medical",
+    "title": "Comprehend Medical = gancho mental para lembrar a funcao",
+    "story": "Use 'Comprehend Medical' como uma associacao de memoria para lembrar esta ideia central: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+      "associe o nome 'Comprehend Medical' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS HealthScribe",
+    "title": "HealthScribe = escriba da saude",
+    "story": "Pense em um escriba que escuta a consulta e escreve o resumo medico para voce.",
+    "bullet_points": [
+      "health aponta para o contexto clinico",
+      "scribe lembra alguem que escreve",
+      "isso combina com audio virando nota estruturada"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Transcribe",
+    "title": "Transcribe = gancho mental para lembrar a funcao",
+    "story": "Use 'Transcribe' como uma associacao de memoria para lembrar esta ideia central: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+      "associe o nome 'Transcribe' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Polly",
+    "title": "Polly = lembrete de fala repetida",
+    "story": "Use Polly como um gancho mental para voz e repeticao, ajudando a lembrar que o texto ganha fala.",
+    "bullet_points": [
+      "o foco e produzir voz",
+      "faz o caminho inverso do Transcribe",
+      "e um bom atalho mental para text-to-speech"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Translate",
+    "title": "Translate = gancho mental para lembrar a funcao",
+    "story": "Use 'Translate' como uma associacao de memoria para lembrar esta ideia central: Traducao automatica neural entre idiomas.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Traducao automatica neural entre idiomas.",
+      "associe o nome 'Translate' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Rekognition",
+    "title": "Rekognition = recognition estilizado",
+    "story": "O nome parece uma versao estilizada de recognition, o que ajuda a lembrar de reconhecimento visual.",
+    "bullet_points": [
+      "o foco esta em reconhecer o que aparece na imagem",
+      "serve para objetos, rostos e cenas",
+      "ajuda a separar Rekognition de servicos de texto e documentos"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Textract",
+    "title": "Textract = text + extract",
+    "story": "O nome quase entrega a funcao: extrair texto e estrutura de documentos.",
+    "bullet_points": [
+      "text lembra texto",
+      "extract lembra extracao",
+      "ajuda a lembrar formularios, tabelas e documentos"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Kendra",
+    "title": "Kendra = centro de busca",
+    "story": "Use Kendra como uma associacao de memoria para um centro inteligente de pesquisa sobre documentos.",
+    "bullet_points": [
+      "centraliza varias fontes de conhecimento",
+      "cria um indice pesquisavel",
+      "permite encontrar informacoes com linguagem natural"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Q Business",
+    "title": "Q Business = gancho mental para lembrar a funcao",
+    "story": "Use 'Q Business' como uma associacao de memoria para lembrar esta ideia central: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+      "associe o nome 'Q Business' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Lex",
+    "title": "Lex = lembrete de linguagem",
+    "story": "Pense em lexicon, regras e palavras. Isso ajuda a ligar Lex a conversas estruturadas e intents.",
+    "bullet_points": [
+      "o bot entende intents e slots",
+      "serve bem para conversa guiada",
+      "fica diferente de um assistente generativo mais aberto"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Kinesis",
+    "title": "Kinesis = movimento continuo",
+    "story": "Use o nome como gatilho para movimento, fluxo e dados correndo sem parar.",
+    "bullet_points": [
+      "streaming combina com movimento constante",
+      "clickstream e telemetria chegam em fluxo",
+      "ajuda a decorar que Kinesis e tempo real"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Athena",
+    "title": "Athena = gancho mental para lembrar a funcao",
+    "story": "Use 'Athena' como uma associacao de memoria para lembrar esta ideia central: Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+      "associe o nome 'Athena' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Glue",
+    "title": "Glue = gancho mental para lembrar a funcao",
+    "story": "Use 'Glue' como uma associacao de memoria para lembrar esta ideia central: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+      "associe o nome 'Glue' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Redshift",
+    "title": "Redshift = gancho mental para lembrar a funcao",
+    "story": "Use 'Redshift' como uma associacao de memoria para lembrar esta ideia central: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+      "associe o nome 'Redshift' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon S3",
+    "title": "S3 = gancho mental para lembrar a funcao",
+    "story": "Use 'S3' como uma associacao de memoria para lembrar esta ideia central: Armazenamento de objetos usado como base de datasets, artefatos e documentos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Armazenamento de objetos usado como base de datasets, artefatos e documentos.",
+      "associe o nome 'S3' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon OpenSearch Service / Serverless",
+    "title": "OpenSearch Service ou Serverless = gancho mental para lembrar a funcao",
+    "story": "Use 'OpenSearch Service ou Serverless' como uma associacao de memoria para lembrar esta ideia central: Busca e analise com suporte a indice vetorial e busca semantica.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Busca e analise com suporte a indice vetorial e busca semantica.",
+      "associe o nome 'OpenSearch Service ou Serverless' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Lambda",
+    "title": "Lambda = gancho mental para lembrar a funcao",
+    "story": "Use 'Lambda' como uma associacao de memoria para lembrar esta ideia central: Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+      "associe o nome 'Lambda' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Trainium",
+    "title": "Trainium = training",
+    "story": "O proprio nome puxa training, o que ajuda a lembrar que ele esta ligado a treino, nao a inferencia.",
+    "bullet_points": [
+      "o foco e treinamento",
+      "ajuda a decorar a diferenca para Inferentia",
+      "e um atalho direto para custo de treino"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Inferentia",
+    "title": "Inferentia = inference",
+    "story": "A raiz do nome lembra inferencia, deixando claro que o chip foi pensado para servir modelos.",
+    "bullet_points": [
+      "o foco e inferencia, nao treino",
+      "ajuda a lembrar custo e latencia menores na execucao",
+      "faz um bom par mental com Trainium"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Macie",
+    "title": "Macie = gancho mental para lembrar a funcao",
+    "story": "Use 'Macie' como uma associacao de memoria para lembrar esta ideia central: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+      "associe o nome 'Macie' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS IAM",
+    "title": "IAM = gancho mental para lembrar a funcao",
+    "story": "Use 'IAM' como uma associacao de memoria para lembrar esta ideia central: Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+      "associe o nome 'IAM' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS KMS",
+    "title": "KMS = gancho mental para lembrar a funcao",
+    "story": "Use 'KMS' como uma associacao de memoria para lembrar esta ideia central: Gerenciamento de chaves para criptografar dados em repouso.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Gerenciamento de chaves para criptografar dados em repouso.",
+      "associe o nome 'KMS' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS CloudTrail",
+    "title": "CloudTrail = trilha na nuvem",
+    "story": "Imagine um rastro deixado por cada acao na conta. Essa trilha mental combina bem com auditoria.",
+    "bullet_points": [
+      "deixa um rastro de chamadas de API",
+      "ajuda em investigacao e compliance",
+      "fica facil separar de CloudWatch, que observa operacao"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon CloudWatch",
+    "title": "CloudWatch = vigia da nuvem",
+    "story": "Pense em algo observando continuamente o ambiente e disparando alertas quando algo sai do normal.",
+    "bullet_points": [
+      "watch lembra observacao constante",
+      "fica ligado a metricas e alarmes",
+      "ajuda a nao confundir com CloudTrail"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS PrivateLink / VPC endpoints",
+    "title": "PrivateLink = conexao privada",
+    "story": "O nome funciona como um lembrete direto de que o link entre sua VPC e o servico fica privado.",
+    "bullet_points": [
+      "evita internet publica",
+      "combina com requisitos de rede restrita",
+      "fica facil ligar o nome ao efeito de isolamento"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Artifact",
+    "title": "Artifact = gancho mental para lembrar a funcao",
+    "story": "Use 'Artifact' como uma associacao de memoria para lembrar esta ideia central: Portal para baixar relatorios e documentos de conformidade da AWS.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Portal para baixar relatorios e documentos de conformidade da AWS.",
+      "associe o nome 'Artifact' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Audit Manager",
+    "title": "Audit Manager = gancho mental para lembrar a funcao",
+    "story": "Use 'Audit Manager' como uma associacao de memoria para lembrar esta ideia central: Coleta automatica de evidencias do seu ambiente para auditorias e frameworks de compliance.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Coleta automatica de evidencias do seu ambiente para auditorias e frameworks de compliance.",
+      "associe o nome 'Audit Manager' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Fraud Detector",
+    "title": "Fraud Detector = gancho mental para lembrar a funcao",
+    "story": "Use 'Fraud Detector' como uma associacao de memoria para lembrar esta ideia central: Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos.",
+      "associe o nome 'Fraud Detector' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Personalize",
+    "title": "Personalize = personalizar",
+    "story": "O nome praticamente resume a funcao: tornar a experiencia diferente para cada usuario.",
+    "bullet_points": [
+      "serve para recomendacoes individualizadas",
+      "fica facil associar ao historico do usuario",
+      "o nome ajuda a lembrar recomendacao em tempo real"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AI Service Cards (AWS)",
+    "title": "AI Service Cards AWS = gancho mental para lembrar a funcao",
+    "story": "Use 'AI Service Cards AWS' como uma associacao de memoria para lembrar esta ideia central: Documentação oficial de uso responsável, limitações e casos de uso de cada serviço de IA da AWS.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Documentação oficial de uso responsável, limitações e casos de uso de cada serviço de IA da AWS.",
+      "associe o nome 'AI Service Cards AWS' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Augmented AI (A2I)",
+    "title": "Augmented AI A2I = gancho mental para lembrar a funcao",
+    "story": "Use 'Augmented AI A2I' como uma associacao de memoria para lembrar esta ideia central: Insere revisão humana em previsões de ML com baixa confiança ou em amostras aleatórias.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Insere revisão humana em previsões de ML com baixa confiança ou em amostras aleatórias.",
+      "associe o nome 'Augmented AI A2I' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Aurora PostgreSQL / RDS (pgvector)",
+    "title": "Aurora PostgreSQL ou RDS pgvector = gancho mental para lembrar a funcao",
+    "story": "Use 'Aurora PostgreSQL ou RDS pgvector' como uma associacao de memoria para lembrar esta ideia central: Banco relacional gerenciado que, com a extensão pgvector, armazena embeddings para RAG.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Banco relacional gerenciado que, com a extensão pgvector, armazena embeddings para RAG.",
+      "associe o nome 'Aurora PostgreSQL ou RDS pgvector' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Bedrock Model Evaluation",
+    "title": "Bedrock Model Evaluation = gancho mental para lembrar a funcao",
+    "story": "Use 'Bedrock Model Evaluation' como uma associacao de memoria para lembrar esta ideia central: Compara foundation models usando métricas automáticas ou avaliação por humanos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Compara foundation models usando métricas automáticas ou avaliação por humanos.",
+      "associe o nome 'Bedrock Model Evaluation' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Bedrock Prompt Management e Flows",
+    "title": "Bedrock Prompt Management e Flows = gancho mental para lembrar a funcao",
+    "story": "Use 'Bedrock Prompt Management e Flows' como uma associacao de memoria para lembrar esta ideia central: Cria, versiona e testa prompts (Management) e monta fluxos visuais de GenAI (Flows).",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Cria, versiona e testa prompts (Management) e monta fluxos visuais de GenAI (Flows).",
+      "associe o nome 'Bedrock Prompt Management e Flows' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Config",
+    "title": "Config = gancho mental para lembrar a funcao",
+    "story": "Use 'Config' como uma associacao de memoria para lembrar esta ideia central: Avalia e registra continuamente a conformidade da configuração dos recursos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Avalia e registra continuamente a conformidade da configuração dos recursos.",
+      "associe o nome 'Config' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Data Exchange",
+    "title": "Data Exchange = gancho mental para lembrar a funcao",
+    "story": "Use 'Data Exchange' como uma associacao de memoria para lembrar esta ideia central: Marketplace para assinar e consumir datasets de terceiros.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Marketplace para assinar e consumir datasets de terceiros.",
+      "associe o nome 'Data Exchange' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS DeepRacer",
+    "title": "DeepRacer = gancho mental para lembrar a funcao",
+    "story": "Use 'DeepRacer' como uma associacao de memoria para lembrar esta ideia central: Carrinho autônomo em escala 1:18 usado para aprender reinforcement learning na prática.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Carrinho autônomo em escala 1:18 usado para aprender reinforcement learning na prática.",
+      "associe o nome 'DeepRacer' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon EC2 (famílias P, G, Trn, Inf)",
+    "title": "EC2 famílias P, G, Trn, Inf = gancho mental para lembrar a funcao",
+    "story": "Use 'EC2 famílias P, G, Trn, Inf' como uma associacao de memoria para lembrar esta ideia central: Instâncias com aceleradores para treinar e servir modelos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Instâncias com aceleradores para treinar e servir modelos.",
+      "associe o nome 'EC2 famílias P, G, Trn, Inf' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon EMR",
+    "title": "EMR = gancho mental para lembrar a funcao",
+    "story": "Use 'EMR' como uma associacao de memoria para lembrar esta ideia central: Cluster gerenciado de Spark/Hadoop para processar big data em escala.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Cluster gerenciado de Spark/Hadoop para processar big data em escala.",
+      "associe o nome 'EMR' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Glue (+ DataBrew e Data Catalog)",
+    "title": "Glue + DataBrew e Data Catalog = gancho mental para lembrar a funcao",
+    "story": "Use 'Glue + DataBrew e Data Catalog' como uma associacao de memoria para lembrar esta ideia central: ETL serverless com catálogo de metadados; DataBrew limpa e prepara dados visualmente.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: ETL serverless com catálogo de metadados; DataBrew limpa e prepara dados visualmente.",
+      "associe o nome 'Glue + DataBrew e Data Catalog' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Neptune / Neptune Analytics",
+    "title": "Neptune ou Neptune Analytics = gancho mental para lembrar a funcao",
+    "story": "Use 'Neptune ou Neptune Analytics' como uma associacao de memoria para lembrar esta ideia central: Banco de grafos; o Neptune Analytics também suporta busca vetorial.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Banco de grafos; o Neptune Analytics também suporta busca vetorial.",
+      "associe o nome 'Neptune ou Neptune Analytics' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Nova",
+    "title": "Nova = gancho mental para lembrar a funcao",
+    "story": "Use 'Nova' como uma associacao de memoria para lembrar esta ideia central: Família de foundation models próprios da AWS no Bedrock (texto, imagem e vídeo).",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Família de foundation models próprios da AWS no Bedrock (texto, imagem e vídeo).",
+      "associe o nome 'Nova' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon Q Developer",
+    "title": "Q Developer = gancho mental para lembrar a funcao",
+    "story": "Use 'Q Developer' como uma associacao de memoria para lembrar esta ideia central: Assistente de GenAI para desenvolvimento: sugere código, gera testes e faz upgrades.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Assistente de GenAI para desenvolvimento: sugere código, gera testes e faz upgrades.",
+      "associe o nome 'Q Developer' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon QuickSight",
+    "title": "QuickSight = gancho mental para lembrar a funcao",
+    "story": "Use 'QuickSight' como uma associacao de memoria para lembrar esta ideia central: Serviço de BI com dashboards; o Amazon Q in QuickSight gera insights em linguagem natural.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Serviço de BI com dashboards; o Amazon Q in QuickSight gera insights em linguagem natural.",
+      "associe o nome 'QuickSight' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Data Wrangler",
+    "title": "SageMaker Data Wrangler = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Data Wrangler' como uma associacao de memoria para lembrar esta ideia central: Prepara dados e cria features com transformações visuais.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Prepara dados e cria features com transformações visuais.",
+      "associe o nome 'SageMaker Data Wrangler' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Feature Store",
+    "title": "SageMaker Feature Store = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Feature Store' como uma associacao de memoria para lembrar esta ideia central: Repositório central para armazenar, versionar e reutilizar features entre times e modelos.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Repositório central para armazenar, versionar e reutilizar features entre times e modelos.",
+      "associe o nome 'SageMaker Feature Store' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Model Cards",
+    "title": "SageMaker Model Cards = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Model Cards' como uma associacao de memoria para lembrar esta ideia central: Documenta propósito, riscos, métricas e decisões de cada modelo em um registro único.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Documenta propósito, riscos, métricas e decisões de cada modelo em um registro único.",
+      "associe o nome 'SageMaker Model Cards' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Pipelines",
+    "title": "SageMaker Pipelines = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Pipelines' como uma associacao de memoria para lembrar esta ideia central: Orquestra workflows de MLOps de ponta a ponta (CI/CD para machine learning).",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Orquestra workflows de MLOps de ponta a ponta (CI/CD para machine learning).",
+      "associe o nome 'SageMaker Pipelines' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "Amazon SageMaker Studio",
+    "title": "SageMaker Studio = gancho mental para lembrar a funcao",
+    "story": "Use 'SageMaker Studio' como uma associacao de memoria para lembrar esta ideia central: IDE web unificada que reúne todas as ferramentas do ciclo de vida de ML.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: IDE web unificada que reúne todas as ferramentas do ciclo de vida de ML.",
+      "associe o nome 'SageMaker Studio' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Trainium e AWS Inferentia",
+    "title": "Trainium e Inferentia = gancho mental para lembrar a funcao",
+    "story": "Use 'Trainium e Inferentia' como uma associacao de memoria para lembrar esta ideia central: Chips próprios da AWS: Trainium para treinamento, Inferentia para inferência.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Chips próprios da AWS: Trainium para treinamento, Inferentia para inferência.",
+      "associe o nome 'Trainium e Inferentia' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  },
+  {
+    "service": "AWS Well-Architected Framework",
+    "title": "Well-Architected Framework = gancho mental para lembrar a funcao",
+    "story": "Use 'Well-Architected Framework' como uma associacao de memoria para lembrar esta ideia central: Boas práticas em pilares (segurança, custo, performance, sustentabilidade), com lente para ML.",
+    "bullet_points": [
+      "pense primeiro na funcao principal: Boas práticas em pilares (segurança, custo, performance, sustentabilidade), com lente para ML.",
+      "associe o nome 'Well-Architected Framework' ao problema que ele resolve",
+      "trate esta leitura do nome como mnemotecnica de estudo, nao como confirmacao oficial da AWS"
+    ],
+    "note": "Associacao de memoria para estudo. A explicacao ajuda a decorar o nome, mas nao deve ser tratada como confirmacao oficial da origem escolhida pela AWS."
+  }
+]

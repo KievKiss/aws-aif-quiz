@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "Q001",
+    "question": "Qual servico da AWS oferece acesso serverless, por uma unica API, a foundation models de varios fornecedores para casos de IA generativa?",
+    "options": [
+      {
+        "text": "Amazon Bedrock",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock e a opcao correta porque foi feito para consumir foundation models prontos com operacao gerenciada e sem criar infraestrutura de inferencia. SageMaker AI entra quando voce quer construir, treinar ou hospedar modelos sob maior controle. Lex foca em chatbots baseados em intents, e Kendra em busca semantica corporativa.",
+    "service": "Amazon Bedrock",
+    "difficulty": "Básico",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q002",
+    "question": "Ao usar Amazon Bedrock para consumir um foundation model, qual afirmacao esta alinhada ao comportamento padrao do servico?",
+    "options": [
+      {
+        "text": "Os dados do cliente nao sao usados para treinar automaticamente o modelo base.",
+        "correct": true
+      },
+      {
+        "text": "Os prompts sempre viram dados publicos para todos os clientes da AWS.",
+        "correct": false
+      },
+      {
+        "text": "O servico obriga o usuario a provisionar instancias EC2 para cada invocacao.",
+        "correct": false
+      },
+      {
+        "text": "O modelo so pode responder se antes tiver sido feito fine-tuning completo.",
+        "correct": false
+      }
+    ],
+    "explanation": "No contexto da prova, Bedrock e a resposta quando a empresa quer GenAI gerenciada sem infraestrutura e com isolamento dos dados do cliente em relacao ao treinamento do modelo base. As outras alternativas contradizem exatamente esse posicionamento: nao ha EC2 obrigatoria, nao ha publicacao dos prompts e nao e preciso fine-tuning para usar o servico.",
+    "service": "Amazon Bedrock",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q003",
+    "question": "Qual recurso do Amazon Bedrock foi projetado para um foundation model executar etapas, chamar APIs e acionar funcoes externas via action groups?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Bedrock Agents e a escolha correta quando o modelo precisa agir, orquestrar passos e integrar sistemas externos. Knowledge Bases serve para RAG sobre documentos. Model Evaluation compara modelos. Guardrails controla seguranca e politicas de resposta.",
+    "service": "Amazon Bedrock Agents",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q004",
+    "question": "Uma equipe quer responder perguntas com base em documentos internos sem alterar os pesos do foundation model. Qual recurso gerenciado da AWS atende melhor esse objetivo?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": false
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      }
+    ],
+    "explanation": "Knowledge Bases e a resposta classica de RAG na prova: ingestao, chunking, embeddings, indexacao e recuperacao sobre dados proprios sem fine-tuning. Ground Truth rotula dados de treino, Model Evaluation compara modelos, e Personalize faz recomendacoes.",
+    "service": "Amazon Bedrock Knowledge Bases",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q005",
+    "question": "Qual recurso do Amazon Bedrock deve ser priorizado quando a empresa precisa bloquear topicos proibidos, redigir PII e reduzir respostas alucinadas em uma aplicacao de GenAI?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": true
+      },
+      {
+        "text": "Amazon KMS",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": false
+      }
+    ],
+    "explanation": "Bedrock Guardrails foi criado exatamente para filtros de conteudo, negacao de topicos, redacao de PII e checagem de embasamento contextual. KMS cuida de criptografia, CloudTrail de auditoria de chamadas de API e Model Monitor de drift em endpoints de ML.",
+    "service": "Amazon Bedrock Guardrails",
+    "difficulty": "Intermediário",
+    "category": "Segurança e IA responsável"
+  },
+  {
+    "id": "Q006",
+    "question": "Se o objetivo for comparar foundation models usando metricas como BLEU, ROUGE ou avaliacao humana antes de escolher um deles, qual recurso atende melhor?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Prompt Management",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      }
+    ],
+    "explanation": "Model Evaluation existe para comparar modelos e apoiar a escolha do FM mais adequado. Prompt Management governa prompts, Clarify trata vies e explicabilidade, e Q Business e um assistente corporativo.",
+    "service": "Amazon Bedrock Model Evaluation",
+    "difficulty": "Avançado",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q007",
+    "question": "Qual recurso do Bedrock foi feito para criar, versionar, testar prompts e tambem desenhar fluxos visuais de GenAI sem precisar montar tudo manualmente?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Prompt Management e Flows",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": false
+      }
+    ],
+    "explanation": "Prompt Management e Flows atacam governanca e reuso de prompts, alem da orquestracao visual. Knowledge Bases e para RAG, Lex e chatbot com intents, e OpenSearch e mecanismo de busca e vetor.",
+    "service": "Amazon Bedrock Prompt Management e Flows",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q008",
+    "question": "Qual servico da AWS deve ser escolhido quando a equipe precisa construir, treinar, ajustar e implantar modelos proprios com mais controle sobre o ciclo de vida de ML?",
+    "options": [
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      }
+    ],
+    "explanation": "SageMaker AI e a plataforma completa para ML customizado. Bedrock simplifica o consumo de foundation models prontos. Q Business e um assistente corporativo, e Polly converte texto em fala.",
+    "service": "Amazon SageMaker AI",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q009",
+    "question": "Qual recurso do SageMaker automatiza teste de algoritmos e hiperparametros para entregar o melhor modelo de ML com abordagem AutoML orientada a codigo ou notebooks?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Feature Store",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Studio",
+        "correct": false
+      }
+    ],
+    "explanation": "Autopilot e AutoML mais tecnico, voltado a quem usa notebooks, SDKs ou fluxos com maior controle. Canvas e a opcao visual sem codigo. Feature Store guarda features, e Studio e o ambiente unificado.",
+    "service": "Amazon SageMaker Autopilot",
+    "difficulty": "Intermediário",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q010",
+    "question": "Uma analista de negocio sem experiencia em programacao quer criar previsoes de ML por uma interface visual. Qual servico atende melhor?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Canvas e a resposta de prova para o perfil sem codigo. Autopilot automatiza ML, mas e mais associado a uso tecnico por notebooks e SDKs. EMR e para big data distribuido, e Bedrock Agents orquestra acoes de GenAI.",
+    "service": "Amazon SageMaker Canvas",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q011",
+    "question": "Qual servico do SageMaker deve ser usado para detectar vies e tambem explicar previsoes com tecnicas como SHAP?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      }
+    ],
+    "explanation": "Clarify cobre vies, fairness e explicabilidade. Model Monitor entra depois do deploy para detectar drift ou degradacao. Ground Truth rotula dados. Comprehend faz NLP em texto.",
+    "service": "Amazon SageMaker Clarify",
+    "difficulty": "Intermediário",
+    "category": "IA responsável"
+  },
+  {
+    "id": "Q012",
+    "question": "Depois de colocar um endpoint em producao, a equipe percebe queda de qualidade por mudanca no perfil dos dados de entrada. Qual servico da AWS foi feito para esse monitoramento?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": false
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      }
+    ],
+    "explanation": "Model Monitor e a escolha certa para data drift, model drift e monitoramento em producao. Clarify trata vies e explicabilidade. Model Evaluation compara FMs antes da escolha. Macie descobre dados sensiveis no S3.",
+    "service": "Amazon SageMaker Model Monitor",
+    "difficulty": "Intermediário",
+    "category": "MLOps"
+  },
+  {
+    "id": "Q013",
+    "question": "Qual servico e mais adequado para rotular dados de treinamento com revisao humana, inclusive usando trabalho humano e rotulagem automatica quando fizer sentido?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": true
+      },
+      {
+        "text": "Amazon Augmented AI (A2I)",
+        "correct": false
+      },
+      {
+        "text": "Amazon Textract",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Ground Truth cria datasets rotulados para treino. A2I revisa inferencias em producao. Textract extrai texto de documentos. Guardrails filtra respostas de GenAI.",
+    "service": "Amazon SageMaker Ground Truth",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q014",
+    "question": "Qual servico deve ser escolhido para inserir revisao humana quando uma previsao em producao tiver baixa confianca?",
+    "options": [
+      {
+        "text": "Amazon Augmented AI (A2I)",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Pipelines",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      }
+    ],
+    "explanation": "A2I e a resposta correta para human-in-the-loop durante inferencia. Ground Truth rotula dados de treino, Pipelines orquestra MLOps e Kendra busca documentos.",
+    "service": "Amazon Augmented AI (A2I)",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q015",
+    "question": "Qual servico do SageMaker oferece um hub de modelos pre-treinados e solucoes prontas para implantacao ou fine-tuning rapido?",
+    "options": [
+      {
+        "text": "Amazon SageMaker JumpStart",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Studio",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      }
+    ],
+    "explanation": "JumpStart acelera o inicio com modelos e solucoes prontas. Studio e o ambiente de trabalho, Guardrails lida com seguranca em GenAI e Redshift e data warehouse.",
+    "service": "Amazon SageMaker JumpStart",
+    "difficulty": "Intermediário",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q016",
+    "question": "Qual recurso do SageMaker ajuda a armazenar, versionar e reutilizar features para evitar divergencia entre treino e inferencia?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Feature Store",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Data Wrangler",
+        "correct": false
+      },
+      {
+        "text": "Amazon S3",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      }
+    ],
+    "explanation": "Feature Store centraliza features reutilizaveis e consistentes. Data Wrangler prepara dados, S3 armazena objetos, e Kinesis lida com streaming.",
+    "service": "Amazon SageMaker Feature Store",
+    "difficulty": "Intermediário",
+    "category": "MLOps"
+  },
+  {
+    "id": "Q017",
+    "question": "Qual recurso do SageMaker e o mais indicado para automatizar workflows de MLOps, inclusive retreinamento e etapas reproduziveis de ponta a ponta?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Pipelines",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Model Cards",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      }
+    ],
+    "explanation": "Pipelines funciona como CI/CD para ML, orquestrando etapas reproduziveis. Model Cards documenta modelos, Athena consulta dados no S3 e Artifact distribui relatorios de compliance da AWS.",
+    "service": "Amazon SageMaker Pipelines",
+    "difficulty": "Intermediário",
+    "category": "MLOps"
+  },
+  {
+    "id": "Q018",
+    "question": "Qual ambiente da AWS concentra notebooks, preparo de dados e outras ferramentas do ciclo de vida de ML em uma IDE unificada?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Studio",
+        "correct": true
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue DataBrew",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      }
+    ],
+    "explanation": "SageMaker Studio e o ambiente central de trabalho do cientista de dados. QuickSight e BI, DataBrew prepara dados visualmente e Lex constroi bots por intents.",
+    "service": "Amazon SageMaker Studio",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q019",
+    "question": "Qual recurso do SageMaker foi feito para preparar dados e criar features por transformacoes visuais dentro do ecossistema SageMaker?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Data Wrangler",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      }
+    ],
+    "explanation": "Data Wrangler foca preparo de dados e engenharia de atributos. Model Monitor olha producao, CloudTrail registra chamadas de API e Personalize gera recomendacoes.",
+    "service": "Amazon SageMaker Data Wrangler",
+    "difficulty": "Intermediário",
+    "category": "Dados para ML"
+  },
+  {
+    "id": "Q020",
+    "question": "Qual recurso da AWS foi criado para documentar o proposito, riscos, metricas e decisoes do seu modelo em um registro unico?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Model Cards",
+        "correct": true
+      },
+      {
+        "text": "AI Service Cards (AWS)",
+        "correct": false
+      },
+      {
+        "text": "AWS Well-Architected Framework",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": false
+      }
+    ],
+    "explanation": "Model Cards documenta o seu modelo e seu processo de governanca. AI Service Cards descreve servicos de IA da AWS. Well-Architected traz boas praticas gerais. Model Evaluation compara FMs.",
+    "service": "Amazon SageMaker Model Cards",
+    "difficulty": "Intermediário",
+    "category": "Governança"
+  },
+  {
+    "id": "Q021",
+    "question": "Qual item da AWS deve ser consultado quando voce quer entender limitacoes, uso responsavel e consideracoes de transparencia de um servico de IA da propria AWS?",
+    "options": [
+      {
+        "text": "AI Service Cards (AWS)",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Model Cards",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      }
+    ],
+    "explanation": "AI Service Cards explicam uso responsavel e limitacoes dos servicos de IA da AWS. Model Cards documenta o seu modelo. Artifact traz relatorios de conformidade, e Knowledge Bases trata RAG.",
+    "service": "AI Service Cards (AWS)",
+    "difficulty": "Básico",
+    "category": "IA responsável"
+  },
+  {
+    "id": "Q022",
+    "question": "Qual servico da AWS realiza NLP em texto, identificando sentimento, entidades, idioma, frases-chave e PII?",
+    "options": [
+      {
+        "text": "Amazon Comprehend",
+        "correct": true
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      },
+      {
+        "text": "Amazon Textract",
+        "correct": false
+      }
+    ],
+    "explanation": "Comprehend trabalha com texto e tarefas de NLP. Rekognition olha imagens e videos. Translate traduz idiomas, e Textract extrai campos de documentos.",
+    "service": "Amazon Comprehend",
+    "difficulty": "Básico",
+    "category": "NLP"
+  },
+  {
+    "id": "Q023",
+    "question": "Para extrair medicamentos, diagnosticos e dosagens de texto clinico nao estruturado, qual servico e o mais apropriado?",
+    "options": [
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": true
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      }
+    ],
+    "explanation": "Comprehend Medical foi criado para texto clinico. HealthScribe e mais indicado para audio de consultas com geracao de notas. Transcribe transforma audio em texto, e Macie protege dados no S3.",
+    "service": "Amazon Comprehend Medical",
+    "difficulty": "Intermediário",
+    "category": "NLP"
+  },
+  {
+    "id": "Q024",
+    "question": "Um hospital quer transcrever a conversa entre medico e paciente e gerar notas estruturadas automaticamente. Qual servico atende melhor esse caso?",
+    "options": [
+      {
+        "text": "AWS HealthScribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      }
+    ],
+    "explanation": "HealthScribe e especifico para audio clinico, combinando transcricao e resumo medico estruturado. Comprehend Medical trata texto clinico ja existente, Translate traduz e Kendra busca documentos.",
+    "service": "AWS HealthScribe",
+    "difficulty": "Intermediário",
+    "category": "Saúde e IA"
+  },
+  {
+    "id": "Q025",
+    "question": "Qual servico da AWS converte fala em texto e pode ser usado para legendas, diarizacao e transcricao de call center?",
+    "options": [
+      {
+        "text": "Amazon Transcribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      }
+    ],
+    "explanation": "Transcribe faz speech-to-text. Polly e text-to-speech. Lex cria bots baseados em intents. Personalize recomenda conteudo.",
+    "service": "Amazon Transcribe",
+    "difficulty": "Básico",
+    "category": "Áudio"
+  },
+  {
+    "id": "Q026",
+    "question": "Qual servico da AWS gera fala natural a partir de texto, com suporte a SSML e controle de pronuncia?",
+    "options": [
+      {
+        "text": "Amazon Polly",
+        "correct": true
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": false
+      }
+    ],
+    "explanation": "Polly converte texto em fala. Transcribe faz o inverso. Comprehend analisa texto, e Fraud Detector trata fraude online.",
+    "service": "Amazon Polly",
+    "difficulty": "Básico",
+    "category": "Áudio"
+  },
+  {
+    "id": "Q027",
+    "question": "Qual servico deve ser usado quando a principal necessidade e traduzir automaticamente conteudo entre idiomas?",
+    "options": [
+      {
+        "text": "Amazon Translate",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Translate e especifico para traducao neural. Comprehend pode detectar idioma, mas nao e a ferramenta primaria de traducao. Kendra e busca corporativa, e Guardrails filtra saidas de GenAI.",
+    "service": "Amazon Translate",
+    "difficulty": "Básico",
+    "category": "NLP"
+  },
+  {
+    "id": "Q028",
+    "question": "Qual servico da AWS analisa imagens e videos para detectar rostos, objetos, cenas e moderacao de conteudo?",
+    "options": [
+      {
+        "text": "Amazon Rekognition",
+        "correct": true
+      },
+      {
+        "text": "Amazon Textract",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      }
+    ],
+    "explanation": "Rekognition cobre analise visual de imagens e videos. Textract e especializado em documentos. Comprehend atua em texto, e Athena consulta dados no S3.",
+    "service": "Amazon Rekognition",
+    "difficulty": "Básico",
+    "category": "Visão computacional"
+  },
+  {
+    "id": "Q029",
+    "question": "Qual servico da AWS deve ser usado para extrair texto, formularios, tabelas e campos de PDFs ou documentos digitalizados?",
+    "options": [
+      {
+        "text": "Amazon Textract",
+        "correct": true
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Textract e a resposta correta para documentos, formularios, tabelas e faturas. Rekognition olha cenas e objetos em imagens e videos. Translate traduz textos e Agents orquestra acoes de GenAI.",
+    "service": "Amazon Textract",
+    "difficulty": "Básico",
+    "category": "Documentos"
+  },
+  {
+    "id": "Q030",
+    "question": "Qual servico da AWS descobre e classifica PII armazenada em buckets do Amazon S3?",
+    "options": [
+      {
+        "text": "Amazon Macie",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      }
+    ],
+    "explanation": "Macie protege dados sensiveis em repouso no S3. Comprehend detecta PII dentro do texto enviado para analise. Lex cria bots e Config acompanha conformidade de recursos.",
+    "service": "Amazon Macie",
+    "difficulty": "Básico",
+    "category": "Segurança e governança"
+  },
+  {
+    "id": "Q031",
+    "question": "Qual servico e mais adequado quando a empresa quer busca inteligente em repositorios de documentos corporativos usando linguagem natural?",
+    "options": [
+      {
+        "text": "Amazon Kendra",
+        "correct": true
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      }
+    ],
+    "explanation": "Kendra foi desenhado para busca semantica em documentos corporativos. Q Business vai alem da busca e funciona como assistente GenAI conectado aos dados. Lex e bot por intents, e CloudWatch e observabilidade.",
+    "service": "Amazon Kendra",
+    "difficulty": "Intermediário",
+    "category": "Busca semântica"
+  },
+  {
+    "id": "Q032",
+    "question": "Qual servico da AWS e um assistente corporativo de GenAI conectado as fontes de dados da empresa e capaz de respeitar permissoes de cada usuario?",
+    "options": [
+      {
+        "text": "Amazon Q Business",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": false
+      }
+    ],
+    "explanation": "Q Business e a resposta quando a prova fala em assistente corporativo com respostas contextualizadas e respeito a autorizacoes dos usuarios. Kendra busca e retorna documentos. Lex e um bot de intents. OpenSearch e motor de busca e vetor.",
+    "service": "Amazon Q Business",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q033",
+    "question": "Qual servico deve ser escolhido para criar chatbots de voz e texto baseados em intents, utterances e slots?",
+    "options": [
+      {
+        "text": "Amazon Lex",
+        "correct": true
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      }
+    ],
+    "explanation": "Lex foi feito para fluxos estruturados de conversa e IVR usando intents e slots. Q Business e assistente GenAI sobre dados corporativos. Knowledge Bases faz RAG, e Translate traduz textos.",
+    "service": "Amazon Lex",
+    "difficulty": "Básico",
+    "category": "Conversação"
+  },
+  {
+    "id": "Q034",
+    "question": "Qual servico da AWS ajuda desenvolvedores a escrever codigo, gerar testes e modernizar aplicacoes?",
+    "options": [
+      {
+        "text": "Amazon Q Developer",
+        "correct": true
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "AWS DeepRacer",
+        "correct": false
+      }
+    ],
+    "explanation": "Q Developer e o assistente voltado ao trabalho de desenvolvimento. Q Business atende usuarios corporativos de negocio. QuickSight faz BI, e DeepRacer e plataforma educacional de reinforcement learning.",
+    "service": "Amazon Q Developer",
+    "difficulty": "Básico",
+    "category": "Produtividade com IA"
+  },
+  {
+    "id": "Q035",
+    "question": "Qual servico da AWS oferece dashboards de BI e pode responder perguntas em linguagem natural sobre visualizacoes?",
+    "options": [
+      {
+        "text": "Amazon QuickSight",
+        "correct": true
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      }
+    ],
+    "explanation": "QuickSight e a plataforma de BI da AWS, incluindo perguntas em linguagem natural com Amazon Q. Athena consulta dados, Kinesis lida com streaming e Transcribe converte audio em texto.",
+    "service": "Amazon QuickSight",
+    "difficulty": "Básico",
+    "category": "Analytics"
+  },
+  {
+    "id": "Q036",
+    "question": "Qual servico da AWS e apropriado para gerar recomendacoes personalizadas em tempo real com base no historico de interacoes do usuario?",
+    "options": [
+      {
+        "text": "Amazon Personalize",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      }
+    ],
+    "explanation": "Personalize atende cenarios de recomendacao de produtos, filmes ou conteudo. Kendra busca documentos, Guardrails filtra respostas de GenAI e Config avalia conformidade de recursos.",
+    "service": "Amazon Personalize",
+    "difficulty": "Intermediário",
+    "category": "Recomendação"
+  },
+  {
+    "id": "Q037",
+    "question": "Quando a pergunta cita explicitamente deteccao de fraude online em pagamentos ou criacao de contas falsas, qual servico costuma ser a melhor resposta?",
+    "options": [
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Fraud Detector e muito direto na prova para casos de fraude online. Clarify trata vies e explicabilidade. Rekognition e visao computacional, e Agents orquestra acoes em GenAI.",
+    "service": "Amazon Fraud Detector",
+    "difficulty": "Básico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "Q038",
+    "question": "Qual servico da AWS e indicado para ingestao e processamento de dados em streaming, em tempo real?",
+    "options": [
+      {
+        "text": "Amazon Kinesis",
+        "correct": true
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Aurora PostgreSQL",
+        "correct": false
+      }
+    ],
+    "explanation": "Kinesis e a resposta natural para streaming e clickstream. Redshift e warehouse analitico, Artifact distribui relatorios de compliance, e Aurora PostgreSQL e banco relacional.",
+    "service": "Amazon Kinesis",
+    "difficulty": "Básico",
+    "category": "Dados e streaming"
+  },
+  {
+    "id": "Q039",
+    "question": "Qual servico da AWS deve ser escolhido para ETL serverless com catalogo de metadados, sem gerenciar servidores?",
+    "options": [
+      {
+        "text": "AWS Glue",
+        "correct": true
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "Amazon EC2",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      }
+    ],
+    "explanation": "Glue cobre ETL serverless e Data Catalog. EMR e cluster big data mais pesado. EC2 exige gestao de instancias e CloudTrail serve para auditoria.",
+    "service": "AWS Glue",
+    "difficulty": "Intermediário",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "Q040",
+    "question": "Qual servico permite consultar dados no Amazon S3 diretamente com SQL, sem precisar carregar tudo para um banco antes?",
+    "options": [
+      {
+        "text": "Amazon Athena",
+        "correct": true
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      }
+    ],
+    "explanation": "Athena e a resposta para analise ad hoc e serverless sobre dados no S3 usando SQL. Redshift e warehouse com foco em performance sustentada. Kinesis e streaming, e Polly gera audio.",
+    "service": "Amazon Athena",
+    "difficulty": "Básico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "Q041",
+    "question": "Qual servico da AWS e um data warehouse gerenciado para analytics em grande escala e ainda permite treinar modelos via SQL com Redshift ML?",
+    "options": [
+      {
+        "text": "Amazon Redshift",
+        "correct": true
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Q Developer",
+        "correct": false
+      }
+    ],
+    "explanation": "Redshift e o warehouse gerenciado da AWS para analytics em escala, com recurso de ML via SQL. Athena consulta dados no S3 sem warehouse. Glue faz ETL e Q Developer ajuda em codigo.",
+    "service": "Amazon Redshift",
+    "difficulty": "Intermediário",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "Q042",
+    "question": "Qual servico da AWS deve ser usado quando a empresa quer assinar e consumir datasets de terceiros para treinamento ou enriquecimento de modelos?",
+    "options": [
+      {
+        "text": "AWS Data Exchange",
+        "correct": true
+      },
+      {
+        "text": "Amazon S3",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Flows",
+        "correct": false
+      }
+    ],
+    "explanation": "Data Exchange e o marketplace de datasets de terceiros. S3 armazena objetos, Config avalia conformidade e Bedrock Flows orquestra fluxos de GenAI.",
+    "service": "AWS Data Exchange",
+    "difficulty": "Intermediário",
+    "category": "Dados para ML"
+  },
+  {
+    "id": "Q043",
+    "question": "Qual servico da AWS e mais apropriado para processamento distribuido de big data com Spark ou Hadoop em grande escala?",
+    "options": [
+      {
+        "text": "Amazon EMR",
+        "correct": true
+      },
+      {
+        "text": "AWS Glue DataBrew",
+        "correct": false
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      }
+    ],
+    "explanation": "EMR atende processamento distribuido pesado com Spark e Hadoop. DataBrew foca limpeza visual de dados. Personalize faz recomendacoes e Lex cria bots.",
+    "service": "Amazon EMR",
+    "difficulty": "Intermediário",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "Q044",
+    "question": "Qual servico da AWS costuma ser a base para armazenar datasets, artefatos de modelos e fontes de RAG?",
+    "options": [
+      {
+        "text": "Amazon S3",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      }
+    ],
+    "explanation": "S3 aparece com frequencia como origem e repositorio de dados em questoes de ML e IA. Polly gera audio, CloudTrail registra APIs e Lex cria chatbots.",
+    "service": "Amazon S3",
+    "difficulty": "Básico",
+    "category": "Dados para ML"
+  },
+  {
+    "id": "Q045",
+    "question": "Qual servico e o vector store padrao criado pelo Amazon Bedrock Knowledge Bases em muitos cenarios?",
+    "options": [
+      {
+        "text": "Amazon OpenSearch Service / Serverless",
+        "correct": true
+      },
+      {
+        "text": "Amazon DynamoDB",
+        "correct": false
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      }
+    ],
+    "explanation": "OpenSearch Serverless e a resposta classica de prova como vector store padrao do Bedrock Knowledge Bases. DynamoDB nao e a resposta esperada nesse contexto. CloudWatch e observabilidade e Artifact e compliance.",
+    "service": "Amazon OpenSearch Service / Serverless",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q046",
+    "question": "Qual opcao da AWS pode servir como armazenamento vetorial para RAG ao usar a extensao pgvector em um banco relacional gerenciado?",
+    "options": [
+      {
+        "text": "Amazon Aurora PostgreSQL / RDS (pgvector)",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      },
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": false
+      }
+    ],
+    "explanation": "Aurora PostgreSQL com pgvector aparece na lista de vector stores aceitos para RAG. Polly, Config e Fraud Detector nao atendem esse papel.",
+    "service": "Amazon Aurora PostgreSQL / RDS (pgvector)",
+    "difficulty": "Avançado",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q047",
+    "question": "Qual opcao da AWS e especialmente relevante quando o problema envolve relacionamentos complexos em grafo e tambem pode aparecer como vector store?",
+    "options": [
+      {
+        "text": "Amazon Neptune / Neptune Analytics",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      }
+    ],
+    "explanation": "Neptune e banco de grafos e o Neptune Analytics pode entrar em cenarios de busca vetorial. Macie protege dados no S3, Translate traduz idiomas e QuickSight faz BI.",
+    "service": "Amazon Neptune / Neptune Analytics",
+    "difficulty": "Avançado",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q048",
+    "question": "Qual servico da AWS gerencia chaves de criptografia para proteger dados em repouso?",
+    "options": [
+      {
+        "text": "AWS KMS",
+        "correct": true
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      }
+    ],
+    "explanation": "KMS gerencia chaves e criptografia em repouso. CloudTrail audita APIs, Kendra faz busca semantica e Transcribe gera transcricoes.",
+    "service": "AWS KMS",
+    "difficulty": "Básico",
+    "category": "Segurança e governança"
+  },
+  {
+    "id": "Q049",
+    "question": "Quando a prova pergunta sobre acesso seguro aos recursos da AWS, qual principio costuma ser a melhor pratica mais importante?",
+    "options": [
+      {
+        "text": "Menor privilegio com uso de roles no AWS IAM",
+        "correct": true
+      },
+      {
+        "text": "Criar uma unica credencial permanente para todos os usuarios",
+        "correct": false
+      },
+      {
+        "text": "Permitir acesso total para simplificar a operacao",
+        "correct": false
+      },
+      {
+        "text": "Usar somente seguranca por rede, sem IAM",
+        "correct": false
+      }
+    ],
+    "explanation": "IAM e a resposta central para controle de acesso. Na prova, a pratica preferida e menor privilegio e roles em vez de chaves fixas. As outras opcoes aumentam risco ou ignoram o controle de identidade.",
+    "service": "AWS IAM",
+    "difficulty": "Básico",
+    "category": "Segurança e governança"
+  },
+  {
+    "id": "Q050",
+    "question": "Qual servico registra chamadas de API da conta da AWS para auditoria, rastreabilidade e investigacao?",
+    "options": [
+      {
+        "text": "AWS CloudTrail",
+        "correct": true
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      }
+    ],
+    "explanation": "CloudTrail responde ao classico 'quem chamou o que e quando'. CloudWatch cobre logs, metricas e alarmes operacionais. KMS faz criptografia e Canvas oferece AutoML visual.",
+    "service": "AWS CloudTrail",
+    "difficulty": "Básico",
+    "category": "Segurança e governança"
+  },
+  {
+    "id": "Q051",
+    "question": "Qual servico deve ser usado para acompanhar metricas, logs, latencia, invocacoes e alarmes de aplicacoes ou endpoints de IA na AWS?",
+    "options": [
+      {
+        "text": "Amazon CloudWatch",
+        "correct": true
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      }
+    ],
+    "explanation": "CloudWatch e observabilidade: metricas, logs e alarmes. CloudTrail e auditoria de chamadas de API. Artifact e relatorios de compliance, e Translate traduz textos.",
+    "service": "Amazon CloudWatch",
+    "difficulty": "Básico",
+    "category": "Operações"
+  },
+  {
+    "id": "Q052",
+    "question": "Qual servico da AWS avalia continuamente se a configuracao dos recursos esta em conformidade com regras e politicas?",
+    "options": [
+      {
+        "text": "AWS Config",
+        "correct": true
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker JumpStart",
+        "correct": false
+      }
+    ],
+    "explanation": "Config monitora conformidade da configuracao dos recursos. Artifact fornece documentos de compliance da AWS. Agents executa acoes com FMs, e JumpStart acelera modelos pre-treinados.",
+    "service": "AWS Config",
+    "difficulty": "Intermediário",
+    "category": "Segurança e governança"
+  },
+  {
+    "id": "Q053",
+    "question": "Qual servico da AWS deve ser consultado para baixar relatórios como SOC, ISO ou PCI DSS emitidos pela propria AWS?",
+    "options": [
+      {
+        "text": "AWS Artifact",
+        "correct": true
+      },
+      {
+        "text": "AWS Audit Manager",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      }
+    ],
+    "explanation": "Artifact e o portal self-service de relatorios e acordos da AWS. Audit Manager coleta evidencias do seu ambiente. Config avalia configuracoes, e Kinesis trata streaming.",
+    "service": "AWS Artifact",
+    "difficulty": "Básico",
+    "category": "Compliance"
+  },
+  {
+    "id": "Q054",
+    "question": "Qual servico ajuda a coletar evidencias continuamente e mapear recursos do seu ambiente a frameworks de auditoria?",
+    "options": [
+      {
+        "text": "AWS Audit Manager",
+        "correct": true
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "Amazon Nova",
+        "correct": false
+      }
+    ],
+    "explanation": "Audit Manager olha para o ambiente do cliente e automatiza coleta de evidencias. Artifact entrega documentos da AWS. Polly e TTS, e Nova e familia de modelos no Bedrock.",
+    "service": "AWS Audit Manager",
+    "difficulty": "Intermediário",
+    "category": "Compliance"
+  },
+  {
+    "id": "Q055",
+    "question": "Qual recurso da AWS permite acessar Bedrock e SageMaker de forma privada, sem trafego saindo para a internet publica?",
+    "options": [
+      {
+        "text": "AWS PrivateLink / VPC endpoints",
+        "correct": true
+      },
+      {
+        "text": "Amazon CloudFront",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "AWS DeepRacer",
+        "correct": false
+      }
+    ],
+    "explanation": "PrivateLink e VPC endpoints atendem cenarios de acesso privado a servicos gerenciados. CloudFront distribui conteudo, Kendra busca documentos e DeepRacer e educacional.",
+    "service": "AWS PrivateLink / VPC endpoints",
+    "difficulty": "Intermediário",
+    "category": "Segurança de rede"
+  },
+  {
+    "id": "Q056",
+    "question": "Qual servico costuma ser o motor dos action groups do Amazon Bedrock Agents e tambem e util em pre-processamento ou pos-processamento?",
+    "options": [
+      {
+        "text": "AWS Lambda",
+        "correct": true
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      }
+    ],
+    "explanation": "Lambda executa codigo sob demanda e aparece frequentemente por tras de action groups. Athena consulta dados, Macie protege S3 e Personalize recomenda conteudo.",
+    "service": "AWS Lambda",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q057",
+    "question": "Se uma empresa precisa de instancias com aceleradores para treinar ou servir modelos, qual grupo de recursos da AWS costuma aparecer como resposta?",
+    "options": [
+      {
+        "text": "Amazon EC2 com familias P, G, Trn e Inf",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      }
+    ],
+    "explanation": "As familias P e G trazem GPUs, Trn esta associada a Trainium para treino e Inf a Inferentia para inferencia. As outras opcoes nao sao infraestrutura computacional para modelos.",
+    "service": "Amazon EC2 (famílias P, G, Trn, Inf)",
+    "difficulty": "Intermediário",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "Q058",
+    "question": "Qual chip proprio da AWS e voltado principalmente para reduzir custo de treinamento de modelos?",
+    "options": [
+      {
+        "text": "AWS Trainium",
+        "correct": true
+      },
+      {
+        "text": "AWS Inferentia",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon Textract",
+        "correct": false
+      }
+    ],
+    "explanation": "Trainium e desenhado para treinamento. Inferentia e focado em inferencia. KMS gerencia chaves e Textract extrai informacoes de documentos.",
+    "service": "AWS Trainium",
+    "difficulty": "Básico",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "Q059",
+    "question": "Qual chip proprio da AWS e voltado principalmente para reduzir custo e latencia de inferencia?",
+    "options": [
+      {
+        "text": "AWS Inferentia",
+        "correct": true
+      },
+      {
+        "text": "AWS Trainium",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "AWS Audit Manager",
+        "correct": false
+      }
+    ],
+    "explanation": "Inferentia foi criado para inferencia eficiente. Trainium e para treinamento. Kendra e busca semantica e Audit Manager cuida de evidencias de auditoria.",
+    "service": "AWS Inferentia",
+    "difficulty": "Básico",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "Q060",
+    "question": "Qual familia de foundation models proprios da AWS no Bedrock e conhecida por capacidades multimodais com texto, imagem e video?",
+    "options": [
+      {
+        "text": "Amazon Nova",
+        "correct": true
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Nova e a familia multimodal da propria AWS no Bedrock. Lex e chatbot estruturado, Glue e ETL e Macie protege dados no S3.",
+    "service": "Amazon Nova",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q061",
+    "question": "Qual familia de modelos da AWS no Bedrock e lembrada na prova especialmente pela opcao de embeddings para RAG?",
+    "options": [
+      {
+        "text": "Amazon Titan",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      },
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": false
+      }
+    ],
+    "explanation": "Titan inclui modelos de embeddings e aparece muito em cenarios de vetorizar documentos para RAG. Polly gera fala, Config faz conformidade e Fraud Detector atua em fraude.",
+    "service": "Amazon Titan",
+    "difficulty": "Intermediário",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q062",
+    "question": "Qual recurso da AWS e citado como forma pratica de aprender reinforcement learning, mas nao como servico de producao para empresas?",
+    "options": [
+      {
+        "text": "AWS DeepRacer",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      }
+    ],
+    "explanation": "DeepRacer e uma plataforma educacional e competitiva para aprender reinforcement learning. As outras alternativas pertencem a dominios diferentes e nao cumprem esse papel de aprendizado pratico.",
+    "service": "AWS DeepRacer",
+    "difficulty": "Básico",
+    "category": "Conceitos de ML"
+  },
+  {
+    "id": "Q063",
+    "question": "Qual framework da AWS reune boas praticas em pilares como seguranca, custo e performance, incluindo lentes uteis para ML e IA responsavel?",
+    "options": [
+      {
+        "text": "AWS Well-Architected Framework",
+        "correct": true
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      }
+    ],
+    "explanation": "O Well-Architected Framework orienta boas praticas arquiteturais, inclusive em ML. CloudTrail e auditoria, Bedrock Agents orquestra tarefas e Rekognition analisa imagens.",
+    "service": "AWS Well-Architected Framework",
+    "difficulty": "Intermediário",
+    "category": "IA responsável"
+  },
+  {
+    "id": "Q064",
+    "question": "Uma questao menciona analise de imagens e videos para detectar objetos, mas outra fala em extrair tabelas e campos de faturas. Qual par de servicos diferencia corretamente esses cenarios?",
+    "options": [
+      {
+        "text": "Amazon Rekognition para imagens e videos; Amazon Textract para documentos e formularios",
+        "correct": true
+      },
+      {
+        "text": "Amazon Textract para imagens e videos; Amazon Rekognition para tabelas e faturas",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend para imagens e videos; Amazon Macie para formularios",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex para imagens e videos; Amazon Transcribe para faturas",
+        "correct": false
+      }
+    ],
+    "explanation": "Rekognition olha o mundo visual em geral, enquanto Textract e especializado em documentos, formularios e tabelas. As outras combinacoes misturam servicos de texto, seguranca ou conversa com tarefas visuais inadequadas.",
+    "service": "Amazon Rekognition / Amazon Textract",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q065",
+    "question": "Qual afirmacao diferencia corretamente Amazon Comprehend de Amazon Macie?",
+    "options": [
+      {
+        "text": "Comprehend detecta PII dentro do texto analisado; Macie descobre PII em repouso no Amazon S3.",
+        "correct": true
+      },
+      {
+        "text": "Comprehend e para criptografia e Macie e para dashboards.",
+        "correct": false
+      },
+      {
+        "text": "Comprehend extrai tabelas de PDFs e Macie transcreve audio.",
+        "correct": false
+      },
+      {
+        "text": "Comprehend e para streaming e Macie para recomendacoes.",
+        "correct": false
+      }
+    ],
+    "explanation": "Essa e uma confusao classica da prova. Comprehend trabalha com NLP em texto enviado para analise. Macie procura dados sensiveis armazenados no S3. As outras opcoes atribuem funcoes de outros servicos.",
+    "service": "Amazon Comprehend / Amazon Macie",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q066",
+    "question": "Qual comparacao esta correta entre SageMaker Ground Truth e Amazon A2I?",
+    "options": [
+      {
+        "text": "Ground Truth rotula dados de treino; A2I revisa inferencias em producao.",
+        "correct": true
+      },
+      {
+        "text": "Ground Truth monitora drift; A2I faz ETL serverless.",
+        "correct": false
+      },
+      {
+        "text": "Ground Truth gera audio; A2I faz embeddings.",
+        "correct": false
+      },
+      {
+        "text": "Ground Truth protege S3; A2I traduz documentos.",
+        "correct": false
+      }
+    ],
+    "explanation": "Ground Truth e para dataset de treinamento. A2I entra quando previsoes reais precisam de revisao humana por baixa confianca. As demais alternativas descrevem servicos diferentes.",
+    "service": "Amazon SageMaker Ground Truth / Amazon A2I",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q067",
+    "question": "Qual diferenca melhor resume Amazon Kendra e Amazon Q Business?",
+    "options": [
+      {
+        "text": "Kendra foca busca e descoberta de documentos; Q Business atua como assistente GenAI conectado aos dados e pode responder de forma mais conversacional.",
+        "correct": true
+      },
+      {
+        "text": "Kendra e para criar dashboards e Q Business para criptografia.",
+        "correct": false
+      },
+      {
+        "text": "Kendra faz transcricao de audio e Q Business faz OCR.",
+        "correct": false
+      },
+      {
+        "text": "Kendra e chip de inferencia e Q Business e chip de treinamento.",
+        "correct": false
+      }
+    ],
+    "explanation": "Kendra e busca corporativa semantica. Q Business e um assistente de GenAI para trabalho sobre dados corporativos. As outras alternativas confundem analytics, seguranca e hardware.",
+    "service": "Amazon Kendra / Amazon Q Business",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q068",
+    "question": "Qual comparacao esta correta entre Amazon Lex e Amazon Q Business?",
+    "options": [
+      {
+        "text": "Lex cria bots estruturados com intents e slots; Q Business e um assistente GenAI sobre dados corporativos.",
+        "correct": true
+      },
+      {
+        "text": "Lex e OCR de documentos; Q Business e BI.",
+        "correct": false
+      },
+      {
+        "text": "Lex e warehouse; Q Business e streaming.",
+        "correct": false
+      },
+      {
+        "text": "Lex e servico de compliance; Q Business e service card.",
+        "correct": false
+      }
+    ],
+    "explanation": "Lex resolve fluxos conversacionais estruturados, inclusive IVR. Q Business e a resposta quando o foco e assistente corporativo com GenAI. As demais opcoes descrevem outros servicos.",
+    "service": "Amazon Lex / Amazon Q Business",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q069",
+    "question": "Qual afirmacao diferencia melhor Amazon Bedrock de Amazon SageMaker AI?",
+    "options": [
+      {
+        "text": "Bedrock e para consumir foundation models via API; SageMaker AI e para construir, treinar e hospedar modelos com mais controle.",
+        "correct": true
+      },
+      {
+        "text": "Bedrock e para dashboards; SageMaker AI e para OCR.",
+        "correct": false
+      },
+      {
+        "text": "Bedrock e para logs; SageMaker AI para auditoria de APIs.",
+        "correct": false
+      },
+      {
+        "text": "Bedrock e para voz; SageMaker AI para traducao.",
+        "correct": false
+      }
+    ],
+    "explanation": "Essa e uma divisao central da prova. Bedrock simplifica o consumo de FMs prontos. SageMaker AI entrega o ciclo de vida de ML customizado. As outras opcoes pertencem a dominios diferentes.",
+    "service": "Amazon Bedrock / Amazon SageMaker AI",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q070",
+    "question": "Quando a empresa quer usar dados proprios para melhorar respostas sem alterar pesos do modelo, qual estrategia costuma ser preferida em vez de fine-tuning?",
+    "options": [
+      {
+        "text": "RAG com Amazon Bedrock Knowledge Bases",
+        "correct": true
+      },
+      {
+        "text": "Rotulagem com Amazon SageMaker Ground Truth",
+        "correct": false
+      },
+      {
+        "text": "Moderacao com Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "Criptografia com AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "Knowledge Bases permite injetar contexto em tempo real, normalmente com menor custo e mais agilidade que fine-tuning. Ground Truth rotula dados, Rekognition analisa imagens e KMS cuida de criptografia.",
+    "service": "Amazon Bedrock Knowledge Bases",
+    "difficulty": "Avançado",
+    "category": "IA generativa"
+  },
+  {
+    "id": "Q071",
+    "question": "Qual alternativa diferencia corretamente SageMaker Autopilot de SageMaker Canvas?",
+    "options": [
+      {
+        "text": "Autopilot e AutoML orientado a codigo/notebooks; Canvas e AutoML visual sem codigo.",
+        "correct": true
+      },
+      {
+        "text": "Autopilot e OCR; Canvas e speech-to-text.",
+        "correct": false
+      },
+      {
+        "text": "Autopilot e monitoramento em producao; Canvas e compliance.",
+        "correct": false
+      },
+      {
+        "text": "Autopilot e chatbot; Canvas e vector store.",
+        "correct": false
+      }
+    ],
+    "explanation": "Autopilot e associado a times mais tecnicos, enquanto Canvas atende perfis de negocio sem programacao. As outras opcoes tratam de dominos totalmente diferentes.",
+    "service": "Amazon SageMaker Autopilot / Amazon SageMaker Canvas",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q072",
+    "question": "Qual comparacao esta correta entre SageMaker Clarify e SageMaker Model Monitor?",
+    "options": [
+      {
+        "text": "Clarify trata vies e explicabilidade; Model Monitor detecta drift e degradacao apos o deploy.",
+        "correct": true
+      },
+      {
+        "text": "Clarify faz ETL; Model Monitor cria chatbots.",
+        "correct": false
+      },
+      {
+        "text": "Clarify traduz idiomas; Model Monitor gera audio.",
+        "correct": false
+      },
+      {
+        "text": "Clarify baixa relatorios SOC; Model Monitor gerencia chaves.",
+        "correct": false
+      }
+    ],
+    "explanation": "Clarify e focado em fairness e interpretabilidade. Model Monitor observa o comportamento do modelo em producao. As outras alternativas descrevem servicos sem relacao.",
+    "service": "Amazon SageMaker Clarify / Amazon SageMaker Model Monitor",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q073",
+    "question": "Qual afirmacao diferencia corretamente Amazon SageMaker Model Cards de AI Service Cards da AWS?",
+    "options": [
+      {
+        "text": "Model Cards documenta o seu modelo; AI Service Cards documenta servicos de IA da AWS.",
+        "correct": true
+      },
+      {
+        "text": "Model Cards e para OCR; AI Service Cards e para streaming.",
+        "correct": false
+      },
+      {
+        "text": "Model Cards e para criptografia; AI Service Cards e para data warehouse.",
+        "correct": false
+      },
+      {
+        "text": "Model Cards e para transcricao; AI Service Cards e para traducao.",
+        "correct": false
+      }
+    ],
+    "explanation": "Essa distincao aparece muito em governanca. Model Cards trata do seu modelo e suas metricas. AI Service Cards explica os servicos de IA da AWS. As demais alternativas nao fazem sentido para esses artefatos.",
+    "service": "Amazon SageMaker Model Cards / AI Service Cards",
+    "difficulty": "Intermediário",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q074",
+    "question": "Qual servico converte texto em fala e qual faz o inverso, fala em texto?",
+    "options": [
+      {
+        "text": "Amazon Polly converte texto em fala; Amazon Transcribe converte fala em texto.",
+        "correct": true
+      },
+      {
+        "text": "Amazon Transcribe converte texto em fala; Amazon Polly converte fala em texto.",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex converte texto em fala; Amazon Athena converte fala em texto.",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra converte texto em fala; Amazon Macie converte fala em texto.",
+        "correct": false
+      }
+    ],
+    "explanation": "Polly e TTS e Transcribe e STT. Essa e uma pegadinha comum e as outras combinacoes atribuem a servicos errados capacidades que eles nao possuem.",
+    "service": "Amazon Polly / Amazon Transcribe",
+    "difficulty": "Básico",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q075",
+    "question": "Qual afirmacao diferencia corretamente AWS CloudTrail de Amazon CloudWatch?",
+    "options": [
+      {
+        "text": "CloudTrail registra chamadas de API para auditoria; CloudWatch acompanha metricas, logs e alarmes.",
+        "correct": true
+      },
+      {
+        "text": "CloudTrail gera dashboards e CloudWatch rotula dados.",
+        "correct": false
+      },
+      {
+        "text": "CloudTrail traduz documentos e CloudWatch cria embeddings.",
+        "correct": false
+      },
+      {
+        "text": "CloudTrail e um chip de treino e CloudWatch um chip de inferencia.",
+        "correct": false
+      }
+    ],
+    "explanation": "CloudTrail responde auditoria e rastreabilidade. CloudWatch responde operacao e observabilidade. As outras opcoes misturam funcoes de analytics, IA e hardware.",
+    "service": "AWS CloudTrail / Amazon CloudWatch",
+    "difficulty": "Básico",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q076",
+    "question": "Qual diferenca esta correta entre AWS Trainium e AWS Inferentia?",
+    "options": [
+      {
+        "text": "Trainium e focado em treinamento; Inferentia e focado em inferencia.",
+        "correct": true
+      },
+      {
+        "text": "Trainium e OCR; Inferentia e traducao.",
+        "correct": false
+      },
+      {
+        "text": "Trainium e BI; Inferentia e compliance.",
+        "correct": false
+      },
+      {
+        "text": "Trainium e busca semantica; Inferentia e streaming.",
+        "correct": false
+      }
+    ],
+    "explanation": "A prova costuma cobrar exatamente isso: Trainium para reduzir custo de treino e Inferentia para inferencia eficiente. As outras alternativas nao se relacionam a chips de ML.",
+    "service": "AWS Trainium / AWS Inferentia",
+    "difficulty": "Básico",
+    "category": "Pegadinhas AIF-C01"
+  },
+  {
+    "id": "Q077",
+    "question": "Uma empresa precisa acessar o Amazon Bedrock a partir de uma VPC sem trafegar pela internet publica. Qual solucao atende melhor?",
+    "options": [
+      {
+        "text": "AWS PrivateLink / VPC endpoint",
+        "correct": true
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "AWS Data Exchange",
+        "correct": false
+      }
+    ],
+    "explanation": "PrivateLink e a opcao para manter o trafego privado entre a VPC e o servico gerenciado. QuickSight e BI, Rekognition e visao computacional e Data Exchange e marketplace de dados.",
+    "service": "AWS PrivateLink / VPC endpoints",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q078",
+    "question": "Um time quer reduzir alucinacao e usar documentos internos nas respostas sem passar pelo custo de alterar pesos do modelo. Qual e a melhor abordagem?",
+    "options": [
+      {
+        "text": "Implementar RAG com Amazon Bedrock Knowledge Bases",
+        "correct": true
+      },
+      {
+        "text": "Treinar um novo modelo do zero em Amazon EC2",
+        "correct": false
+      },
+      {
+        "text": "Usar Amazon Polly para ler os documentos em voz alta",
+        "correct": false
+      },
+      {
+        "text": "Substituir IAM por chaves fixas",
+        "correct": false
+      }
+    ],
+    "explanation": "Knowledge Bases e a escolha certa por combinar recuperacao de contexto com geracao, sem necessidade de retreino caro. Treinar do zero aumenta custo. Polly nao resolve contextualizacao e enfraquecer IAM piora seguranca.",
+    "service": "Amazon Bedrock Knowledge Bases",
+    "difficulty": "Avançado",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q079",
+    "question": "Durante um projeto de RAG no Bedrock, a equipe pede o vector store padrao mais esperado nas questoes da certificacao. Qual opcao voce escolhe primeiro?",
+    "options": [
+      {
+        "text": "Amazon OpenSearch Service / Serverless",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      }
+    ],
+    "explanation": "OpenSearch Serverless e citado repetidamente como padrao do Bedrock Knowledge Bases. Polly, CloudTrail e Lex pertencem a outros dominios e nao sao a resposta esperada.",
+    "service": "Amazon OpenSearch Service / Serverless",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q080",
+    "question": "Uma area de negocio quer prever demanda sem programar e sem manter notebooks de ciencia de dados. Qual servico faz mais sentido?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      }
+    ],
+    "explanation": "Canvas atende o perfil sem codigo. Autopilot automatiza ML, mas e mais tecnico. EMR e infraestrutura de big data e CloudTrail e auditoria.",
+    "service": "Amazon SageMaker Canvas",
+    "difficulty": "Básico",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q081",
+    "question": "Uma central de atendimento quer transformar chamadas em texto para depois aplicar analise de sentimento. Qual servico deve entrar primeiro no fluxo?",
+    "options": [
+      {
+        "text": "Amazon Transcribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "Amazon KMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      }
+    ],
+    "explanation": "Para analisar sentimento de audio, primeiro voce precisa converter fala em texto com Transcribe. Depois, um servico como Comprehend pode analisar esse texto. Polly e o caminho inverso, KMS e seguranca e Macie e protecao de S3.",
+    "service": "Amazon Transcribe",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q082",
+    "question": "Uma equipe quer um assistente que responda perguntas sobre documentos internos e respeite as permissoes de cada funcionario. Qual servico encaixa melhor?",
+    "options": [
+      {
+        "text": "Amazon Q Business",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Q Business aparece na prova justamente com o diferencial de respeitar permissoes de acesso dos usuarios nas fontes conectadas. Kendra encontra documentos, mas o enunciado aponta para assistente corporativo mais completo. Lex e bot por intents e Guardrails e controle de seguranca.",
+    "service": "Amazon Q Business",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q083",
+    "question": "Uma clinica quer automatizar notas medicas a partir do audio das consultas. Qual servico da AWS foi criado exatamente para isso?",
+    "options": [
+      {
+        "text": "AWS HealthScribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      }
+    ],
+    "explanation": "HealthScribe foi feito para audio clinico e geracao de notas estruturadas. Comprehend Medical e texto clinico, Kendra e busca e Artifact e compliance.",
+    "service": "AWS HealthScribe",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q084",
+    "question": "Uma empresa extrai dados de formularios e precisa encaminhar automaticamente para revisao humana os casos em que a confianca estiver baixa. Qual combinacao faz mais sentido?",
+    "options": [
+      {
+        "text": "Amazon Textract com Amazon Augmented AI (A2I)",
+        "correct": true
+      },
+      {
+        "text": "Amazon Rekognition com AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon Polly com Amazon Translate",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight com AWS Artifact",
+        "correct": false
+      }
+    ],
+    "explanation": "Textract resolve a extracao de formularios e A2I adiciona revisao humana em inferencias de baixa confianca. As demais combinacoes nao atacam esse fluxo de OCR com human-in-the-loop.",
+    "service": "Amazon Textract / Amazon A2I",
+    "difficulty": "Avançado",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q085",
+    "question": "Um auditor pede evidencias continuamente atualizadas dos controles e recursos do ambiente da empresa, e nao apenas relatorios padrao da AWS. Qual servico atende melhor?",
+    "options": [
+      {
+        "text": "AWS Audit Manager",
+        "correct": true
+      },
+      {
+        "text": "AWS Artifact",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Translate",
+        "correct": false
+      }
+    ],
+    "explanation": "Artifact entrega relatorios produzidos pela AWS. Quando a necessidade e mapear o ambiente do cliente a frameworks e coletar evidencias continuamente, a resposta correta e Audit Manager.",
+    "service": "AWS Audit Manager",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q086",
+    "question": "Antes de colocar um modelo em producao, a empresa quer avaliar risco de vies e tambem justificar previsoes para a area de compliance. Qual servico ajuda mais nesse objetivo?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Data Exchange",
+        "correct": false
+      }
+    ],
+    "explanation": "Clarify trata fairness e explicabilidade antes e depois do treino. Model Monitor observa producao. Kinesis e streaming e Data Exchange fornece datasets.",
+    "service": "Amazon SageMaker Clarify",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q087",
+    "question": "Depois de semanas em producao, o time suspeita que a distribuicao dos dados mudou e esta prejudicando a qualidade do modelo. Qual servico deve ser acionado?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": false
+      },
+      {
+        "text": "Amazon Polly",
+        "correct": false
+      },
+      {
+        "text": "AWS DeepRacer",
+        "correct": false
+      }
+    ],
+    "explanation": "Model Monitor foi feito para detectar drift apos o deploy. Ground Truth rotula dados, Polly sintetiza voz e DeepRacer e educacional.",
+    "service": "Amazon SageMaker Model Monitor",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q088",
+    "question": "Qual recurso do Bedrock e mais apropriado quando a empresa quer governar prompts reutilizaveis e montar fluxos visuais de GenAI?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Prompt Management e Flows",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "Prompt Management e Flows cobre exatamente versionamento, testes e orquestracao visual de prompts. Knowledge Bases trata RAG, Comprehend Medical analisa texto clinico e KMS faz criptografia.",
+    "service": "Amazon Bedrock Prompt Management e Flows",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q089",
+    "question": "Se a empresa precisa comparar varios foundation models para resumo e traducao usando metricas apropriadas antes da adocao, qual recurso e a melhor resposta?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Model Evaluation",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "AWS Config",
+        "correct": false
+      }
+    ],
+    "explanation": "Model Evaluation suporta comparacao de foundation models e pode usar metricas como ROUGE e BLEU. Macie protege S3, Lex cria bots e Config monitora configuracoes.",
+    "service": "Amazon Bedrock Model Evaluation",
+    "difficulty": "Avançado",
+    "category": "Cenários AIF-C01"
+  },
+  {
+    "id": "Q090",
+    "question": "Uma equipe quer enriquecer o treinamento de um modelo com dados de mercado comprados de terceiros. Qual servico da AWS atende diretamente essa necessidade?",
+    "options": [
+      {
+        "text": "AWS Data Exchange",
+        "correct": true
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "Amazon Q Developer",
+        "correct": false
+      }
+    ],
+    "explanation": "Data Exchange e o servico proprio para assinatura e consumo de datasets de terceiros. CloudWatch e observabilidade, Guardrails e seguranca de GenAI e Q Developer ajuda no desenvolvimento de software.",
+    "service": "AWS Data Exchange",
+    "difficulty": "Intermediário",
+    "category": "Cenários AIF-C01"
+  }
+]

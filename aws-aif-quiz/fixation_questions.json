@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "FX001",
+    "question": "O que faz o Amazon Bedrock?",
+    "options": [
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": true
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      },
+      {
+        "text": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+        "correct": false
+      },
+      {
+        "text": "RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock e o correto porque sua funcao principal e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails nao e a melhor resposta aqui; ele e usado para: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas. Amazon Bedrock Knowledge Bases nao e a melhor resposta aqui; ele e usado para: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock",
+    "difficulty": "Basico",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX002",
+    "question": "Voce precisa consumir foundation models prontos por API sem cuidar de servidores. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Bedrock",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock e o servico mais aderente porque voce precisa consumir foundation models prontos por API sem cuidar de servidores. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails fica melhor quando a necessidade e: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas. Amazon Bedrock Knowledge Bases fica melhor quando a necessidade e: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock",
+    "difficulty": "Basico",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX003",
+    "question": "O que faz o Amazon Bedrock Agents?",
+    "options": [
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": true
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+        "correct": false
+      },
+      {
+        "text": "RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Agents e o correto porque sua funcao principal e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Guardrails nao e a melhor resposta aqui; ele e usado para: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas. Amazon Bedrock Knowledge Bases nao e a melhor resposta aqui; ele e usado para: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock Agents",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX004",
+    "question": "Voce precisa fazer o modelo agir, chamar APIs e executar etapas em sequencia. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Agents e o servico mais aderente porque voce precisa fazer o modelo agir, chamar APIs e executar etapas em sequencia. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Guardrails fica melhor quando a necessidade e: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas. Amazon Bedrock Knowledge Bases fica melhor quando a necessidade e: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock Agents",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX005",
+    "question": "O que faz o Amazon Bedrock Guardrails?",
+    "options": [
+      {
+        "text": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+        "correct": true
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      },
+      {
+        "text": "RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Guardrails e o correto porque sua funcao principal e: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Knowledge Bases nao e a melhor resposta aqui; ele e usado para: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock Guardrails",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX006",
+    "question": "Voce precisa aplicar limites de seguranca e politicas em uma aplicacao de IA generativa. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Guardrails e o servico mais aderente porque voce precisa aplicar limites de seguranca e politicas em uma aplicacao de IA generativa. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Knowledge Bases fica melhor quando a necessidade e: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+    "service": "Amazon Bedrock Guardrails",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX007",
+    "question": "O que faz o Amazon Bedrock Knowledge Bases?",
+    "options": [
+      {
+        "text": "RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos.",
+        "correct": true
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      },
+      {
+        "text": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Knowledge Bases e o correto porque sua funcao principal e: RAG gerenciado com ingestao, chunking, embeddings, indexacao e recuperacao de documentos. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails nao e a melhor resposta aqui; ele e usado para: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+    "service": "Amazon Bedrock Knowledge Bases",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX008",
+    "question": "Voce precisa usar dados proprios em IA generativa sem fazer fine-tuning do modelo. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Bedrock Knowledge Bases",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Bedrock Knowledge Bases e o servico mais aderente porque voce precisa usar dados proprios em IA generativa sem fazer fine-tuning do modelo. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails fica melhor quando a necessidade e: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+    "service": "Amazon Bedrock Knowledge Bases",
+    "difficulty": "Intermediario",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX009",
+    "question": "O que faz o Amazon Titan?",
+    "options": [
+      {
+        "text": "Familia de modelos da AWS no Bedrock, incluindo texto, imagem e embeddings.",
+        "correct": true
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      },
+      {
+        "text": "Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Titan e o correto porque sua funcao principal e: Familia de modelos da AWS no Bedrock, incluindo texto, imagem e embeddings. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails nao e a melhor resposta aqui; ele e usado para: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+    "service": "Amazon Titan",
+    "difficulty": "Basico",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX010",
+    "question": "Voce precisa usar modelos da propria AWS e embeddings para vetorizar documentos. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Titan",
+        "correct": true
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Guardrails",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Titan e o servico mais aderente porque voce precisa usar modelos da propria AWS e embeddings para vetorizar documentos. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas. Amazon Bedrock Guardrails fica melhor quando a necessidade e: Filtros de seguranca para bloquear topicos proibidos, tratar PII e reduzir respostas inadequadas.",
+    "service": "Amazon Titan",
+    "difficulty": "Basico",
+    "category": "IA generativa"
+  },
+  {
+    "id": "FX011",
+    "question": "O que faz o Amazon SageMaker AI?",
+    "options": [
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": true
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      },
+      {
+        "text": "Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker AI e o correto porque sua funcao principal e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo. Amazon SageMaker Clarify nao e a melhor resposta aqui; ele e usado para: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker AI",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX012",
+    "question": "Voce precisa ter mais controle para criar, treinar e hospedar um modelo customizado. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker AI e o servico mais aderente porque voce precisa ter mais controle para criar, treinar e hospedar um modelo customizado. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo. Amazon SageMaker Clarify fica melhor quando a necessidade e: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker AI",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX013",
+    "question": "O que faz o Amazon SageMaker Canvas?",
+    "options": [
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      },
+      {
+        "text": "Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Canvas e o correto porque sua funcao principal e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo. Amazon SageMaker Clarify nao e a melhor resposta aqui; ele e usado para: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker Canvas",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX014",
+    "question": "Voce precisa permitir que uma pessoa sem programacao crie previsoes de ML. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Canvas e o servico mais aderente porque voce precisa permitir que uma pessoa sem programacao crie previsoes de ML. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo. Amazon SageMaker Clarify fica melhor quando a necessidade e: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker Canvas",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX015",
+    "question": "O que faz o Amazon SageMaker Autopilot?",
+    "options": [
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Autopilot e o correto porque sua funcao principal e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Clarify nao e a melhor resposta aqui; ele e usado para: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker Autopilot",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX016",
+    "question": "Voce precisa automatizar a escolha de algoritmos e hiperparametros em um fluxo tecnico de ML. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Autopilot e o servico mais aderente porque voce precisa automatizar a escolha de algoritmos e hiperparametros em um fluxo tecnico de ML. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Clarify fica melhor quando a necessidade e: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+    "service": "Amazon SageMaker Autopilot",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX017",
+    "question": "O que faz o Amazon SageMaker Clarify?",
+    "options": [
+      {
+        "text": "Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Clarify e o correto porque sua funcao principal e: Deteccao de vies e explicabilidade de previsoes com recursos de fairness e interpretabilidade. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Clarify",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX018",
+    "question": "Voce precisa medir vies e explicar previsoes antes ou depois do treinamento. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Clarify",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Clarify e o servico mais aderente porque voce precisa medir vies e explicar previsoes antes ou depois do treinamento. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Clarify",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX019",
+    "question": "O que faz o Amazon SageMaker Ground Truth?",
+    "options": [
+      {
+        "text": "Rotulagem de dados de treinamento com humanos, automacao e gerenciamento de datasets anotados.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Ground Truth e o correto porque sua funcao principal e: Rotulagem de dados de treinamento com humanos, automacao e gerenciamento de datasets anotados. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Ground Truth",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX020",
+    "question": "Voce precisa criar dados rotulados para treinar um modelo supervisionado. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Ground Truth",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Ground Truth e o servico mais aderente porque voce precisa criar dados rotulados para treinar um modelo supervisionado. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Ground Truth",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX021",
+    "question": "O que faz o Amazon SageMaker Model Monitor?",
+    "options": [
+      {
+        "text": "Monitoramento de drift e degradacao de qualidade em modelos ja implantados em producao.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Model Monitor e o correto porque sua funcao principal e: Monitoramento de drift e degradacao de qualidade em modelos ja implantados em producao. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Model Monitor",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX022",
+    "question": "Voce precisa detectar data drift depois que o modelo ja esta no ar. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker Model Monitor",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker Model Monitor e o servico mais aderente porque voce precisa detectar data drift depois que o modelo ja esta no ar. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker Model Monitor",
+    "difficulty": "Intermediario",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX023",
+    "question": "O que faz o Amazon SageMaker JumpStart?",
+    "options": [
+      {
+        "text": "Catalogo de modelos pre-treinados e solucoes prontas para comecar rapido.",
+        "correct": true
+      },
+      {
+        "text": "Plataforma completa para construir, treinar, ajustar e implantar modelos proprios.",
+        "correct": false
+      },
+      {
+        "text": "AutoML visual sem codigo para analistas de negocio criarem previsoes.",
+        "correct": false
+      },
+      {
+        "text": "AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker JumpStart e o correto porque sua funcao principal e: Catalogo de modelos pre-treinados e solucoes prontas para comecar rapido. Amazon SageMaker AI nao e a melhor resposta aqui; ele e usado para: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas nao e a melhor resposta aqui; ele e usado para: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot nao e a melhor resposta aqui; ele e usado para: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker JumpStart",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX024",
+    "question": "Voce precisa partir de modelos prontos em vez de comecar tudo do zero. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon SageMaker JumpStart",
+        "correct": true
+      },
+      {
+        "text": "Amazon SageMaker AI",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Canvas",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker Autopilot",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon SageMaker JumpStart e o servico mais aderente porque voce precisa partir de modelos prontos em vez de comecar tudo do zero. Amazon SageMaker AI fica melhor quando a necessidade e: Plataforma completa para construir, treinar, ajustar e implantar modelos proprios. Amazon SageMaker Canvas fica melhor quando a necessidade e: AutoML visual sem codigo para analistas de negocio criarem previsoes. Amazon SageMaker Autopilot fica melhor quando a necessidade e: AutoML que testa algoritmos e hiperparametros automaticamente para encontrar o melhor modelo.",
+    "service": "Amazon SageMaker JumpStart",
+    "difficulty": "Basico",
+    "category": "Machine learning"
+  },
+  {
+    "id": "FX025",
+    "question": "O que faz o Amazon Comprehend?",
+    "options": [
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": true
+      },
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": false
+      },
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": false
+      },
+      {
+        "text": "Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Comprehend e o correto porque sua funcao principal e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical nao e a melhor resposta aqui; ele e usado para: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe nao e a melhor resposta aqui; ele e usado para: Transcricao de conversas clinicas com geracao de notas medicas estruturadas. Amazon Transcribe nao e a melhor resposta aqui; ele e usado para: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "Amazon Comprehend",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX026",
+    "question": "Voce precisa analisar texto para entender sentimento, entidades ou idioma. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Comprehend",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Comprehend e o servico mais aderente porque voce precisa analisar texto para entender sentimento, entidades ou idioma. Amazon Comprehend Medical fica melhor quando a necessidade e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe fica melhor quando a necessidade e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas. Amazon Transcribe fica melhor quando a necessidade e: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "Amazon Comprehend",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX027",
+    "question": "O que faz o Amazon Comprehend Medical?",
+    "options": [
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": true
+      },
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": false
+      },
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": false
+      },
+      {
+        "text": "Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Comprehend Medical e o correto porque sua funcao principal e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. Amazon Comprehend nao e a melhor resposta aqui; ele e usado para: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. AWS HealthScribe nao e a melhor resposta aqui; ele e usado para: Transcricao de conversas clinicas com geracao de notas medicas estruturadas. Amazon Transcribe nao e a melhor resposta aqui; ele e usado para: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "Amazon Comprehend Medical",
+    "difficulty": "Intermediario",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX028",
+    "question": "Voce precisa entender texto clinico e identificar termos medicos estruturados. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Comprehend Medical e o servico mais aderente porque voce precisa entender texto clinico e identificar termos medicos estruturados. Amazon Comprehend fica melhor quando a necessidade e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. AWS HealthScribe fica melhor quando a necessidade e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas. Amazon Transcribe fica melhor quando a necessidade e: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "Amazon Comprehend Medical",
+    "difficulty": "Intermediario",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX029",
+    "question": "O que faz o AWS HealthScribe?",
+    "options": [
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": true
+      },
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": false
+      },
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": false
+      },
+      {
+        "text": "Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS HealthScribe e o correto porque sua funcao principal e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas. Amazon Comprehend nao e a melhor resposta aqui; ele e usado para: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical nao e a melhor resposta aqui; ele e usado para: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. Amazon Transcribe nao e a melhor resposta aqui; ele e usado para: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "AWS HealthScribe",
+    "difficulty": "Intermediario",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX030",
+    "question": "Voce precisa transformar audio de consulta em notas medicas organizadas. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS HealthScribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "Amazon Transcribe",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS HealthScribe e o servico mais aderente porque voce precisa transformar audio de consulta em notas medicas organizadas. Amazon Comprehend fica melhor quando a necessidade e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical fica melhor quando a necessidade e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. Amazon Transcribe fica melhor quando a necessidade e: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+    "service": "AWS HealthScribe",
+    "difficulty": "Intermediario",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX031",
+    "question": "O que faz o Amazon Transcribe?",
+    "options": [
+      {
+        "text": "Conversao de audio em texto com recursos como diarizacao e vocabulario customizado.",
+        "correct": true
+      },
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": false
+      },
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": false
+      },
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Transcribe e o correto porque sua funcao principal e: Conversao de audio em texto com recursos como diarizacao e vocabulario customizado. Amazon Comprehend nao e a melhor resposta aqui; ele e usado para: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical nao e a melhor resposta aqui; ele e usado para: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe nao e a melhor resposta aqui; ele e usado para: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Transcribe",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX032",
+    "question": "Voce precisa transcrever chamadas, reunioes ou audio de atendimento para texto. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Transcribe",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Transcribe e o servico mais aderente porque voce precisa transcrever chamadas, reunioes ou audio de atendimento para texto. Amazon Comprehend fica melhor quando a necessidade e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical fica melhor quando a necessidade e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe fica melhor quando a necessidade e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Transcribe",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX033",
+    "question": "O que faz o Amazon Polly?",
+    "options": [
+      {
+        "text": "Conversao de texto em fala com vozes naturais e suporte a SSML.",
+        "correct": true
+      },
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": false
+      },
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": false
+      },
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Polly e o correto porque sua funcao principal e: Conversao de texto em fala com vozes naturais e suporte a SSML. Amazon Comprehend nao e a melhor resposta aqui; ele e usado para: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical nao e a melhor resposta aqui; ele e usado para: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe nao e a melhor resposta aqui; ele e usado para: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Polly",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX034",
+    "question": "Voce precisa gerar audio a partir de texto. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Polly",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Polly e o servico mais aderente porque voce precisa gerar audio a partir de texto. Amazon Comprehend fica melhor quando a necessidade e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical fica melhor quando a necessidade e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe fica melhor quando a necessidade e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Polly",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX035",
+    "question": "O que faz o Amazon Translate?",
+    "options": [
+      {
+        "text": "Traducao automatica neural entre idiomas.",
+        "correct": true
+      },
+      {
+        "text": "NLP em texto para detectar sentimento, entidades, idioma, topicos e PII.",
+        "correct": false
+      },
+      {
+        "text": "Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico.",
+        "correct": false
+      },
+      {
+        "text": "Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Translate e o correto porque sua funcao principal e: Traducao automatica neural entre idiomas. Amazon Comprehend nao e a melhor resposta aqui; ele e usado para: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical nao e a melhor resposta aqui; ele e usado para: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe nao e a melhor resposta aqui; ele e usado para: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Translate",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX036",
+    "question": "Voce precisa traduzir conteudo entre idiomas de forma automatica. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Translate",
+        "correct": true
+      },
+      {
+        "text": "Amazon Comprehend",
+        "correct": false
+      },
+      {
+        "text": "Amazon Comprehend Medical",
+        "correct": false
+      },
+      {
+        "text": "AWS HealthScribe",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Translate e o servico mais aderente porque voce precisa traduzir conteudo entre idiomas de forma automatica. Amazon Comprehend fica melhor quando a necessidade e: NLP em texto para detectar sentimento, entidades, idioma, topicos e PII. Amazon Comprehend Medical fica melhor quando a necessidade e: Extracao de entidades clinicas, medicamentos, diagnosticos e dosagens em texto medico. AWS HealthScribe fica melhor quando a necessidade e: Transcricao de conversas clinicas com geracao de notas medicas estruturadas.",
+    "service": "Amazon Translate",
+    "difficulty": "Basico",
+    "category": "Texto e audio"
+  },
+  {
+    "id": "FX037",
+    "question": "O que faz o Amazon Rekognition?",
+    "options": [
+      {
+        "text": "Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo.",
+        "correct": true
+      },
+      {
+        "text": "Extracao de texto, formularios, tabelas e campos de documentos e PDFs.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Rekognition e o correto porque sua funcao principal e: Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo. Amazon Textract nao e a melhor resposta aqui; ele e usado para: Extracao de texto, formularios, tabelas e campos de documentos e PDFs. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Rekognition",
+    "difficulty": "Basico",
+    "category": "Visao e documentos"
+  },
+  {
+    "id": "FX038",
+    "question": "Voce precisa identificar elementos visuais em imagens ou videos. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Rekognition",
+        "correct": true
+      },
+      {
+        "text": "Amazon Textract",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Rekognition e o servico mais aderente porque voce precisa identificar elementos visuais em imagens ou videos. Amazon Textract fica melhor quando a necessidade e: Extracao de texto, formularios, tabelas e campos de documentos e PDFs. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Rekognition",
+    "difficulty": "Basico",
+    "category": "Visao e documentos"
+  },
+  {
+    "id": "FX039",
+    "question": "O que faz o Amazon Textract?",
+    "options": [
+      {
+        "text": "Extracao de texto, formularios, tabelas e campos de documentos e PDFs.",
+        "correct": true
+      },
+      {
+        "text": "Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Textract e o correto porque sua funcao principal e: Extracao de texto, formularios, tabelas e campos de documentos e PDFs. Amazon Rekognition nao e a melhor resposta aqui; ele e usado para: Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Textract",
+    "difficulty": "Basico",
+    "category": "Visao e documentos"
+  },
+  {
+    "id": "FX040",
+    "question": "Voce precisa extrair campos e tabelas de documentos digitalizados. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Textract",
+        "correct": true
+      },
+      {
+        "text": "Amazon Rekognition",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Textract e o servico mais aderente porque voce precisa extrair campos e tabelas de documentos digitalizados. Amazon Rekognition fica melhor quando a necessidade e: Analise de imagens e videos para reconhecer rostos, objetos, cenas e moderacao de conteudo. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Textract",
+    "difficulty": "Basico",
+    "category": "Visao e documentos"
+  },
+  {
+    "id": "FX041",
+    "question": "O que faz o Amazon Kendra?",
+    "options": [
+      {
+        "text": "Busca inteligente e semantica em repositorios de documentos corporativos.",
+        "correct": true
+      },
+      {
+        "text": "Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+        "correct": false
+      },
+      {
+        "text": "Criacao de chatbots e IVR com intents, utterances e slots.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Kendra e o correto porque sua funcao principal e: Busca inteligente e semantica em repositorios de documentos corporativos. Amazon Q Business nao e a melhor resposta aqui; ele e usado para: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa. Amazon Lex nao e a melhor resposta aqui; ele e usado para: Criacao de chatbots e IVR com intents, utterances e slots. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Kendra",
+    "difficulty": "Intermediario",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX042",
+    "question": "Voce precisa encontrar documentos da empresa por busca em linguagem natural. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Kendra",
+        "correct": true
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Kendra e o servico mais aderente porque voce precisa encontrar documentos da empresa por busca em linguagem natural. Amazon Q Business fica melhor quando a necessidade e: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa. Amazon Lex fica melhor quando a necessidade e: Criacao de chatbots e IVR com intents, utterances e slots. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Kendra",
+    "difficulty": "Intermediario",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX043",
+    "question": "O que faz o Amazon Q Business?",
+    "options": [
+      {
+        "text": "Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+        "correct": true
+      },
+      {
+        "text": "Busca inteligente e semantica em repositorios de documentos corporativos.",
+        "correct": false
+      },
+      {
+        "text": "Criacao de chatbots e IVR com intents, utterances e slots.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Q Business e o correto porque sua funcao principal e: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa. Amazon Kendra nao e a melhor resposta aqui; ele e usado para: Busca inteligente e semantica em repositorios de documentos corporativos. Amazon Lex nao e a melhor resposta aqui; ele e usado para: Criacao de chatbots e IVR com intents, utterances e slots. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Q Business",
+    "difficulty": "Intermediario",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX044",
+    "question": "Voce precisa responder perguntas sobre dados internos respeitando permissoes dos usuarios. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Q Business",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Lex",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Q Business e o servico mais aderente porque voce precisa responder perguntas sobre dados internos respeitando permissoes dos usuarios. Amazon Kendra fica melhor quando a necessidade e: Busca inteligente e semantica em repositorios de documentos corporativos. Amazon Lex fica melhor quando a necessidade e: Criacao de chatbots e IVR com intents, utterances e slots. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Q Business",
+    "difficulty": "Intermediario",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX045",
+    "question": "O que faz o Amazon Lex?",
+    "options": [
+      {
+        "text": "Criacao de chatbots e IVR com intents, utterances e slots.",
+        "correct": true
+      },
+      {
+        "text": "Busca inteligente e semantica em repositorios de documentos corporativos.",
+        "correct": false
+      },
+      {
+        "text": "Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Lex e o correto porque sua funcao principal e: Criacao de chatbots e IVR com intents, utterances e slots. Amazon Kendra nao e a melhor resposta aqui; ele e usado para: Busca inteligente e semantica em repositorios de documentos corporativos. Amazon Q Business nao e a melhor resposta aqui; ele e usado para: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Lex",
+    "difficulty": "Basico",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX046",
+    "question": "Voce precisa montar um bot de conversa estruturado com intents e fluxos previsiveis. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Lex",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kendra",
+        "correct": false
+      },
+      {
+        "text": "Amazon Q Business",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Lex e o servico mais aderente porque voce precisa montar um bot de conversa estruturado com intents e fluxos previsiveis. Amazon Kendra fica melhor quando a necessidade e: Busca inteligente e semantica em repositorios de documentos corporativos. Amazon Q Business fica melhor quando a necessidade e: Assistente corporativo de IA generativa conectado aos dados e permissoes da empresa. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "Amazon Lex",
+    "difficulty": "Basico",
+    "category": "Busca e assistentes"
+  },
+  {
+    "id": "FX047",
+    "question": "O que faz o Amazon Kinesis?",
+    "options": [
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": true
+      },
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": false
+      },
+      {
+        "text": "Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Kinesis e o correto porque sua funcao principal e: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena nao e a melhor resposta aqui; ele e usado para: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue nao e a melhor resposta aqui; ele e usado para: ETL serverless com catalogo de metadados para preparar e transformar dados. Amazon Redshift nao e a melhor resposta aqui; ele e usado para: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "Amazon Kinesis",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX048",
+    "question": "Voce precisa trabalhar com eventos chegando continuamente em tempo real. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Kinesis",
+        "correct": true
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Kinesis e o servico mais aderente porque voce precisa trabalhar com eventos chegando continuamente em tempo real. Amazon Athena fica melhor quando a necessidade e: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue fica melhor quando a necessidade e: ETL serverless com catalogo de metadados para preparar e transformar dados. Amazon Redshift fica melhor quando a necessidade e: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "Amazon Kinesis",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX049",
+    "question": "O que faz o Amazon Athena?",
+    "options": [
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": true
+      },
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": false
+      },
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": false
+      },
+      {
+        "text": "Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Athena e o correto porque sua funcao principal e: Consulta SQL serverless diretamente sobre dados no Amazon S3. Amazon Kinesis nao e a melhor resposta aqui; ele e usado para: Ingestao e processamento de dados em streaming, em tempo real. AWS Glue nao e a melhor resposta aqui; ele e usado para: ETL serverless com catalogo de metadados para preparar e transformar dados. Amazon Redshift nao e a melhor resposta aqui; ele e usado para: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "Amazon Athena",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX050",
+    "question": "Voce precisa fazer analise ad hoc em dados no S3 sem montar um banco antes. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Athena",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Athena e o servico mais aderente porque voce precisa fazer analise ad hoc em dados no S3 sem montar um banco antes. Amazon Kinesis fica melhor quando a necessidade e: Ingestao e processamento de dados em streaming, em tempo real. AWS Glue fica melhor quando a necessidade e: ETL serverless com catalogo de metadados para preparar e transformar dados. Amazon Redshift fica melhor quando a necessidade e: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "Amazon Athena",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX051",
+    "question": "O que faz o AWS Glue?",
+    "options": [
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": true
+      },
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": false
+      },
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Glue e o correto porque sua funcao principal e: ETL serverless com catalogo de metadados para preparar e transformar dados. Amazon Kinesis nao e a melhor resposta aqui; ele e usado para: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena nao e a melhor resposta aqui; ele e usado para: Consulta SQL serverless diretamente sobre dados no Amazon S3. Amazon Redshift nao e a melhor resposta aqui; ele e usado para: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "AWS Glue",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX052",
+    "question": "Voce precisa limpar e transformar dados sem gerenciar servidores de ETL. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Glue",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Glue e o servico mais aderente porque voce precisa limpar e transformar dados sem gerenciar servidores de ETL. Amazon Kinesis fica melhor quando a necessidade e: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena fica melhor quando a necessidade e: Consulta SQL serverless diretamente sobre dados no Amazon S3. Amazon Redshift fica melhor quando a necessidade e: Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+    "service": "AWS Glue",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX053",
+    "question": "O que faz o Amazon Redshift?",
+    "options": [
+      {
+        "text": "Data warehouse gerenciado para analytics em grande escala e SQL analitico.",
+        "correct": true
+      },
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": false
+      },
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Redshift e o correto porque sua funcao principal e: Data warehouse gerenciado para analytics em grande escala e SQL analitico. Amazon Kinesis nao e a melhor resposta aqui; ele e usado para: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena nao e a melhor resposta aqui; ele e usado para: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue nao e a melhor resposta aqui; ele e usado para: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon Redshift",
+    "difficulty": "Intermediario",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX054",
+    "question": "Voce precisa fazer analytics estruturado em larga escala em um data warehouse. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Redshift",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Redshift e o servico mais aderente porque voce precisa fazer analytics estruturado em larga escala em um data warehouse. Amazon Kinesis fica melhor quando a necessidade e: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena fica melhor quando a necessidade e: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue fica melhor quando a necessidade e: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon Redshift",
+    "difficulty": "Intermediario",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX055",
+    "question": "O que faz o Amazon S3?",
+    "options": [
+      {
+        "text": "Armazenamento de objetos usado como base de datasets, artefatos e documentos.",
+        "correct": true
+      },
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": false
+      },
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon S3 e o correto porque sua funcao principal e: Armazenamento de objetos usado como base de datasets, artefatos e documentos. Amazon Kinesis nao e a melhor resposta aqui; ele e usado para: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena nao e a melhor resposta aqui; ele e usado para: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue nao e a melhor resposta aqui; ele e usado para: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon S3",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX056",
+    "question": "Voce precisa guardar arquivos, datasets e artefatos de IA em escala. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon S3",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon S3 e o servico mais aderente porque voce precisa guardar arquivos, datasets e artefatos de IA em escala. Amazon Kinesis fica melhor quando a necessidade e: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena fica melhor quando a necessidade e: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue fica melhor quando a necessidade e: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon S3",
+    "difficulty": "Basico",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX057",
+    "question": "O que faz o Amazon OpenSearch Service / Serverless?",
+    "options": [
+      {
+        "text": "Busca e analise com suporte a indice vetorial e busca semantica.",
+        "correct": true
+      },
+      {
+        "text": "Ingestao e processamento de dados em streaming, em tempo real.",
+        "correct": false
+      },
+      {
+        "text": "Consulta SQL serverless diretamente sobre dados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "ETL serverless com catalogo de metadados para preparar e transformar dados.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon OpenSearch Service / Serverless e o correto porque sua funcao principal e: Busca e analise com suporte a indice vetorial e busca semantica. Amazon Kinesis nao e a melhor resposta aqui; ele e usado para: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena nao e a melhor resposta aqui; ele e usado para: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue nao e a melhor resposta aqui; ele e usado para: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon OpenSearch Service / Serverless",
+    "difficulty": "Intermediario",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX058",
+    "question": "Voce precisa usar um vector store e busca semantica em cenarios de RAG. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon OpenSearch Service / Serverless",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon OpenSearch Service / Serverless e o servico mais aderente porque voce precisa usar um vector store e busca semantica em cenarios de RAG. Amazon Kinesis fica melhor quando a necessidade e: Ingestao e processamento de dados em streaming, em tempo real. Amazon Athena fica melhor quando a necessidade e: Consulta SQL serverless diretamente sobre dados no Amazon S3. AWS Glue fica melhor quando a necessidade e: ETL serverless com catalogo de metadados para preparar e transformar dados.",
+    "service": "Amazon OpenSearch Service / Serverless",
+    "difficulty": "Intermediario",
+    "category": "Dados e analytics"
+  },
+  {
+    "id": "FX059",
+    "question": "O que faz o AWS Lambda?",
+    "options": [
+      {
+        "text": "Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+        "correct": true
+      },
+      {
+        "text": "Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos.",
+        "correct": false
+      },
+      {
+        "text": "Chip da AWS para reduzir custo e latencia de inferencia.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Lambda e o correto porque sua funcao principal e: Execucao de codigo sob demanda, sem servidor, em resposta a eventos. AWS Trainium nao e a melhor resposta aqui; ele e usado para: Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos. AWS Inferentia nao e a melhor resposta aqui; ele e usado para: Chip da AWS para reduzir custo e latencia de inferencia. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Lambda",
+    "difficulty": "Basico",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX060",
+    "question": "Voce precisa rodar codigo rapidamente sem provisionar servidores. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Lambda",
+        "correct": true
+      },
+      {
+        "text": "AWS Trainium",
+        "correct": false
+      },
+      {
+        "text": "AWS Inferentia",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Lambda e o servico mais aderente porque voce precisa rodar codigo rapidamente sem provisionar servidores. AWS Trainium fica melhor quando a necessidade e: Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos. AWS Inferentia fica melhor quando a necessidade e: Chip da AWS para reduzir custo e latencia de inferencia. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Lambda",
+    "difficulty": "Basico",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX061",
+    "question": "O que faz o AWS Trainium?",
+    "options": [
+      {
+        "text": "Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos.",
+        "correct": true
+      },
+      {
+        "text": "Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+        "correct": false
+      },
+      {
+        "text": "Chip da AWS para reduzir custo e latencia de inferencia.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Trainium e o correto porque sua funcao principal e: Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos. AWS Lambda nao e a melhor resposta aqui; ele e usado para: Execucao de codigo sob demanda, sem servidor, em resposta a eventos. AWS Inferentia nao e a melhor resposta aqui; ele e usado para: Chip da AWS para reduzir custo e latencia de inferencia. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Trainium",
+    "difficulty": "Intermediario",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX062",
+    "question": "Voce precisa baratear treinamento de modelos em larga escala. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Trainium",
+        "correct": true
+      },
+      {
+        "text": "AWS Lambda",
+        "correct": false
+      },
+      {
+        "text": "AWS Inferentia",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Trainium e o servico mais aderente porque voce precisa baratear treinamento de modelos em larga escala. AWS Lambda fica melhor quando a necessidade e: Execucao de codigo sob demanda, sem servidor, em resposta a eventos. AWS Inferentia fica melhor quando a necessidade e: Chip da AWS para reduzir custo e latencia de inferencia. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Trainium",
+    "difficulty": "Intermediario",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX063",
+    "question": "O que faz o AWS Inferentia?",
+    "options": [
+      {
+        "text": "Chip da AWS para reduzir custo e latencia de inferencia.",
+        "correct": true
+      },
+      {
+        "text": "Execucao de codigo sob demanda, sem servidor, em resposta a eventos.",
+        "correct": false
+      },
+      {
+        "text": "Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Inferentia e o correto porque sua funcao principal e: Chip da AWS para reduzir custo e latencia de inferencia. AWS Lambda nao e a melhor resposta aqui; ele e usado para: Execucao de codigo sob demanda, sem servidor, em resposta a eventos. AWS Trainium nao e a melhor resposta aqui; ele e usado para: Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Inferentia",
+    "difficulty": "Intermediario",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX064",
+    "question": "Voce precisa servir modelos com inferencia mais barata e eficiente. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Inferentia",
+        "correct": true
+      },
+      {
+        "text": "AWS Lambda",
+        "correct": false
+      },
+      {
+        "text": "AWS Trainium",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Inferentia e o servico mais aderente porque voce precisa servir modelos com inferencia mais barata e eficiente. AWS Lambda fica melhor quando a necessidade e: Execucao de codigo sob demanda, sem servidor, em resposta a eventos. AWS Trainium fica melhor quando a necessidade e: Chip da AWS para reduzir custo e aumentar eficiencia no treinamento de modelos. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+    "service": "AWS Inferentia",
+    "difficulty": "Intermediario",
+    "category": "Infraestrutura de ML"
+  },
+  {
+    "id": "FX065",
+    "question": "O que faz o Amazon Macie?",
+    "options": [
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": true
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      },
+      {
+        "text": "Auditoria de chamadas de API para saber quem fez o que e quando.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Macie e o correto porque sua funcao principal e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso. AWS CloudTrail nao e a melhor resposta aqui; ele e usado para: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "Amazon Macie",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX066",
+    "question": "Voce precisa encontrar PII e dados sensiveis em buckets do S3. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Macie",
+        "correct": true
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Macie e o servico mais aderente porque voce precisa encontrar PII e dados sensiveis em buckets do S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso. AWS CloudTrail fica melhor quando a necessidade e: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "Amazon Macie",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX067",
+    "question": "O que faz o AWS IAM?",
+    "options": [
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      },
+      {
+        "text": "Auditoria de chamadas de API para saber quem fez o que e quando.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS IAM e o correto porque sua funcao principal e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso. AWS CloudTrail nao e a melhor resposta aqui; ele e usado para: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "AWS IAM",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX068",
+    "question": "Voce precisa aplicar menor privilegio e gerenciar quem pode acessar o que. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS IAM",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS IAM e o servico mais aderente porque voce precisa aplicar menor privilegio e gerenciar quem pode acessar o que. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso. AWS CloudTrail fica melhor quando a necessidade e: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "AWS IAM",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX069",
+    "question": "O que faz o AWS KMS?",
+    "options": [
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Auditoria de chamadas de API para saber quem fez o que e quando.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS KMS e o correto porque sua funcao principal e: Gerenciamento de chaves para criptografar dados em repouso. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS CloudTrail nao e a melhor resposta aqui; ele e usado para: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "AWS KMS",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX070",
+    "question": "Voce precisa proteger dados com chaves controladas pelo cliente ou pela AWS. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS KMS",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS KMS e o servico mais aderente porque voce precisa proteger dados com chaves controladas pelo cliente ou pela AWS. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS CloudTrail fica melhor quando a necessidade e: Auditoria de chamadas de API para saber quem fez o que e quando.",
+    "service": "AWS KMS",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX071",
+    "question": "O que faz o AWS CloudTrail?",
+    "options": [
+      {
+        "text": "Auditoria de chamadas de API para saber quem fez o que e quando.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS CloudTrail e o correto porque sua funcao principal e: Auditoria de chamadas de API para saber quem fez o que e quando. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS CloudTrail",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX072",
+    "question": "Voce precisa investigar quais APIs foram chamadas e por quem. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS CloudTrail",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS CloudTrail e o servico mais aderente porque voce precisa investigar quais APIs foram chamadas e por quem. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS CloudTrail",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX073",
+    "question": "O que faz o Amazon CloudWatch?",
+    "options": [
+      {
+        "text": "Metricas, logs e alarmes para monitorar recursos e aplicacoes.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon CloudWatch e o correto porque sua funcao principal e: Metricas, logs e alarmes para monitorar recursos e aplicacoes. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "Amazon CloudWatch",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX074",
+    "question": "Voce precisa acompanhar latencia, erros e metricas operacionais. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon CloudWatch",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon CloudWatch e o servico mais aderente porque voce precisa acompanhar latencia, erros e metricas operacionais. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "Amazon CloudWatch",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX075",
+    "question": "O que faz o AWS PrivateLink / VPC endpoints?",
+    "options": [
+      {
+        "text": "Acesso privado a servicos AWS sem trafego pela internet publica.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS PrivateLink / VPC endpoints e o correto porque sua funcao principal e: Acesso privado a servicos AWS sem trafego pela internet publica. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS PrivateLink / VPC endpoints",
+    "difficulty": "Intermediario",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX076",
+    "question": "Voce precisa consumir um servico gerenciado por um caminho privado dentro da rede. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS PrivateLink / VPC endpoints",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS PrivateLink / VPC endpoints e o servico mais aderente porque voce precisa consumir um servico gerenciado por um caminho privado dentro da rede. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS PrivateLink / VPC endpoints",
+    "difficulty": "Intermediario",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX077",
+    "question": "O que faz o AWS Artifact?",
+    "options": [
+      {
+        "text": "Portal para baixar relatorios e documentos de conformidade da AWS.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Artifact e o correto porque sua funcao principal e: Portal para baixar relatorios e documentos de conformidade da AWS. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS Artifact",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX078",
+    "question": "Voce precisa obter evidencias oficiais como SOC, ISO e PCI DSS da propria AWS. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Artifact",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Artifact e o servico mais aderente porque voce precisa obter evidencias oficiais como SOC, ISO e PCI DSS da propria AWS. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS Artifact",
+    "difficulty": "Basico",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX079",
+    "question": "O que faz o AWS Audit Manager?",
+    "options": [
+      {
+        "text": "Coleta automatica de evidencias do seu ambiente para auditorias e frameworks de compliance.",
+        "correct": true
+      },
+      {
+        "text": "Descoberta e classificacao de dados sensiveis armazenados no Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "Controle de identidades, roles e permissoes de acesso aos recursos da AWS.",
+        "correct": false
+      },
+      {
+        "text": "Gerenciamento de chaves para criptografar dados em repouso.",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Audit Manager e o correto porque sua funcao principal e: Coleta automatica de evidencias do seu ambiente para auditorias e frameworks de compliance. Amazon Macie nao e a melhor resposta aqui; ele e usado para: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM nao e a melhor resposta aqui; ele e usado para: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS nao e a melhor resposta aqui; ele e usado para: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS Audit Manager",
+    "difficulty": "Intermediario",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX080",
+    "question": "Voce precisa organizar evidencias do ambiente do cliente para auditoria continua. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "AWS Audit Manager",
+        "correct": true
+      },
+      {
+        "text": "Amazon Macie",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ],
+    "explanation": "AWS Audit Manager e o servico mais aderente porque voce precisa organizar evidencias do ambiente do cliente para auditoria continua. Amazon Macie fica melhor quando a necessidade e: Descoberta e classificacao de dados sensiveis armazenados no Amazon S3. AWS IAM fica melhor quando a necessidade e: Controle de identidades, roles e permissoes de acesso aos recursos da AWS. AWS KMS fica melhor quando a necessidade e: Gerenciamento de chaves para criptografar dados em repouso.",
+    "service": "AWS Audit Manager",
+    "difficulty": "Intermediario",
+    "category": "Seguranca e governanca"
+  },
+  {
+    "id": "FX081",
+    "question": "O que faz o Amazon Fraud Detector?",
+    "options": [
+      {
+        "text": "Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos.",
+        "correct": true
+      },
+      {
+        "text": "Recomendacoes personalizadas em tempo real com base no historico do usuario.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Fraud Detector e o correto porque sua funcao principal e: Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos. Amazon Personalize nao e a melhor resposta aqui; ele e usado para: Recomendacoes personalizadas em tempo real com base no historico do usuario. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Fraud Detector",
+    "difficulty": "Basico",
+    "category": "Aplicacoes de negocio"
+  },
+  {
+    "id": "FX082",
+    "question": "Voce precisa identificar fraude digital sem montar um pipeline inteiro do zero. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": true
+      },
+      {
+        "text": "Amazon Personalize",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Fraud Detector e o servico mais aderente porque voce precisa identificar fraude digital sem montar um pipeline inteiro do zero. Amazon Personalize fica melhor quando a necessidade e: Recomendacoes personalizadas em tempo real com base no historico do usuario. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Fraud Detector",
+    "difficulty": "Basico",
+    "category": "Aplicacoes de negocio"
+  },
+  {
+    "id": "FX083",
+    "question": "O que faz o Amazon Personalize?",
+    "options": [
+      {
+        "text": "Recomendacoes personalizadas em tempo real com base no historico do usuario.",
+        "correct": true
+      },
+      {
+        "text": "Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos.",
+        "correct": false
+      },
+      {
+        "text": "Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura.",
+        "correct": false
+      },
+      {
+        "text": "Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Personalize e o correto porque sua funcao principal e: Recomendacoes personalizadas em tempo real com base no historico do usuario. Amazon Fraud Detector nao e a melhor resposta aqui; ele e usado para: Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos. Amazon Bedrock nao e a melhor resposta aqui; ele e usado para: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents nao e a melhor resposta aqui; ele e usado para: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Personalize",
+    "difficulty": "Basico",
+    "category": "Aplicacoes de negocio"
+  },
+  {
+    "id": "FX084",
+    "question": "Voce precisa sugerir produtos, filmes ou conteudos adaptados ao perfil do usuario. Qual servico utilizar?",
+    "options": [
+      {
+        "text": "Amazon Personalize",
+        "correct": true
+      },
+      {
+        "text": "Amazon Fraud Detector",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock",
+        "correct": false
+      },
+      {
+        "text": "Amazon Bedrock Agents",
+        "correct": false
+      }
+    ],
+    "explanation": "Amazon Personalize e o servico mais aderente porque voce precisa sugerir produtos, filmes ou conteudos adaptados ao perfil do usuario. Amazon Fraud Detector fica melhor quando a necessidade e: Deteccao de fraude online em contas, pagamentos e comportamentos suspeitos. Amazon Bedrock fica melhor quando a necessidade e: Acesso serverless a foundation models por uma unica API, sem gerenciar infraestrutura. Amazon Bedrock Agents fica melhor quando a necessidade e: Orquestracao de tarefas em varias etapas com chamadas a APIs e funcoes externas.",
+    "service": "Amazon Personalize",
+    "difficulty": "Basico",
+    "category": "Aplicacoes de negocio"
+  }
+]
