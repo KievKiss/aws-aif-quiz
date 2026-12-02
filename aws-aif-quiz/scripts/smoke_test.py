@@ -16,7 +16,12 @@ from PySide6.QtWidgets import QApplication
 from src.services.memory_cards import load_memory_cards
 from src.services.questions import load_questions
 from src.models.domains import EXAM_DOMAINS, EXAM_DURATION_SECONDS, EXAM_QUESTION_COUNT
-from src.services.quiz import QuizSession, domain_targets, select_exam_questions
+from src.services.quiz import (
+    QuizSession,
+    domain_targets,
+    select_exam_questions,
+    select_training_questions,
+)
 from src.services.service_list import load_service_entries
 from src.services.storage import ProgressStore
 from src.ui.window import MainWindow
@@ -36,6 +41,19 @@ def main() -> int:
 
     targets = domain_targets(EXAM_QUESTION_COUNT)
     assert sum(targets.values()) == EXAM_QUESTION_COUNT
+    # Banco equilibrado: cada dominio com pelo menos 3 simulados de questoes.
+    for number, target in targets.items():
+        available = sum(1 for question in simulado_questions if question.domain == number)
+        assert available >= 3 * target, (number, available, target)
+
+    # Treino por dominio: filtra, respeita o tamanho e divide entre os dominios.
+    only_d4 = select_training_questions(simulado_questions, [4], count=10, rng=random.Random(3))
+    assert len(only_d4) == 10 and all(question.domain == 4 for question in only_d4)
+    mixed = select_training_questions(simulado_questions, [2, 3], count=20, rng=random.Random(4))
+    assert len(mixed) == 20 and len({question.id for question in mixed}) == 20
+    assert sum(1 for question in mixed if question.domain == 2) == 10
+    all_d5 = select_training_questions(simulado_questions, [5], count=None)
+    assert len(all_d5) == sum(1 for question in simulado_questions if question.domain == 5)
     for seed in range(20):
         sample = select_exam_questions(simulado_questions, rng=random.Random(seed))
         assert len(sample) == EXAM_QUESTION_COUNT
@@ -113,6 +131,40 @@ def main() -> int:
     assert {number for number, _, _ in breakdown} == set(EXAM_DOMAINS)
     assert "Fundamentos de IA generativa" in window.results_page.domain_browser.toPlainText()
     assert store.summary()["domain_performance"]
+
+    # Treino: escolhe dominios, corrige a cada questao e mostra a explicacao.
+    window.return_to_menu()
+    window.show_training_setup()
+    assert window.stack.currentWidget() is window.training_page
+    assert window._weakest_domain() in EXAM_DOMAINS
+    window.training_page.set_all_checked(False)
+    assert not window.training_page.start_button.isEnabled()
+    window.training_page.domain_checks[4].setChecked(True)
+    window.training_page.size_combo.setCurrentIndex(0)  # 10 questoes
+    assert window.training_page.start_button.isEnabled()
+    window.start_treino()
+    training = window.session
+    assert training is not None and training.mode_name == "treino"
+    assert not training.exam_mode and training.total_questions == 10
+    assert all(item.question.domain == 4 for item in training.questions)
+    assert window.quiz_page.timer_label.isHidden()
+    window.quiz_page.option_buttons[0].setChecked(True)
+    window.confirm_answer()
+    assert not window.quiz_page.explanation_browser.isHidden()
+    while not training.is_complete:
+        if training.can_advance:
+            window.go_to_next_question()
+        window.quiz_page.option_buttons[1].setChecked(True)
+        window.confirm_answer()
+    window.go_to_next_question()
+    assert window.stack.currentWidget() is window.results_page
+    assert store.mode_summary("treino")["total_quizzes"] == 1
+    if training.incorrect_question_ids():
+        window.start_review_session()
+        assert window.session.review_only
+        assert all(item.question.domain == 4 for item in window.session.questions)
+    window.restart_mode_from_results()
+    assert window.session.mode_name == "treino" and window.session.total_questions == 10
     window.close()
 
     temp_progress.unlink(missing_ok=True)
