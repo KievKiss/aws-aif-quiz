@@ -23,7 +23,8 @@
     "explanation": "Amazon Bedrock e a opcao correta porque foi feito para consumir foundation models prontos com operacao gerenciada e sem criar infraestrutura de inferencia. SageMaker AI entra quando voce quer construir, treinar ou hospedar modelos sob maior controle. Lex foca em chatbots baseados em intents, e Kendra em busca semantica corporativa.",
     "service": "Amazon Bedrock",
     "difficulty": "Básico",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 2
   },
   {
     "id": "Q002",
@@ -49,7 +50,8 @@
     "explanation": "No contexto da prova, Bedrock e a resposta quando a empresa quer GenAI gerenciada sem infraestrutura e com isolamento dos dados do cliente em relacao ao treinamento do modelo base. As outras alternativas contradizem exatamente esse posicionamento: nao ha EC2 obrigatoria, nao ha publicacao dos prompts e nao e preciso fine-tuning para usar o servico.",
     "service": "Amazon Bedrock",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 5
   },
   {
     "id": "Q003",
@@ -75,7 +77,8 @@
     "explanation": "Bedrock Agents e a escolha correta quando o modelo precisa agir, orquestrar passos e integrar sistemas externos. Knowledge Bases serve para RAG sobre documentos. Model Evaluation compara modelos. Guardrails controla seguranca e politicas de resposta.",
     "service": "Amazon Bedrock Agents",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q004",
@@ -101,7 +104,8 @@
     "explanation": "Knowledge Bases e a resposta classica de RAG na prova: ingestao, chunking, embeddings, indexacao e recuperacao sobre dados proprios sem fine-tuning. Ground Truth rotula dados de treino, Model Evaluation compara modelos, e Personalize faz recomendacoes.",
     "service": "Amazon Bedrock Knowledge Bases",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q005",
@@ -127,7 +131,8 @@
     "explanation": "Bedrock Guardrails foi criado exatamente para filtros de conteudo, negacao de topicos, redacao de PII e checagem de embasamento contextual. KMS cuida de criptografia, CloudTrail de auditoria de chamadas de API e Model Monitor de drift em endpoints de ML.",
     "service": "Amazon Bedrock Guardrails",
     "difficulty": "Intermediário",
-    "category": "Segurança e IA responsável"
+    "category": "Segurança e IA responsável",
+    "domain": 4
   },
   {
     "id": "Q006",
@@ -153,7 +158,8 @@
     "explanation": "Model Evaluation existe para comparar modelos e apoiar a escolha do FM mais adequado. Prompt Management governa prompts, Clarify trata vies e explicabilidade, e Q Business e um assistente corporativo.",
     "service": "Amazon Bedrock Model Evaluation",
     "difficulty": "Avançado",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q007",
@@ -179,7 +185,8 @@
     "explanation": "Prompt Management e Flows atacam governanca e reuso de prompts, alem da orquestracao visual. Knowledge Bases e para RAG, Lex e chatbot com intents, e OpenSearch e mecanismo de busca e vetor.",
     "service": "Amazon Bedrock Prompt Management e Flows",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q008",
@@ -205,7 +212,8 @@
     "explanation": "SageMaker AI e a plataforma completa para ML customizado. Bedrock simplifica o consumo de foundation models prontos. Q Business e um assistente corporativo, e Polly converte texto em fala.",
     "service": "Amazon SageMaker AI",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q009",
@@ -231,7 +239,8 @@
     "explanation": "Autopilot e AutoML mais tecnico, voltado a quem usa notebooks, SDKs ou fluxos com maior controle. Canvas e a opcao visual sem codigo. Feature Store guarda features, e Studio e o ambiente unificado.",
     "service": "Amazon SageMaker Autopilot",
     "difficulty": "Intermediário",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q010",
@@ -257,7 +266,8 @@
     "explanation": "Canvas e a resposta de prova para o perfil sem codigo. Autopilot automatiza ML, mas e mais associado a uso tecnico por notebooks e SDKs. EMR e para big data distribuido, e Bedrock Agents orquestra acoes de GenAI.",
     "service": "Amazon SageMaker Canvas",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q011",
@@ -283,7 +293,8 @@
     "explanation": "Clarify cobre vies, fairness e explicabilidade. Model Monitor entra depois do deploy para detectar drift ou degradacao. Ground Truth rotula dados. Comprehend faz NLP em texto.",
     "service": "Amazon SageMaker Clarify",
     "difficulty": "Intermediário",
-    "category": "IA responsável"
+    "category": "IA responsável",
+    "domain": 4
   },
   {
     "id": "Q012",
@@ -309,7 +320,8 @@
     "explanation": "Model Monitor e a escolha certa para data drift, model drift e monitoramento em producao. Clarify trata vies e explicabilidade. Model Evaluation compara FMs antes da escolha. Macie descobre dados sensiveis no S3.",
     "service": "Amazon SageMaker Model Monitor",
     "difficulty": "Intermediário",
-    "category": "MLOps"
+    "category": "MLOps",
+    "domain": 1
   },
   {
     "id": "Q013",
@@ -335,7 +347,8 @@
     "explanation": "Ground Truth cria datasets rotulados para treino. A2I revisa inferencias em producao. Textract extrai texto de documentos. Guardrails filtra respostas de GenAI.",
     "service": "Amazon SageMaker Ground Truth",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q014",
@@ -361,7 +374,8 @@
     "explanation": "A2I e a resposta correta para human-in-the-loop durante inferencia. Ground Truth rotula dados de treino, Pipelines orquestra MLOps e Kendra busca documentos.",
     "service": "Amazon Augmented AI (A2I)",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 4
   },
   {
     "id": "Q015",
@@ -387,7 +401,8 @@
     "explanation": "JumpStart acelera o inicio com modelos e solucoes prontas. Studio e o ambiente de trabalho, Guardrails lida com seguranca em GenAI e Redshift e data warehouse.",
     "service": "Amazon SageMaker JumpStart",
     "difficulty": "Intermediário",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q016",
@@ -413,7 +428,8 @@
     "explanation": "Feature Store centraliza features reutilizaveis e consistentes. Data Wrangler prepara dados, S3 armazena objetos, e Kinesis lida com streaming.",
     "service": "Amazon SageMaker Feature Store",
     "difficulty": "Intermediário",
-    "category": "MLOps"
+    "category": "MLOps",
+    "domain": 1
   },
   {
     "id": "Q017",
@@ -439,7 +455,8 @@
     "explanation": "Pipelines funciona como CI/CD para ML, orquestrando etapas reproduziveis. Model Cards documenta modelos, Athena consulta dados no S3 e Artifact distribui relatorios de compliance da AWS.",
     "service": "Amazon SageMaker Pipelines",
     "difficulty": "Intermediário",
-    "category": "MLOps"
+    "category": "MLOps",
+    "domain": 1
   },
   {
     "id": "Q018",
@@ -465,7 +482,8 @@
     "explanation": "SageMaker Studio e o ambiente central de trabalho do cientista de dados. QuickSight e BI, DataBrew prepara dados visualmente e Lex constroi bots por intents.",
     "service": "Amazon SageMaker Studio",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q019",
@@ -491,7 +509,8 @@
     "explanation": "Data Wrangler foca preparo de dados e engenharia de atributos. Model Monitor olha producao, CloudTrail registra chamadas de API e Personalize gera recomendacoes.",
     "service": "Amazon SageMaker Data Wrangler",
     "difficulty": "Intermediário",
-    "category": "Dados para ML"
+    "category": "Dados para ML",
+    "domain": 1
   },
   {
     "id": "Q020",
@@ -517,7 +536,8 @@
     "explanation": "Model Cards documenta o seu modelo e seu processo de governanca. AI Service Cards descreve servicos de IA da AWS. Well-Architected traz boas praticas gerais. Model Evaluation compara FMs.",
     "service": "Amazon SageMaker Model Cards",
     "difficulty": "Intermediário",
-    "category": "Governança"
+    "category": "Governança",
+    "domain": 5
   },
   {
     "id": "Q021",
@@ -543,7 +563,8 @@
     "explanation": "AI Service Cards explicam uso responsavel e limitacoes dos servicos de IA da AWS. Model Cards documenta o seu modelo. Artifact traz relatorios de conformidade, e Knowledge Bases trata RAG.",
     "service": "AI Service Cards (AWS)",
     "difficulty": "Básico",
-    "category": "IA responsável"
+    "category": "IA responsável",
+    "domain": 4
   },
   {
     "id": "Q022",
@@ -569,7 +590,8 @@
     "explanation": "Comprehend trabalha com texto e tarefas de NLP. Rekognition olha imagens e videos. Translate traduz idiomas, e Textract extrai campos de documentos.",
     "service": "Amazon Comprehend",
     "difficulty": "Básico",
-    "category": "NLP"
+    "category": "NLP",
+    "domain": 1
   },
   {
     "id": "Q023",
@@ -595,7 +617,8 @@
     "explanation": "Comprehend Medical foi criado para texto clinico. HealthScribe e mais indicado para audio de consultas com geracao de notas. Transcribe transforma audio em texto, e Macie protege dados no S3.",
     "service": "Amazon Comprehend Medical",
     "difficulty": "Intermediário",
-    "category": "NLP"
+    "category": "NLP",
+    "domain": 1
   },
   {
     "id": "Q024",
@@ -621,7 +644,8 @@
     "explanation": "HealthScribe e especifico para audio clinico, combinando transcricao e resumo medico estruturado. Comprehend Medical trata texto clinico ja existente, Translate traduz e Kendra busca documentos.",
     "service": "AWS HealthScribe",
     "difficulty": "Intermediário",
-    "category": "Saúde e IA"
+    "category": "Saúde e IA",
+    "domain": 1
   },
   {
     "id": "Q025",
@@ -647,7 +671,8 @@
     "explanation": "Transcribe faz speech-to-text. Polly e text-to-speech. Lex cria bots baseados em intents. Personalize recomenda conteudo.",
     "service": "Amazon Transcribe",
     "difficulty": "Básico",
-    "category": "Áudio"
+    "category": "Áudio",
+    "domain": 1
   },
   {
     "id": "Q026",
@@ -673,7 +698,8 @@
     "explanation": "Polly converte texto em fala. Transcribe faz o inverso. Comprehend analisa texto, e Fraud Detector trata fraude online.",
     "service": "Amazon Polly",
     "difficulty": "Básico",
-    "category": "Áudio"
+    "category": "Áudio",
+    "domain": 1
   },
   {
     "id": "Q027",
@@ -699,7 +725,8 @@
     "explanation": "Translate e especifico para traducao neural. Comprehend pode detectar idioma, mas nao e a ferramenta primaria de traducao. Kendra e busca corporativa, e Guardrails filtra saidas de GenAI.",
     "service": "Amazon Translate",
     "difficulty": "Básico",
-    "category": "NLP"
+    "category": "NLP",
+    "domain": 1
   },
   {
     "id": "Q028",
@@ -725,7 +752,8 @@
     "explanation": "Rekognition cobre analise visual de imagens e videos. Textract e especializado em documentos. Comprehend atua em texto, e Athena consulta dados no S3.",
     "service": "Amazon Rekognition",
     "difficulty": "Básico",
-    "category": "Visão computacional"
+    "category": "Visão computacional",
+    "domain": 1
   },
   {
     "id": "Q029",
@@ -751,7 +779,8 @@
     "explanation": "Textract e a resposta correta para documentos, formularios, tabelas e faturas. Rekognition olha cenas e objetos em imagens e videos. Translate traduz textos e Agents orquestra acoes de GenAI.",
     "service": "Amazon Textract",
     "difficulty": "Básico",
-    "category": "Documentos"
+    "category": "Documentos",
+    "domain": 1
   },
   {
     "id": "Q030",
@@ -777,7 +806,8 @@
     "explanation": "Macie protege dados sensiveis em repouso no S3. Comprehend detecta PII dentro do texto enviado para analise. Lex cria bots e Config acompanha conformidade de recursos.",
     "service": "Amazon Macie",
     "difficulty": "Básico",
-    "category": "Segurança e governança"
+    "category": "Segurança e governança",
+    "domain": 5
   },
   {
     "id": "Q031",
@@ -803,7 +833,8 @@
     "explanation": "Kendra foi desenhado para busca semantica em documentos corporativos. Q Business vai alem da busca e funciona como assistente GenAI conectado aos dados. Lex e bot por intents, e CloudWatch e observabilidade.",
     "service": "Amazon Kendra",
     "difficulty": "Intermediário",
-    "category": "Busca semântica"
+    "category": "Busca semântica",
+    "domain": 1
   },
   {
     "id": "Q032",
@@ -829,7 +860,8 @@
     "explanation": "Q Business e a resposta quando a prova fala em assistente corporativo com respostas contextualizadas e respeito a autorizacoes dos usuarios. Kendra busca e retorna documentos. Lex e um bot de intents. OpenSearch e motor de busca e vetor.",
     "service": "Amazon Q Business",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 2
   },
   {
     "id": "Q033",
@@ -855,7 +887,8 @@
     "explanation": "Lex foi feito para fluxos estruturados de conversa e IVR usando intents e slots. Q Business e assistente GenAI sobre dados corporativos. Knowledge Bases faz RAG, e Translate traduz textos.",
     "service": "Amazon Lex",
     "difficulty": "Básico",
-    "category": "Conversação"
+    "category": "Conversação",
+    "domain": 1
   },
   {
     "id": "Q034",
@@ -881,7 +914,8 @@
     "explanation": "Q Developer e o assistente voltado ao trabalho de desenvolvimento. Q Business atende usuarios corporativos de negocio. QuickSight faz BI, e DeepRacer e plataforma educacional de reinforcement learning.",
     "service": "Amazon Q Developer",
     "difficulty": "Básico",
-    "category": "Produtividade com IA"
+    "category": "Produtividade com IA",
+    "domain": 2
   },
   {
     "id": "Q035",
@@ -907,7 +941,8 @@
     "explanation": "QuickSight e a plataforma de BI da AWS, incluindo perguntas em linguagem natural com Amazon Q. Athena consulta dados, Kinesis lida com streaming e Transcribe converte audio em texto.",
     "service": "Amazon QuickSight",
     "difficulty": "Básico",
-    "category": "Analytics"
+    "category": "Analytics",
+    "domain": 1
   },
   {
     "id": "Q036",
@@ -933,7 +968,8 @@
     "explanation": "Personalize atende cenarios de recomendacao de produtos, filmes ou conteudo. Kendra busca documentos, Guardrails filtra respostas de GenAI e Config avalia conformidade de recursos.",
     "service": "Amazon Personalize",
     "difficulty": "Intermediário",
-    "category": "Recomendação"
+    "category": "Recomendação",
+    "domain": 1
   },
   {
     "id": "Q037",
@@ -959,7 +995,8 @@
     "explanation": "Fraud Detector e muito direto na prova para casos de fraude online. Clarify trata vies e explicabilidade. Rekognition e visao computacional, e Agents orquestra acoes em GenAI.",
     "service": "Amazon Fraud Detector",
     "difficulty": "Básico",
-    "category": "Machine learning"
+    "category": "Machine learning",
+    "domain": 1
   },
   {
     "id": "Q038",
@@ -985,7 +1022,8 @@
     "explanation": "Kinesis e a resposta natural para streaming e clickstream. Redshift e warehouse analitico, Artifact distribui relatorios de compliance, e Aurora PostgreSQL e banco relacional.",
     "service": "Amazon Kinesis",
     "difficulty": "Básico",
-    "category": "Dados e streaming"
+    "category": "Dados e streaming",
+    "domain": 1
   },
   {
     "id": "Q039",
@@ -1011,7 +1049,8 @@
     "explanation": "Glue cobre ETL serverless e Data Catalog. EMR e cluster big data mais pesado. EC2 exige gestao de instancias e CloudTrail serve para auditoria.",
     "service": "AWS Glue",
     "difficulty": "Intermediário",
-    "category": "Dados e analytics"
+    "category": "Dados e analytics",
+    "domain": 1
   },
   {
     "id": "Q040",
@@ -1037,7 +1076,8 @@
     "explanation": "Athena e a resposta para analise ad hoc e serverless sobre dados no S3 usando SQL. Redshift e warehouse com foco em performance sustentada. Kinesis e streaming, e Polly gera audio.",
     "service": "Amazon Athena",
     "difficulty": "Básico",
-    "category": "Dados e analytics"
+    "category": "Dados e analytics",
+    "domain": 1
   },
   {
     "id": "Q041",
@@ -1063,7 +1103,8 @@
     "explanation": "Redshift e o warehouse gerenciado da AWS para analytics em escala, com recurso de ML via SQL. Athena consulta dados no S3 sem warehouse. Glue faz ETL e Q Developer ajuda em codigo.",
     "service": "Amazon Redshift",
     "difficulty": "Intermediário",
-    "category": "Dados e analytics"
+    "category": "Dados e analytics",
+    "domain": 1
   },
   {
     "id": "Q042",
@@ -1089,7 +1130,8 @@
     "explanation": "Data Exchange e o marketplace de datasets de terceiros. S3 armazena objetos, Config avalia conformidade e Bedrock Flows orquestra fluxos de GenAI.",
     "service": "AWS Data Exchange",
     "difficulty": "Intermediário",
-    "category": "Dados para ML"
+    "category": "Dados para ML",
+    "domain": 1
   },
   {
     "id": "Q043",
@@ -1115,7 +1157,8 @@
     "explanation": "EMR atende processamento distribuido pesado com Spark e Hadoop. DataBrew foca limpeza visual de dados. Personalize faz recomendacoes e Lex cria bots.",
     "service": "Amazon EMR",
     "difficulty": "Intermediário",
-    "category": "Dados e analytics"
+    "category": "Dados e analytics",
+    "domain": 1
   },
   {
     "id": "Q044",
@@ -1141,7 +1184,8 @@
     "explanation": "S3 aparece com frequencia como origem e repositorio de dados em questoes de ML e IA. Polly gera audio, CloudTrail registra APIs e Lex cria chatbots.",
     "service": "Amazon S3",
     "difficulty": "Básico",
-    "category": "Dados para ML"
+    "category": "Dados para ML",
+    "domain": 1
   },
   {
     "id": "Q045",
@@ -1167,7 +1211,8 @@
     "explanation": "OpenSearch Serverless e a resposta classica de prova como vector store padrao do Bedrock Knowledge Bases. DynamoDB nao e a resposta esperada nesse contexto. CloudWatch e observabilidade e Artifact e compliance.",
     "service": "Amazon OpenSearch Service / Serverless",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q046",
@@ -1193,7 +1238,8 @@
     "explanation": "Aurora PostgreSQL com pgvector aparece na lista de vector stores aceitos para RAG. Polly, Config e Fraud Detector nao atendem esse papel.",
     "service": "Amazon Aurora PostgreSQL / RDS (pgvector)",
     "difficulty": "Avançado",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q047",
@@ -1219,7 +1265,8 @@
     "explanation": "Neptune e banco de grafos e o Neptune Analytics pode entrar em cenarios de busca vetorial. Macie protege dados no S3, Translate traduz idiomas e QuickSight faz BI.",
     "service": "Amazon Neptune / Neptune Analytics",
     "difficulty": "Avançado",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q048",
@@ -1245,7 +1292,8 @@
     "explanation": "KMS gerencia chaves e criptografia em repouso. CloudTrail audita APIs, Kendra faz busca semantica e Transcribe gera transcricoes.",
     "service": "AWS KMS",
     "difficulty": "Básico",
-    "category": "Segurança e governança"
+    "category": "Segurança e governança",
+    "domain": 5
   },
   {
     "id": "Q049",
@@ -1271,7 +1319,8 @@
     "explanation": "IAM e a resposta central para controle de acesso. Na prova, a pratica preferida e menor privilegio e roles em vez de chaves fixas. As outras opcoes aumentam risco ou ignoram o controle de identidade.",
     "service": "AWS IAM",
     "difficulty": "Básico",
-    "category": "Segurança e governança"
+    "category": "Segurança e governança",
+    "domain": 5
   },
   {
     "id": "Q050",
@@ -1297,7 +1346,8 @@
     "explanation": "CloudTrail responde ao classico 'quem chamou o que e quando'. CloudWatch cobre logs, metricas e alarmes operacionais. KMS faz criptografia e Canvas oferece AutoML visual.",
     "service": "AWS CloudTrail",
     "difficulty": "Básico",
-    "category": "Segurança e governança"
+    "category": "Segurança e governança",
+    "domain": 5
   },
   {
     "id": "Q051",
@@ -1323,7 +1373,8 @@
     "explanation": "CloudWatch e observabilidade: metricas, logs e alarmes. CloudTrail e auditoria de chamadas de API. Artifact e relatorios de compliance, e Translate traduz textos.",
     "service": "Amazon CloudWatch",
     "difficulty": "Básico",
-    "category": "Operações"
+    "category": "Operações",
+    "domain": 5
   },
   {
     "id": "Q052",
@@ -1349,7 +1400,8 @@
     "explanation": "Config monitora conformidade da configuracao dos recursos. Artifact fornece documentos de compliance da AWS. Agents executa acoes com FMs, e JumpStart acelera modelos pre-treinados.",
     "service": "AWS Config",
     "difficulty": "Intermediário",
-    "category": "Segurança e governança"
+    "category": "Segurança e governança",
+    "domain": 5
   },
   {
     "id": "Q053",
@@ -1375,7 +1427,8 @@
     "explanation": "Artifact e o portal self-service de relatorios e acordos da AWS. Audit Manager coleta evidencias do seu ambiente. Config avalia configuracoes, e Kinesis trata streaming.",
     "service": "AWS Artifact",
     "difficulty": "Básico",
-    "category": "Compliance"
+    "category": "Compliance",
+    "domain": 5
   },
   {
     "id": "Q054",
@@ -1401,7 +1454,8 @@
     "explanation": "Audit Manager olha para o ambiente do cliente e automatiza coleta de evidencias. Artifact entrega documentos da AWS. Polly e TTS, e Nova e familia de modelos no Bedrock.",
     "service": "AWS Audit Manager",
     "difficulty": "Intermediário",
-    "category": "Compliance"
+    "category": "Compliance",
+    "domain": 5
   },
   {
     "id": "Q055",
@@ -1427,7 +1481,8 @@
     "explanation": "PrivateLink e VPC endpoints atendem cenarios de acesso privado a servicos gerenciados. CloudFront distribui conteudo, Kendra busca documentos e DeepRacer e educacional.",
     "service": "AWS PrivateLink / VPC endpoints",
     "difficulty": "Intermediário",
-    "category": "Segurança de rede"
+    "category": "Segurança de rede",
+    "domain": 5
   },
   {
     "id": "Q056",
@@ -1453,7 +1508,8 @@
     "explanation": "Lambda executa codigo sob demanda e aparece frequentemente por tras de action groups. Athena consulta dados, Macie protege S3 e Personalize recomenda conteudo.",
     "service": "AWS Lambda",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q057",
@@ -1479,7 +1535,8 @@
     "explanation": "As familias P e G trazem GPUs, Trn esta associada a Trainium para treino e Inf a Inferentia para inferencia. As outras opcoes nao sao infraestrutura computacional para modelos.",
     "service": "Amazon EC2 (famílias P, G, Trn, Inf)",
     "difficulty": "Intermediário",
-    "category": "Infraestrutura de ML"
+    "category": "Infraestrutura de ML",
+    "domain": 2
   },
   {
     "id": "Q058",
@@ -1505,7 +1562,8 @@
     "explanation": "Trainium e desenhado para treinamento. Inferentia e focado em inferencia. KMS gerencia chaves e Textract extrai informacoes de documentos.",
     "service": "AWS Trainium",
     "difficulty": "Básico",
-    "category": "Infraestrutura de ML"
+    "category": "Infraestrutura de ML",
+    "domain": 2
   },
   {
     "id": "Q059",
@@ -1531,7 +1589,8 @@
     "explanation": "Inferentia foi criado para inferencia eficiente. Trainium e para treinamento. Kendra e busca semantica e Audit Manager cuida de evidencias de auditoria.",
     "service": "AWS Inferentia",
     "difficulty": "Básico",
-    "category": "Infraestrutura de ML"
+    "category": "Infraestrutura de ML",
+    "domain": 2
   },
   {
     "id": "Q060",
@@ -1557,7 +1616,8 @@
     "explanation": "Amazon Nova e a familia multimodal da propria AWS no Bedrock. Lex e chatbot estruturado, Glue e ETL e Macie protege dados no S3.",
     "service": "Amazon Nova",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 2
   },
   {
     "id": "Q061",
@@ -1583,7 +1643,8 @@
     "explanation": "Titan inclui modelos de embeddings e aparece muito em cenarios de vetorizar documentos para RAG. Polly gera fala, Config faz conformidade e Fraud Detector atua em fraude.",
     "service": "Amazon Titan",
     "difficulty": "Intermediário",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 2
   },
   {
     "id": "Q062",
@@ -1609,7 +1670,8 @@
     "explanation": "DeepRacer e uma plataforma educacional e competitiva para aprender reinforcement learning. As outras alternativas pertencem a dominios diferentes e nao cumprem esse papel de aprendizado pratico.",
     "service": "AWS DeepRacer",
     "difficulty": "Básico",
-    "category": "Conceitos de ML"
+    "category": "Conceitos de ML",
+    "domain": 1
   },
   {
     "id": "Q063",
@@ -1635,7 +1697,8 @@
     "explanation": "O Well-Architected Framework orienta boas praticas arquiteturais, inclusive em ML. CloudTrail e auditoria, Bedrock Agents orquestra tarefas e Rekognition analisa imagens.",
     "service": "AWS Well-Architected Framework",
     "difficulty": "Intermediário",
-    "category": "IA responsável"
+    "category": "IA responsável",
+    "domain": 4
   },
   {
     "id": "Q064",
@@ -1661,7 +1724,8 @@
     "explanation": "Rekognition olha o mundo visual em geral, enquanto Textract e especializado em documentos, formularios e tabelas. As outras combinacoes misturam servicos de texto, seguranca ou conversa com tarefas visuais inadequadas.",
     "service": "Amazon Rekognition / Amazon Textract",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q065",
@@ -1687,7 +1751,8 @@
     "explanation": "Essa e uma confusao classica da prova. Comprehend trabalha com NLP em texto enviado para analise. Macie procura dados sensiveis armazenados no S3. As outras opcoes atribuem funcoes de outros servicos.",
     "service": "Amazon Comprehend / Amazon Macie",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 5
   },
   {
     "id": "Q066",
@@ -1713,7 +1778,8 @@
     "explanation": "Ground Truth e para dataset de treinamento. A2I entra quando previsoes reais precisam de revisao humana por baixa confianca. As demais alternativas descrevem servicos diferentes.",
     "service": "Amazon SageMaker Ground Truth / Amazon A2I",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q067",
@@ -1739,7 +1805,8 @@
     "explanation": "Kendra e busca corporativa semantica. Q Business e um assistente de GenAI para trabalho sobre dados corporativos. As outras alternativas confundem analytics, seguranca e hardware.",
     "service": "Amazon Kendra / Amazon Q Business",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 2
   },
   {
     "id": "Q068",
@@ -1765,7 +1832,8 @@
     "explanation": "Lex resolve fluxos conversacionais estruturados, inclusive IVR. Q Business e a resposta quando o foco e assistente corporativo com GenAI. As demais opcoes descrevem outros servicos.",
     "service": "Amazon Lex / Amazon Q Business",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 2
   },
   {
     "id": "Q069",
@@ -1791,7 +1859,8 @@
     "explanation": "Essa e uma divisao central da prova. Bedrock simplifica o consumo de FMs prontos. SageMaker AI entrega o ciclo de vida de ML customizado. As outras opcoes pertencem a dominios diferentes.",
     "service": "Amazon Bedrock / Amazon SageMaker AI",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 2
   },
   {
     "id": "Q070",
@@ -1817,7 +1886,8 @@
     "explanation": "Knowledge Bases permite injetar contexto em tempo real, normalmente com menor custo e mais agilidade que fine-tuning. Ground Truth rotula dados, Rekognition analisa imagens e KMS cuida de criptografia.",
     "service": "Amazon Bedrock Knowledge Bases",
     "difficulty": "Avançado",
-    "category": "IA generativa"
+    "category": "IA generativa",
+    "domain": 3
   },
   {
     "id": "Q071",
@@ -1843,7 +1913,8 @@
     "explanation": "Autopilot e associado a times mais tecnicos, enquanto Canvas atende perfis de negocio sem programacao. As outras opcoes tratam de dominos totalmente diferentes.",
     "service": "Amazon SageMaker Autopilot / Amazon SageMaker Canvas",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q072",
@@ -1869,7 +1940,8 @@
     "explanation": "Clarify e focado em fairness e interpretabilidade. Model Monitor observa o comportamento do modelo em producao. As outras alternativas descrevem servicos sem relacao.",
     "service": "Amazon SageMaker Clarify / Amazon SageMaker Model Monitor",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 4
   },
   {
     "id": "Q073",
@@ -1895,7 +1967,8 @@
     "explanation": "Essa distincao aparece muito em governanca. Model Cards trata do seu modelo e suas metricas. AI Service Cards explica os servicos de IA da AWS. As demais alternativas nao fazem sentido para esses artefatos.",
     "service": "Amazon SageMaker Model Cards / AI Service Cards",
     "difficulty": "Intermediário",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 4
   },
   {
     "id": "Q074",
@@ -1921,7 +1994,8 @@
     "explanation": "Polly e TTS e Transcribe e STT. Essa e uma pegadinha comum e as outras combinacoes atribuem a servicos errados capacidades que eles nao possuem.",
     "service": "Amazon Polly / Amazon Transcribe",
     "difficulty": "Básico",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q075",
@@ -1947,7 +2021,8 @@
     "explanation": "CloudTrail responde auditoria e rastreabilidade. CloudWatch responde operacao e observabilidade. As outras opcoes misturam funcoes de analytics, IA e hardware.",
     "service": "AWS CloudTrail / Amazon CloudWatch",
     "difficulty": "Básico",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 5
   },
   {
     "id": "Q076",
@@ -1973,7 +2048,8 @@
     "explanation": "A prova costuma cobrar exatamente isso: Trainium para reduzir custo de treino e Inferentia para inferencia eficiente. As outras alternativas nao se relacionam a chips de ML.",
     "service": "AWS Trainium / AWS Inferentia",
     "difficulty": "Básico",
-    "category": "Pegadinhas AIF-C01"
+    "category": "Pegadinhas AIF-C01",
+    "domain": 2
   },
   {
     "id": "Q077",
@@ -1999,7 +2075,8 @@
     "explanation": "PrivateLink e a opcao para manter o trafego privado entre a VPC e o servico gerenciado. QuickSight e BI, Rekognition e visao computacional e Data Exchange e marketplace de dados.",
     "service": "AWS PrivateLink / VPC endpoints",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 5
   },
   {
     "id": "Q078",
@@ -2025,7 +2102,8 @@
     "explanation": "Knowledge Bases e a escolha certa por combinar recuperacao de contexto com geracao, sem necessidade de retreino caro. Treinar do zero aumenta custo. Polly nao resolve contextualizacao e enfraquecer IAM piora seguranca.",
     "service": "Amazon Bedrock Knowledge Bases",
     "difficulty": "Avançado",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 3
   },
   {
     "id": "Q079",
@@ -2051,7 +2129,8 @@
     "explanation": "OpenSearch Serverless e citado repetidamente como padrao do Bedrock Knowledge Bases. Polly, CloudTrail e Lex pertencem a outros dominios e nao sao a resposta esperada.",
     "service": "Amazon OpenSearch Service / Serverless",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 3
   },
   {
     "id": "Q080",
@@ -2077,7 +2156,8 @@
     "explanation": "Canvas atende o perfil sem codigo. Autopilot automatiza ML, mas e mais tecnico. EMR e infraestrutura de big data e CloudTrail e auditoria.",
     "service": "Amazon SageMaker Canvas",
     "difficulty": "Básico",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q081",
@@ -2103,7 +2183,8 @@
     "explanation": "Para analisar sentimento de audio, primeiro voce precisa converter fala em texto com Transcribe. Depois, um servico como Comprehend pode analisar esse texto. Polly e o caminho inverso, KMS e seguranca e Macie e protecao de S3.",
     "service": "Amazon Transcribe",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q082",
@@ -2129,7 +2210,8 @@
     "explanation": "Q Business aparece na prova justamente com o diferencial de respeitar permissoes de acesso dos usuarios nas fontes conectadas. Kendra encontra documentos, mas o enunciado aponta para assistente corporativo mais completo. Lex e bot por intents e Guardrails e controle de seguranca.",
     "service": "Amazon Q Business",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 2
   },
   {
     "id": "Q083",
@@ -2155,7 +2237,8 @@
     "explanation": "HealthScribe foi feito para audio clinico e geracao de notas estruturadas. Comprehend Medical e texto clinico, Kendra e busca e Artifact e compliance.",
     "service": "AWS HealthScribe",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q084",
@@ -2181,7 +2264,8 @@
     "explanation": "Textract resolve a extracao de formularios e A2I adiciona revisao humana em inferencias de baixa confianca. As demais combinacoes nao atacam esse fluxo de OCR com human-in-the-loop.",
     "service": "Amazon Textract / Amazon A2I",
     "difficulty": "Avançado",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q085",
@@ -2207,7 +2291,8 @@
     "explanation": "Artifact entrega relatorios produzidos pela AWS. Quando a necessidade e mapear o ambiente do cliente a frameworks e coletar evidencias continuamente, a resposta correta e Audit Manager.",
     "service": "AWS Audit Manager",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 5
   },
   {
     "id": "Q086",
@@ -2233,7 +2318,8 @@
     "explanation": "Clarify trata fairness e explicabilidade antes e depois do treino. Model Monitor observa producao. Kinesis e streaming e Data Exchange fornece datasets.",
     "service": "Amazon SageMaker Clarify",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 4
   },
   {
     "id": "Q087",
@@ -2259,7 +2345,8 @@
     "explanation": "Model Monitor foi feito para detectar drift apos o deploy. Ground Truth rotula dados, Polly sintetiza voz e DeepRacer e educacional.",
     "service": "Amazon SageMaker Model Monitor",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   },
   {
     "id": "Q088",
@@ -2285,7 +2372,8 @@
     "explanation": "Prompt Management e Flows cobre exatamente versionamento, testes e orquestracao visual de prompts. Knowledge Bases trata RAG, Comprehend Medical analisa texto clinico e KMS faz criptografia.",
     "service": "Amazon Bedrock Prompt Management e Flows",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 3
   },
   {
     "id": "Q089",
@@ -2311,7 +2399,8 @@
     "explanation": "Model Evaluation suporta comparacao de foundation models e pode usar metricas como ROUGE e BLEU. Macie protege S3, Lex cria bots e Config monitora configuracoes.",
     "service": "Amazon Bedrock Model Evaluation",
     "difficulty": "Avançado",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 3
   },
   {
     "id": "Q090",
@@ -2337,6 +2426,7 @@
     "explanation": "Data Exchange e o servico proprio para assinatura e consumo de datasets de terceiros. CloudWatch e observabilidade, Guardrails e seguranca de GenAI e Q Developer ajuda no desenvolvimento de software.",
     "service": "AWS Data Exchange",
     "difficulty": "Intermediário",
-    "category": "Cenários AIF-C01"
+    "category": "Cenários AIF-C01",
+    "domain": 1
   }
 ]

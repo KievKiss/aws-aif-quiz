@@ -38,6 +38,7 @@ def default_progress() -> dict[str, Any]:
         "service_performance": {},
         "category_performance": {},
         "difficulty_performance": {},
+        "domain_performance": {},
     }
 
 
@@ -82,7 +83,12 @@ class ProgressStore:
         if isinstance(recent_attempts, list):
             normalized["recent_attempts"] = recent_attempts[:15]
 
-        for key in ("service_performance", "category_performance", "difficulty_performance"):
+        for key in (
+            "service_performance",
+            "category_performance",
+            "difficulty_performance",
+            "domain_performance",
+        ):
             value = raw_data.get(key, {})
             if isinstance(value, dict):
                 normalized[key] = value
@@ -155,6 +161,12 @@ class ProgressStore:
             "mode": session.attempt_label,
             "base_mode": session.mode_name,
             "review_only": session.review_only,
+            "timed_out": session.timed_out,
+            "domains": [
+                {"domain": number, "correct": correct, "total": total}
+                for number, correct, total in session.domain_breakdown()
+                if number
+            ],
         }
 
         self.data["total_quizzes"] += 1
@@ -190,6 +202,10 @@ class ProgressStore:
             self._update_bucket(
                 self.data["difficulty_performance"], record.difficulty, record
             )
+            if record.domain:
+                self._update_bucket(
+                    self.data["domain_performance"], str(record.domain), record
+                )
 
         self.save()
 
