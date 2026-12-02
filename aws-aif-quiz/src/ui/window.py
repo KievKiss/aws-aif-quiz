@@ -3,7 +3,7 @@ from __future__ import annotations
 import unicodedata
 from html import escape
 
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import Qt, QTimer, Signal
 from PySide6.QtGui import QColor, QIcon, QPainter, QPen, QPixmap
 from PySide6.QtWidgets import (
     QButtonGroup,
@@ -24,10 +24,17 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from src.models.domains import (
+    EXAM_DOMAINS,
+    EXAM_DURATION_SECONDS,
+    EXAM_PASS_PERCENT,
+    EXAM_QUESTION_COUNT,
+    domain_label,
+)
 from src.models.memory_card import MemoryCard
 from src.models.question import Question
 from src.models.service_entry import ServiceEntry
-from src.services.quiz import QuizSession
+from src.services.quiz import UNANSWERED_TEXT, QuizSession, select_exam_questions
 from src.services.storage import ProgressStore
 
 
@@ -716,6 +723,14 @@ class QuizPage(QWidget):
             widget.setStyleSheet("font-size: 13px; color: #cbd5e1;")
             stats_layout.addWidget(widget)
         stats_layout.addStretch(1)
+        self.timer_label = QLabel()
+        self.timer_label.setStyleSheet(
+            "font-size: 15px; font-weight: 800; color: #fde68a; "
+            "background: #1f1a0b; border: 1px solid #a16207; border-radius: 10px; "
+            "padding: 6px 12px;"
+        )
+        self.timer_label.hide()
+        stats_layout.addWidget(self.timer_label)
         root_layout.addLayout(stats_layout)
 
         self.progress_bar = QProgressBar()
@@ -818,6 +833,15 @@ class ResultsPage(QWidget):
         self.best_label.setStyleSheet("font-size: 14px; color: #cbd5e1;")
         layout.addWidget(self.best_label)
 
+        self.domain_title = QLabel("Acertos por dominio oficial")
+        self.domain_title.setStyleSheet("font-size: 16px; font-weight: 800; color: #f8fafc;")
+        layout.addWidget(self.domain_title)
+
+        self.domain_browser = QTextBrowser()
+        self.domain_browser.setMinimumHeight(170)
+        self.domain_browser.setMaximumHeight(220)
+        layout.addWidget(self.domain_browser)
+
         errors_title = QLabel("Perguntas erradas")
         errors_title.setStyleSheet("font-size: 16px; font-weight: 800; color: #f8fafc;")
         layout.addWidget(errors_title)
@@ -874,6 +898,10 @@ class MainWindow(QMainWindow):
         self.store = store
         self.session: QuizSession | None = None
         self.last_recorded_signature: tuple[str, bool, int, int] | None = None
+        self.remaining_seconds = 0
+        self.exam_timer = QTimer(self)
+        self.exam_timer.setInterval(1000)
+        self.exam_timer.timeout.connect(self._tick_exam_timer)
 
         self.setWindowTitle("Quiz AWS AI Practitioner - AIF-C01 V2")
         self.resize(1140, 860)
@@ -979,8 +1007,10 @@ class MainWindow(QMainWindow):
         simulado_stats = self.store.mode_summary("simulado")
         fixacao_stats = self.store.mode_summary("fixacao")
 
+        exam_total = min(EXAM_QUESTION_COUNT, len(self.question_sets["simulado"]))
         self.start_page.simulado_card.set_body(
-            f"{len(self.question_sets['simulado'])} perguntas\n"
+            f"Formato da prova: {exam_total} questoes em {EXAM_DURATION_SECONDS // 60} min\n"
+            f"Banco: {len(self.question_sets['simulado'])} perguntas\n"
             f"Melhor: {self._format_score(simulado_stats['best_score'])}\n"
             f"Tentativas: {simulado_stats['total_quizzes']}"
         )
@@ -1042,14 +1072,26 @@ class MainWindow(QMainWindow):
         review_only: bool,
         selected_questions: list[Question] | None = None,
     ) -> None:
+        exam_mode = mode_name == "simulado" and not review_only
         questions = selected_questions or self.question_sets[mode_name]
+        if exam_mode:
+            questions = select_exam_questions(questions)
         self.session = QuizSession(
             questions,
             review_only=review_only,
             mode_name=mode_name,
             mode_label=MODE_LABELS[mode_name],
+            exam_mode=exam_mode,
         )
         self.last_recorded_signature = None
+        self.exam_timer.stop()
+        if exam_mode:
+            self.remaining_seconds = EXAM_DURATION_SECONDS
+            self._update_timer_label()
+            self.quiz_page.timer_label.show()
+            self.exam_timer.start()
+        else:
+            self.quiz_page.timer_label.hide()
         self.render_current_question()
         self.stack.setCurrentWidget(self.quiz_page)
 
@@ -1062,12 +1104,19 @@ class MainWindow(QMainWindow):
         self.quiz_page.header_label.setText(
             f"Pergunta {self.session.index + 1} de {self.session.total_questions}"
         )
-        self.quiz_page.score_label.setText(
-            f"Acertos: {self.session.correct_count} | Erros: {self.session.error_count}"
-        )
-        self.quiz_page.percent_label.setText(
-            f"Aproveitamento: {self.session.accuracy_percentage:.2f}%"
-        )
+        if self.session.exam_mode:
+            # Na prova real nao ha placar parcial: o resultado aparece so no final.
+            self.quiz_page.score_label.setText(
+                f"Respondidas: {self.session.answered_count}"
+            )
+            self.quiz_page.percent_label.setText("Resultado so ao final")
+        else:
+            self.quiz_page.score_label.setText(
+                f"Acertos: {self.session.correct_count} | Erros: {self.session.error_count}"
+            )
+            self.quiz_page.percent_label.setText(
+                f"Aproveitamento: {self.session.accuracy_percentage:.2f}%"
+            )
         self.quiz_page.difficulty_label.setText(
             f"Nivel da questao: {current.question.difficulty}"
         )
@@ -1080,6 +1129,14 @@ class MainWindow(QMainWindow):
         self.quiz_page.next_button.hide()
         self.quiz_page.confirm_button.show()
         self.quiz_page.confirm_button.setEnabled(False)
+        if self.session.exam_mode:
+            self.quiz_page.confirm_button.setText(
+                "Confirmar e finalizar"
+                if self.session.is_last_question
+                else "Confirmar e avancar"
+            )
+        else:
+            self.quiz_page.confirm_button.setText("Confirmar resposta")
 
         for card in self.quiz_page.option_cards:
             self.quiz_page.option_group.setExclusive(False)
@@ -1116,6 +1173,10 @@ class MainWindow(QMainWindow):
             return
 
         record = self.session.answer_current(selected_index)
+        if self.session.exam_mode:
+            self.go_to_next_question()
+            return
+
         self.quiz_page.score_label.setText(
             f"Acertos: {self.session.correct_count} | Erros: {self.session.error_count}"
         )
@@ -1153,7 +1214,8 @@ class MainWindow(QMainWindow):
     def _build_explanation_html(self, feedback: str, record) -> str:
         return (
             f"<h3>{escape(feedback)}</h3>"
-            f"<p><b>Categoria:</b> {escape(record.category)}<br>"
+            f"<p><b>Dominio:</b> {escape(domain_label(record.domain))}<br>"
+            f"<b>Categoria:</b> {escape(record.category)}<br>"
             f"<b>Resposta escolhida:</b> {escape(record.selected_text)}<br>"
             f"<b>Resposta correta:</b> {escape(record.correct_text)}</p>"
             f"<p>{escape(record.explanation)}</p>"
@@ -1169,9 +1231,37 @@ class MainWindow(QMainWindow):
         self.session.next_question()
         self.render_current_question()
 
+    def _update_timer_label(self) -> None:
+        minutes, seconds = divmod(max(0, self.remaining_seconds), 60)
+        self.quiz_page.timer_label.setText(f"Tempo restante: {minutes:02d}:{seconds:02d}")
+
+    def _tick_exam_timer(self) -> None:
+        if not self.session or not self.session.exam_mode:
+            self.exam_timer.stop()
+            return
+        self.remaining_seconds -= 1
+        self._update_timer_label()
+        if self.remaining_seconds <= 0:
+            self.handle_exam_timeout()
+
+    def handle_exam_timeout(self, *, notify: bool = True) -> None:
+        if not self.session:
+            return
+        self.exam_timer.stop()
+        self.session.timed_out = True
+        self.session.finish_unanswered()
+        self.finish_session()
+        if notify:
+            QMessageBox.information(
+                self,
+                "Tempo esgotado",
+                "Os 90 minutos terminaram. As questoes sem resposta foram contadas como erradas.",
+            )
+
     def finish_session(self) -> None:
         if not self.session:
             return
+        self.exam_timer.stop()
 
         signature = (
             self.session.mode_name,
@@ -1196,17 +1286,36 @@ class MainWindow(QMainWindow):
         mode_best = self.store.mode_summary(self.session.mode_name)["best_score"]
 
         self.results_page.mode_label.setText(f"Modo concluido: {self.session.attempt_label}")
-        self.results_page.summary_label.setText(
-            " | ".join(
-                [
-                    f"Total respondido: {self.session.total_questions}",
-                    f"Acertos: {self.session.correct_count}",
-                    f"Erros: {self.session.error_count}",
-                    f"Percentual final: {percent:.2f}%",
-                    f"Classificacao: {self._classification(percent)}",
-                ]
+        summary_parts = [
+            f"Total de questoes: {self.session.total_questions}",
+            f"Acertos: {self.session.correct_count}",
+            f"Erros: {self.session.error_count}",
+            f"Nota geral: {percent:.2f}%",
+        ]
+        if self.session.exam_mode:
+            unanswered = sum(
+                1
+                for item in self.session.answered_records
+                if item.selected_text == UNANSWERED_TEXT
             )
-        )
+            if unanswered:
+                summary_parts.append(f"Sem resposta: {unanswered}")
+            verdict = "Aprovado" if percent >= EXAM_PASS_PERCENT else "Reprovado"
+            summary_parts.append(
+                f"{verdict} (referencia de {EXAM_PASS_PERCENT:.0f}% de acertos)"
+            )
+            if self.session.timed_out:
+                summary_parts.append("Tempo esgotado")
+        else:
+            summary_parts.append(f"Classificacao: {self._classification(percent)}")
+        self.results_page.summary_label.setText(" | ".join(summary_parts))
+
+        breakdown = [item for item in self.session.domain_breakdown() if item[0]]
+        show_domains = bool(breakdown)
+        self.results_page.domain_title.setVisible(show_domains)
+        self.results_page.domain_browser.setVisible(show_domains)
+        if show_domains:
+            self.results_page.domain_browser.setHtml(self._build_domain_html(breakdown))
         self.results_page.best_label.setText(
             f"Melhor resultado neste modo: {self._format_score(mode_best)}"
         )
@@ -1225,12 +1334,35 @@ class MainWindow(QMainWindow):
                     f"<b>Resposta correta:</b> {escape(item.correct_text)}<br>"
                     f"<b>Servico:</b> {escape(item.service)}<br>"
                     f"<b>Dificuldade:</b> {escape(item.difficulty)}<br>"
+                    f"<b>Dominio:</b> {escape(domain_label(item.domain))}<br>"
                     f"<b>Categoria:</b> {escape(item.category)}</p>"
                     f"<p>{escape(item.explanation)}</p>"
                 )
             self.results_page.errors_browser.setHtml("".join(blocks))
 
         self.results_page.review_button.setEnabled(bool(errors))
+
+    def _build_domain_html(self, breakdown: list[tuple[int, int, int]]) -> str:
+        rows: list[str] = []
+        for number, correct, total in breakdown:
+            domain = EXAM_DOMAINS[number]
+            domain_percent = (correct / total) * 100 if total else 0.0
+            color = "#4ade80" if domain_percent >= EXAM_PASS_PERCENT else "#f87171"
+            rows.append(
+                "<tr>"
+                f"<td>{domain.number}. {escape(domain.name)}</td>"
+                f"<td align='center'>{domain.weight}%</td>"
+                f"<td align='center'>{correct}/{total}</td>"
+                f"<td align='center' style='color:{color}; font-weight:700'>"
+                f"{domain_percent:.0f}%</td>"
+                "</tr>"
+            )
+        return (
+            "<table width='100%' cellspacing='0' cellpadding='4'>"
+            "<tr><th align='left'>Dominio</th><th>Peso na prova</th>"
+            "<th>Acertos</th><th>Aproveitamento</th></tr>"
+            f"{''.join(rows)}</table>"
+        )
 
     def restart_current_mode(self) -> None:
         if not self.session:
@@ -1270,6 +1402,7 @@ class MainWindow(QMainWindow):
             if reply != QMessageBox.StandardButton.Yes:
                 return
 
+        self.exam_timer.stop()
         self.refresh_start_page()
         self.stack.setCurrentWidget(self.start_page)
 

@@ -4,7 +4,7 @@ Aplicacao desktop nativa para Windows, feita em Python + PySide6, focada em fixa
 
 ## O que mudou na V2
 
-- Modo `Simulado`: preserva o comportamento original, com perguntas mais proximas do estilo da prova.
+- Modo `Simulado`: segue o formato oficial da AIF-C01, com 65 questoes sorteadas do banco (respeitando o peso de cada dominio quando possivel), cronometro de 90 minutos, sem feedback durante a prova e resultado com nota geral e acertos por cada um dos 5 dominios oficiais.
 - Modo `Fixacao`: perguntas mais diretas para decorar servico, funcao e melhor uso.
 - `Card de memoria`: tela dedicada para associacoes mnemotecnicas, agora com pesquisa e cobertura completa da lista base.
 - `Lista de servicos`: consulta rapida alfabetica com a mesma busca dos cards para achar recurso, funcao e dica de prova.
@@ -17,6 +17,7 @@ Aplicacao desktop nativa para Windows, feita em Python + PySide6, focada em fixa
 - Confirmacao obrigatoria antes de avancar.
 - Feedback imediato com destaque visual da resposta correta e explicacao didatica.
 - Resultado final com classificacao, historico de erros e revisao somente das questoes erradas.
+- Cada pergunta do simulado tem o campo `domain` (1 a 5) com o dominio oficial da AIF-C01, definido em `DOMAIN_BY_ID` no `scripts/generate_questions.py`.
 - Persistencia local em `%LOCALAPPDATA%\\AWS-AIF-Quiz\\progress.json`.
 - Base com:
   - `90` perguntas de simulado.

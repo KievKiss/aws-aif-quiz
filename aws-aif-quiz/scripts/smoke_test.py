@@ -15,7 +15,8 @@ from PySide6.QtWidgets import QApplication
 
 from src.services.memory_cards import load_memory_cards
 from src.services.questions import load_questions
-from src.services.quiz import QuizSession
+from src.models.domains import EXAM_DOMAINS, EXAM_DURATION_SECONDS, EXAM_QUESTION_COUNT
+from src.services.quiz import QuizSession, domain_targets, select_exam_questions
 from src.services.service_list import load_service_entries
 from src.services.storage import ProgressStore
 from src.ui.window import MainWindow
@@ -31,6 +32,14 @@ def main() -> int:
     assert len(fixation_questions) >= 24
     assert len(memory_cards) >= 1
     assert len(service_entries) >= 1
+    assert all(question.domain in EXAM_DOMAINS for question in simulado_questions)
+
+    targets = domain_targets(EXAM_QUESTION_COUNT)
+    assert sum(targets.values()) == EXAM_QUESTION_COUNT
+    for seed in range(20):
+        sample = select_exam_questions(simulado_questions, rng=random.Random(seed))
+        assert len(sample) == EXAM_QUESTION_COUNT
+        assert len({question.id for question in sample}) == EXAM_QUESTION_COUNT
 
     session_a = QuizSession(
         simulado_questions[:10],
@@ -80,6 +89,30 @@ def main() -> int:
     window.start_fixacao()
     assert window.session is not None
     assert window.session.mode_name == "fixacao"
+    assert not window.session.exam_mode
+    assert window.quiz_page.timer_label.isHidden()
+
+    # Simulado no formato oficial: 65 questoes sorteadas, 90 minutos, sem feedback.
+    window.start_simulado()
+    exam = window.session
+    assert exam is not None and exam.exam_mode
+    assert exam.total_questions == EXAM_QUESTION_COUNT
+    assert len({item.question.id for item in exam.questions}) == EXAM_QUESTION_COUNT
+    assert window.remaining_seconds == EXAM_DURATION_SECONDS
+    assert window.exam_timer.isActive()
+    window.quiz_page.option_buttons[0].setChecked(True)
+    window.confirm_answer()
+    assert exam.answered_count == 1 and exam.index == 1
+    assert window.quiz_page.explanation_browser.isHidden()
+    window.handle_exam_timeout(notify=False)
+    assert exam.timed_out and exam.answered_count == EXAM_QUESTION_COUNT
+    assert not window.exam_timer.isActive()
+    assert window.stack.currentWidget() is window.results_page
+    breakdown = exam.domain_breakdown()
+    assert sum(total for _, _, total in breakdown) == EXAM_QUESTION_COUNT
+    assert {number for number, _, _ in breakdown} == set(EXAM_DOMAINS)
+    assert "Fundamentos de IA generativa" in window.results_page.domain_browser.toPlainText()
+    assert store.summary()["domain_performance"]
     window.close()
 
     temp_progress.unlink(missing_ok=True)

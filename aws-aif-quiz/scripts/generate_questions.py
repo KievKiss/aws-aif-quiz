@@ -36,6 +36,41 @@ def build_question(
     }
 
 
+# Dominio oficial da AIF-C01 de cada pergunta do simulado.
+# 1 = Fundamentos de IA e ML (20%)
+# 2 = Fundamentos de IA generativa (24%)
+# 3 = Aplicacoes de foundation models (28%)
+# 4 = Diretrizes para IA responsavel (14%)
+# 5 = Seguranca, conformidade e governanca para solucoes de IA (14%)
+# As categorias do app (ex.: "Pegadinhas AIF-C01", "Cenarios AIF-C01") misturam
+# assuntos, por isso o mapeamento e feito pergunta a pergunta.
+DOMAIN_BY_ID: dict[str, int] = {
+    # Dominio 1: conceitos de ML, ciclo de vida de ML, servicos de IA prontos e dados.
+    "Q008": 1, "Q009": 1, "Q010": 1, "Q012": 1, "Q013": 1, "Q015": 1,
+    "Q016": 1, "Q017": 1, "Q018": 1, "Q019": 1, "Q022": 1, "Q023": 1,
+    "Q024": 1, "Q025": 1, "Q026": 1, "Q027": 1, "Q028": 1, "Q029": 1,
+    "Q031": 1, "Q033": 1, "Q035": 1, "Q036": 1, "Q037": 1, "Q038": 1,
+    "Q039": 1, "Q040": 1, "Q041": 1, "Q042": 1, "Q043": 1, "Q044": 1,
+    "Q062": 1, "Q064": 1, "Q066": 1, "Q071": 1, "Q074": 1, "Q080": 1,
+    "Q081": 1, "Q083": 1, "Q084": 1, "Q087": 1, "Q090": 1,
+    # Dominio 2: o que e GenAI, foundation models, servicos e infraestrutura de GenAI.
+    "Q001": 2, "Q032": 2, "Q034": 2, "Q057": 2, "Q058": 2, "Q059": 2,
+    "Q060": 2, "Q061": 2, "Q067": 2, "Q068": 2, "Q069": 2, "Q076": 2,
+    "Q082": 2,
+    # Dominio 3: RAG, vector stores, agentes, prompts e avaliacao de foundation models.
+    "Q003": 3, "Q004": 3, "Q006": 3, "Q007": 3, "Q045": 3, "Q046": 3,
+    "Q047": 3, "Q056": 3, "Q070": 3, "Q078": 3, "Q079": 3, "Q088": 3,
+    "Q089": 3,
+    # Dominio 4: vies, explicabilidade, transparencia e revisao humana.
+    "Q005": 4, "Q011": 4, "Q014": 4, "Q021": 4, "Q063": 4, "Q072": 4,
+    "Q073": 4, "Q086": 4,
+    # Dominio 5: seguranca, privacidade, conformidade e governanca.
+    "Q002": 5, "Q020": 5, "Q030": 5, "Q048": 5, "Q049": 5, "Q050": 5,
+    "Q051": 5, "Q052": 5, "Q053": 5, "Q054": 5, "Q055": 5, "Q065": 5,
+    "Q075": 5, "Q077": 5, "Q085": 5,
+}
+
+
 def main() -> None:
     questions: list[dict[str, object]] = []
     add = questions.append
@@ -1300,6 +1335,12 @@ def main() -> None:
             "Cenários AIF-C01",
         )
     )
+
+    missing = [item["id"] for item in questions if item["id"] not in DOMAIN_BY_ID]
+    if missing:
+        raise ValueError(f"Perguntas sem dominio oficial: {', '.join(missing)}")
+    for item in questions:
+        item["domain"] = DOMAIN_BY_ID[item["id"]]
 
     output_path = Path(__file__).resolve().parents[1] / "questions.json"
     with output_path.open("w", encoding="utf-8") as handle:

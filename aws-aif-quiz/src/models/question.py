@@ -3,6 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 
+from src.models.domains import EXAM_DOMAINS
+
 
 @dataclass(frozen=True, slots=True)
 class QuestionOption:
@@ -27,6 +29,8 @@ class Question:
     service: str
     difficulty: str
     category: str
+    # Dominio oficial da AIF-C01 (1 a 5). 0 quando a pergunta nao foi classificada.
+    domain: int = 0
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "Question":
@@ -67,6 +71,18 @@ class Question:
         if not category:
             raise ValueError(f"A pergunta '{question_id}' nao possui categoria.")
 
+        raw_domain = data.get("domain", 0)
+        try:
+            domain = int(raw_domain or 0)
+        except (TypeError, ValueError):
+            raise ValueError(
+                f"A pergunta '{question_id}' possui dominio invalido: {raw_domain!r}."
+            ) from None
+        if domain and domain not in EXAM_DOMAINS:
+            raise ValueError(
+                f"A pergunta '{question_id}' possui dominio fora de 1 a 5: {domain}."
+            )
+
         return cls(
             id=question_id,
             question=prompt,
@@ -75,4 +91,5 @@ class Question:
             service=service,
             difficulty=difficulty,
             category=category,
+            domain=domain,
         )
