@@ -60,6 +60,45 @@ def select_exam_questions(
     return selected
 
 
+def select_training_questions(
+    questions: list[Question],
+    domains: set[int] | list[int] | tuple[int, ...],
+    *,
+    count: int | None = None,
+    rng: random.Random | None = None,
+) -> list[Question]:
+    """Filtra as questoes dos dominios escolhidos e sorteia ate `count` delas.
+
+    Com varios dominios, as vagas sao divididas de forma equilibrada entre eles
+    para que um dominio com banco maior nao tome o treino inteiro.
+    """
+    rng = rng or random.Random()
+    wanted = set(domains)
+    pools: dict[int, list[Question]] = {}
+    for question in questions:
+        if question.domain in wanted:
+            pools.setdefault(question.domain, []).append(question)
+    for number in pools:
+        pools[number] = fisher_yates(pools[number], rng)  # type: ignore[assignment]
+
+    available = sum(len(pool) for pool in pools.values())
+    if count is None or count >= available:
+        return [item for number in sorted(pools) for item in pools[number]]
+
+    # Distribui em rodizio: um de cada dominio por vez, ate completar `count`.
+    selected: list[Question] = []
+    order = sorted(pools)
+    cursor = {number: 0 for number in order}
+    while len(selected) < count:
+        for number in order:
+            if len(selected) >= count:
+                break
+            if cursor[number] < len(pools[number]):
+                selected.append(pools[number][cursor[number]])
+                cursor[number] += 1
+    return selected
+
+
 @dataclass(slots=True)
 class SessionQuestion:
     question: Question

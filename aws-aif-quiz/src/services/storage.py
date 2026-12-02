@@ -28,6 +28,10 @@ def default_progress() -> dict[str, Any]:
                 "best_score": empty_score(),
                 "total_quizzes": 0,
             },
+            "treino": {
+                "best_score": empty_score(),
+                "total_quizzes": 0,
+            },
             "fixacao": {
                 "best_score": empty_score(),
                 "total_quizzes": 0,
@@ -95,7 +99,7 @@ class ProgressStore:
 
         raw_mode_stats = raw_data.get("mode_stats")
         if isinstance(raw_mode_stats, dict):
-            for mode_name in ("simulado", "fixacao"):
+            for mode_name in ("simulado", "treino", "fixacao"):
                 raw_mode_entry = raw_mode_stats.get(mode_name, {})
                 if isinstance(raw_mode_entry, dict):
                     normalized["mode_stats"][mode_name]["best_score"] = self._normalize_score(

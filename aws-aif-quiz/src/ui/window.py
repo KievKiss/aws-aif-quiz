@@ -7,6 +7,8 @@ from PySide6.QtCore import Qt, QTimer, Signal
 from PySide6.QtGui import QColor, QIcon, QPainter, QPen, QPixmap
 from PySide6.QtWidgets import (
     QButtonGroup,
+    QCheckBox,
+    QComboBox,
     QFrame,
     QGridLayout,
     QHBoxLayout,
@@ -34,12 +36,24 @@ from src.models.domains import (
 from src.models.memory_card import MemoryCard
 from src.models.question import Question
 from src.models.service_entry import ServiceEntry
-from src.services.quiz import UNANSWERED_TEXT, QuizSession, select_exam_questions
+from src.services.quiz import (
+    UNANSWERED_TEXT,
+    QuizSession,
+    select_exam_questions,
+    select_training_questions,
+)
 from src.services.storage import ProgressStore
 
 
 OPTION_LETTERS = ["A", "B", "C", "D"]
-MODE_LABELS = {"simulado": "Simulado", "fixacao": "Fixacao"}
+MODE_LABELS = {"simulado": "Simulado", "treino": "Treino", "fixacao": "Fixacao"}
+# Opcoes de tamanho do treino (None = todas as questoes dos dominios escolhidos).
+TRAINING_SIZES: list[tuple[str, int | None]] = [
+    ("10 questoes", 10),
+    ("20 questoes", 20),
+    ("30 questoes", 30),
+    ("Todas as questoes", None),
+]
 
 PANEL_STYLE = """
 QFrame {
@@ -132,6 +146,24 @@ QPushButton {
 }
 QPushButton:hover {
     background: #9a3412;
+}
+"""
+
+TRAINING_BUTTON_STYLE = """
+QPushButton {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 800;
+    padding: 14px 18px;
+}
+QPushButton:hover {
+    background: #6d28d9;
+}
+QPushButton:disabled {
+    background: #64748b;
 }
 """
 
@@ -361,8 +393,9 @@ class StartPage(QWidget):
         layout.addWidget(title)
 
         description = QLabel(
-            "Escolha entre Simulado, Fixacao, Card de memoria e Lista de servicos. "
-            "O menu inicial agora separa treino de prova, memorizacao e consulta rapida."
+            "Simulado reproduz a prova (65 questoes, 90 min, resultado so no final). "
+            "Treino foca nos dominios oficiais que voce escolher, com correcao a cada "
+            "questao. Fixacao revisa o que cada servico faz."
         )
         description.setWordWrap(True)
         description.setStyleSheet("font-size: 14px; color: #cbd5e1;")
@@ -371,47 +404,67 @@ class StartPage(QWidget):
         stats_grid = QGridLayout()
         stats_grid.setHorizontalSpacing(14)
         stats_grid.setVerticalSpacing(14)
-        stats_grid.setColumnStretch(0, 1)
-        stats_grid.setColumnStretch(1, 1)
+        for column in range(3):
+            stats_grid.setColumnStretch(column, 1)
 
         self.simulado_card = SummaryCard("Simulado")
+        self.treino_card = SummaryCard("Treino por dominio")
         self.fixacao_card = SummaryCard("Fixacao")
-        self.memory_card = SummaryCard("Card de memoria")
-        self.service_list_card = SummaryCard("Lista de servicos")
 
         stats_grid.addWidget(self.simulado_card, 0, 0)
-        stats_grid.addWidget(self.fixacao_card, 0, 1)
-        stats_grid.addWidget(self.memory_card, 1, 0)
-        stats_grid.addWidget(self.service_list_card, 1, 1)
+        stats_grid.addWidget(self.treino_card, 0, 1)
+        stats_grid.addWidget(self.fixacao_card, 0, 2)
         layout.addLayout(stats_grid)
 
         buttons_grid = QGridLayout()
         buttons_grid.setHorizontalSpacing(14)
         buttons_grid.setVerticalSpacing(14)
-        buttons_grid.setColumnStretch(0, 1)
-        buttons_grid.setColumnStretch(1, 1)
+        for column in range(3):
+            buttons_grid.setColumnStretch(column, 1)
 
         self.simulado_button = QPushButton("Simulado")
         self.simulado_button.setMinimumHeight(74)
         self.simulado_button.setStyleSheet(PRIMARY_BUTTON_STYLE)
 
+        self.treino_button = QPushButton("Treino")
+        self.treino_button.setMinimumHeight(74)
+        self.treino_button.setStyleSheet(TRAINING_BUTTON_STYLE)
+
         self.fixacao_button = QPushButton("Fixacao")
         self.fixacao_button.setMinimumHeight(74)
         self.fixacao_button.setStyleSheet(FIXATION_BUTTON_STYLE)
 
+        buttons_grid.addWidget(self.simulado_button, 0, 0)
+        buttons_grid.addWidget(self.treino_button, 0, 1)
+        buttons_grid.addWidget(self.fixacao_button, 0, 2)
+        layout.addLayout(buttons_grid)
+
+        reference_title = QLabel("Consulta rapida")
+        reference_title.setStyleSheet("font-size: 15px; font-weight: 800; color: #f8fafc;")
+        layout.addWidget(reference_title)
+
+        reference_grid = QGridLayout()
+        reference_grid.setHorizontalSpacing(14)
+        reference_grid.setVerticalSpacing(14)
+        reference_grid.setColumnStretch(0, 1)
+        reference_grid.setColumnStretch(1, 1)
+
+        self.memory_card = SummaryCard("Card de memoria")
+        self.service_list_card = SummaryCard("Lista de servicos")
+
         self.memory_button = QPushButton("Card de memoria")
-        self.memory_button.setMinimumHeight(74)
+        self.memory_button.setMinimumHeight(54)
         self.memory_button.setStyleSheet(MEMORY_BUTTON_STYLE)
 
         self.service_list_button = QPushButton("Lista de servicos")
-        self.service_list_button.setMinimumHeight(74)
+        self.service_list_button.setMinimumHeight(54)
         self.service_list_button.setStyleSheet(SERVICE_LIST_BUTTON_STYLE)
 
-        buttons_grid.addWidget(self.simulado_button, 0, 0)
-        buttons_grid.addWidget(self.fixacao_button, 0, 1)
-        buttons_grid.addWidget(self.memory_button, 1, 0)
-        buttons_grid.addWidget(self.service_list_button, 1, 1)
-        layout.addLayout(buttons_grid)
+        reference_grid.addWidget(self.memory_card, 0, 0)
+        reference_grid.addWidget(self.service_list_card, 0, 1)
+        reference_grid.addWidget(self.memory_button, 1, 0)
+        reference_grid.addWidget(self.service_list_button, 1, 1)
+        layout.addLayout(reference_grid)
 
         layout.addStretch(1)
 
@@ -419,6 +472,109 @@ class StartPage(QWidget):
         self.exit_button.setMinimumHeight(46)
         self.exit_button.setStyleSheet(SECONDARY_BUTTON_STYLE)
         layout.addWidget(self.exit_button)
+
+
+class TrainingSetupPage(QWidget):
+    """Tela de escolha dos dominios oficiais e do tamanho do treino."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(32, 32, 32, 32)
+        layout.setSpacing(16)
+
+        title = QLabel("Treino por dominio")
+        title.setStyleSheet("font-size: 26px; font-weight: 900; color: #f8fafc;")
+        layout.addWidget(title)
+
+        description = QLabel(
+            "Escolha um ou mais dominios oficiais da AIF-C01. Cada questao e corrigida "
+            "na hora, com a explicacao. Use o seu aproveitamento por dominio (somando "
+            "simulados e treinos) para atacar primeiro o ponto mais fraco."
+        )
+        description.setWordWrap(True)
+        description.setStyleSheet("font-size: 14px; color: #cbd5e1;")
+        layout.addWidget(description)
+
+        panel = QFrame()
+        panel.setStyleSheet(PANEL_STYLE)
+        panel_layout = QVBoxLayout(panel)
+        panel_layout.setContentsMargins(18, 18, 18, 18)
+        panel_layout.setSpacing(12)
+
+        self.domain_checks: dict[int, QCheckBox] = {}
+        for number in sorted(EXAM_DOMAINS):
+            check = QCheckBox()
+            check.setStyleSheet(
+                "QCheckBox { font-size: 14px; color: #e2e8f0; border: none; "
+                "background: transparent; padding: 4px; }"
+                "QCheckBox::indicator { width: 18px; height: 18px; "
+                "border: 2px solid #64748b; border-radius: 5px; background: #0f172a; }"
+                "QCheckBox::indicator:checked { background: #7c3aed; border-color: #c4b5fd; }"
+            )
+            self.domain_checks[number] = check
+            panel_layout.addWidget(check)
+        layout.addWidget(panel)
+
+        selection_row = QHBoxLayout()
+        self.select_all_button = QPushButton("Marcar todos")
+        self.select_all_button.setStyleSheet(SECONDARY_BUTTON_STYLE)
+        self.clear_button = QPushButton("Limpar")
+        self.clear_button.setStyleSheet(SECONDARY_BUTTON_STYLE)
+        self.weakest_button = QPushButton("Marcar o mais fraco")
+        self.weakest_button.setStyleSheet(SECONDARY_BUTTON_STYLE)
+        for button in (self.select_all_button, self.clear_button, self.weakest_button):
+            selection_row.addWidget(button)
+        selection_row.addStretch(1)
+        layout.addLayout(selection_row)
+
+        size_row = QHBoxLayout()
+        size_label = QLabel("Tamanho do treino:")
+        size_label.setStyleSheet("font-size: 14px; color: #e2e8f0;")
+        self.size_combo = QComboBox()
+        self.size_combo.setStyleSheet(
+            "QComboBox { background: #0f172a; color: #e5e7eb; border: 1px solid #334155; "
+            "border-radius: 10px; padding: 8px 12px; min-width: 180px; }"
+            "QComboBox QAbstractItemView { background: #0f172a; color: #e5e7eb; "
+            "selection-background-color: #2563eb; }"
+        )
+        for label, value in TRAINING_SIZES:
+            self.size_combo.addItem(label, value)
+        self.size_combo.setCurrentIndex(1)
+        self.available_label = QLabel()
+        self.available_label.setStyleSheet("font-size: 13px; color: #94a3b8;")
+        size_row.addWidget(size_label)
+        size_row.addWidget(self.size_combo)
+        size_row.addSpacing(12)
+        size_row.addWidget(self.available_label)
+        size_row.addStretch(1)
+        layout.addLayout(size_row)
+
+        layout.addStretch(1)
+
+        controls = QHBoxLayout()
+        self.start_button = QPushButton("Iniciar treino")
+        self.start_button.setMinimumHeight(48)
+        self.start_button.setStyleSheet(TRAINING_BUTTON_STYLE)
+        self.menu_button = QPushButton("Voltar ao menu")
+        self.menu_button.setMinimumHeight(48)
+        self.menu_button.setStyleSheet(SECONDARY_BUTTON_STYLE)
+        controls.addWidget(self.start_button)
+        controls.addWidget(self.menu_button)
+        layout.addLayout(controls)
+
+        self.select_all_button.clicked.connect(lambda: self.set_all_checked(True))
+        self.clear_button.clicked.connect(lambda: self.set_all_checked(False))
+
+    def set_all_checked(self, checked: bool) -> None:
+        for check in self.domain_checks.values():
+            check.setChecked(checked)
+
+    def selected_domains(self) -> list[int]:
+        return [number for number, check in self.domain_checks.items() if check.isChecked()]
+
+    def selected_size(self) -> int | None:
+        return self.size_combo.currentData()
 
 
 class MemoryCardsPage(QWidget):
@@ -882,10 +1038,14 @@ class MainWindow(QMainWindow):
         store: ProgressStore,
     ) -> None:
         super().__init__()
+        # O Treino usa o mesmo banco do Simulado, filtrado por dominio.
         self.question_sets = {
             "simulado": simulado_questions,
+            "treino": simulado_questions,
             "fixacao": fixation_questions,
         }
+        self.training_domains: list[int] = []
+        self.training_size: int | None = None
         self.questions_by_mode = {
             mode_name: {question.id: question for question in questions}
             for mode_name, questions in self.question_sets.items()
@@ -912,22 +1072,32 @@ class MainWindow(QMainWindow):
         self.setCentralWidget(self.stack)
 
         self.start_page = StartPage()
+        self.training_page = TrainingSetupPage()
         self.memory_cards_page = MemoryCardsPage()
         self.service_list_page = ServiceListPage()
         self.quiz_page = QuizPage()
         self.results_page = ResultsPage()
 
         self.stack.addWidget(self.start_page)
+        self.stack.addWidget(self.training_page)
         self.stack.addWidget(self.memory_cards_page)
         self.stack.addWidget(self.service_list_page)
         self.stack.addWidget(self.quiz_page)
         self.stack.addWidget(self.results_page)
 
         self.start_page.simulado_button.clicked.connect(self.start_simulado)
+        self.start_page.treino_button.clicked.connect(self.show_training_setup)
         self.start_page.fixacao_button.clicked.connect(self.start_fixacao)
         self.start_page.memory_button.clicked.connect(self.show_memory_cards)
         self.start_page.service_list_button.clicked.connect(self.show_service_list)
         self.start_page.exit_button.clicked.connect(self.close)
+
+        for check in self.training_page.domain_checks.values():
+            check.toggled.connect(self._update_training_state)
+        self.training_page.size_combo.currentIndexChanged.connect(self._update_training_state)
+        self.training_page.weakest_button.clicked.connect(self.select_weakest_domain)
+        self.training_page.start_button.clicked.connect(self.start_treino)
+        self.training_page.menu_button.clicked.connect(self.return_to_menu)
 
         self.memory_cards_page.search_input.textChanged.connect(
             self.memory_cards_page.filter_cards
@@ -1006,6 +1176,7 @@ class MainWindow(QMainWindow):
     def refresh_start_page(self) -> None:
         simulado_stats = self.store.mode_summary("simulado")
         fixacao_stats = self.store.mode_summary("fixacao")
+        treino_stats = self.store.mode_summary("treino")
 
         exam_total = min(EXAM_QUESTION_COUNT, len(self.question_sets["simulado"]))
         self.start_page.simulado_card.set_body(
@@ -1013,6 +1184,18 @@ class MainWindow(QMainWindow):
             f"Banco: {len(self.question_sets['simulado'])} perguntas\n"
             f"Melhor: {self._format_score(simulado_stats['best_score'])}\n"
             f"Tentativas: {simulado_stats['total_quizzes']}"
+        )
+        weakest = self._weakest_domain()
+        weakest_text = (
+            f"Ponto mais fraco: dominio {weakest}"
+            if weakest is not None
+            else "Escolha os dominios que quer reforcar"
+        )
+        self.start_page.treino_card.set_body(
+            "Correcao e explicacao a cada questao\n"
+            f"{weakest_text}\n"
+            f"Melhor: {self._format_score(treino_stats['best_score'])}\n"
+            f"Tentativas: {treino_stats['total_quizzes']}"
         )
         self.start_page.fixacao_card.set_body(
             f"{len(self.question_sets['fixacao'])} perguntas\n"
@@ -1044,6 +1227,87 @@ class MainWindow(QMainWindow):
     def start_fixacao(self) -> None:
         self._start_session(mode_name="fixacao", review_only=False)
 
+    def domain_stats(self) -> dict[int, tuple[int, int]]:
+        """Acertos e total acumulados por dominio (simulados e treinos)."""
+        raw = self.store.summary().get("domain_performance", {})
+        stats: dict[int, tuple[int, int]] = {}
+        for key, entry in raw.items():
+            try:
+                number = int(key)
+            except (TypeError, ValueError):
+                continue
+            if number in EXAM_DOMAINS and isinstance(entry, dict):
+                stats[number] = (int(entry.get("correct", 0)), int(entry.get("total", 0)))
+        return stats
+
+    def _weakest_domain(self) -> int | None:
+        stats = {number: value for number, value in self.domain_stats().items() if value[1]}
+        if not stats:
+            return None
+        return min(stats, key=lambda number: (stats[number][0] / stats[number][1], number))
+
+    def show_training_setup(self) -> None:
+        bank = self.question_sets["treino"]
+        stats = self.domain_stats()
+        for number, check in self.training_page.domain_checks.items():
+            domain = EXAM_DOMAINS[number]
+            available = sum(1 for question in bank if question.domain == number)
+            correct, total = stats.get(number, (0, 0))
+            performance = (
+                f"seu aproveitamento: {correct / total * 100:.0f}% ({correct}/{total})"
+                if total
+                else "ainda sem historico"
+            )
+            check.setText(
+                f"Dominio {number}: {domain.name} (peso {domain.weight}% na prova)\n"
+                f"{available} questoes no banco | {performance}"
+            )
+        if self.training_domains:
+            for number, check in self.training_page.domain_checks.items():
+                check.setChecked(number in self.training_domains)
+        self._update_training_state()
+        self.stack.setCurrentWidget(self.training_page)
+
+    def select_weakest_domain(self) -> None:
+        weakest = self._weakest_domain()
+        if weakest is None:
+            QMessageBox.information(
+                self,
+                "Sem historico",
+                "Ainda nao ha respostas registradas. Faca um simulado ou escolha os "
+                "dominios manualmente.",
+            )
+            return
+        for number, check in self.training_page.domain_checks.items():
+            check.setChecked(number == weakest)
+
+    def _update_training_state(self) -> None:
+        domains = self.training_page.selected_domains()
+        bank = self.question_sets["treino"]
+        available = sum(1 for question in bank if question.domain in domains)
+        size = self.training_page.selected_size()
+        if not domains:
+            self.training_page.available_label.setText("Selecione pelo menos um dominio.")
+        else:
+            planned = available if size is None else min(size, available)
+            self.training_page.available_label.setText(
+                f"{available} questoes disponiveis | este treino tera {planned}"
+            )
+        self.training_page.start_button.setEnabled(bool(domains) and available > 0)
+
+    def start_treino(self) -> None:
+        domains = self.training_page.selected_domains()
+        if not domains:
+            QMessageBox.warning(
+                self,
+                "Escolha um dominio",
+                "Marque pelo menos um dominio para treinar.",
+            )
+            return
+        self.training_domains = domains
+        self.training_size = self.training_page.selected_size()
+        self._start_session(mode_name="treino", review_only=False)
+
     def start_review_session(self) -> None:
         if not self.session:
             return
@@ -1074,13 +1338,22 @@ class MainWindow(QMainWindow):
     ) -> None:
         exam_mode = mode_name == "simulado" and not review_only
         questions = selected_questions or self.question_sets[mode_name]
+        mode_label = MODE_LABELS[mode_name]
         if exam_mode:
             questions = select_exam_questions(questions)
+        elif mode_name == "treino" and not selected_questions:
+            questions = select_training_questions(
+                questions, self.training_domains, count=self.training_size
+            )
+        if mode_name == "treino" and self.training_domains:
+            mode_label = "Treino - dominio " + ", ".join(
+                str(number) for number in sorted(self.training_domains)
+            )
         self.session = QuizSession(
             questions,
             review_only=review_only,
             mode_name=mode_name,
-            mode_label=MODE_LABELS[mode_name],
+            mode_label=mode_label,
             exam_mode=exam_mode,
         )
         self.last_recorded_signature = None
